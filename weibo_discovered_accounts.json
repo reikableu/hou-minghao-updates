@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T15:40:25.912061+08:00",
+  "updatedAt": "2026-12-01T18:39:25.508205+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -58,8 +58,8 @@
       "autoDiscovered": true,
       "verificationDescription": "广东立时电器科技有限公司",
       "firstSeen": "2026-11-25T21:39:14.540078+08:00",
-      "lastSeen": "2026-11-29T14:40:08+08:00",
-      "lastMentionPostId": "5370600520418709",
+      "lastSeen": "2026-12-01T17:51:11+08:00",
+      "lastMentionPostId": "5371373375455545",
       "discoveredBy": "侯明昊活动"
     },
     {
@@ -240,6 +240,21 @@
       "firstSeen": "2026-11-20T18:39:30.035786+08:00",
       "lastSeen": "2026-11-20T15:54:28+08:00",
       "lastMentionPostId": "5367357736486945",
+      "discoveredBy": "侯明昊活动"
+    },
+    {
+      "uid": "5633596000",
+      "name": "社会化营销快讯",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "7",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "微博营销官方认证平台",
+      "firstSeen": "2026-12-01T18:39:25.508205+08:00",
+      "lastSeen": "2026-12-01T17:49:27+08:00",
+      "lastMentionPostId": "5371372940559383",
       "discoveredBy": "侯明昊活动"
     },
     {
