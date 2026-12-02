@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T09:39:54.721187+08:00",
+  "updatedAt": "2026-12-02T12:39:47.832739+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -136,6 +136,21 @@
       "lastSeen": "2026-11-16T15:49:11+08:00",
       "lastMentionPostId": "5365906857265797",
       "discoveredBy": "侯明昊活动"
+    },
+    {
+      "uid": "2535760180",
+      "name": "安徽视讯",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "3",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "安徽广播电视台安徽视讯官方微博",
+      "firstSeen": "2026-12-02T12:39:47.832739+08:00",
+      "lastSeen": "2026-12-01T15:16:03+08:00",
+      "lastMentionPostId": "5371334335137534",
+      "discoveredBy": "侯明昊盛典"
     },
     {
       "uid": "1952433323",
