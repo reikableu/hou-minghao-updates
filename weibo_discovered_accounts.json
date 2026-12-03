@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T15:39:35.003676+08:00",
+  "updatedAt": "2026-12-03T18:39:26.544685+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -243,6 +243,21 @@
       "discoveredBy": "侯明昊活动"
     },
     {
+      "uid": "1645773865",
+      "name": "深圳卫视",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "3",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "深圳卫视官方微博",
+      "firstSeen": "2026-12-03T18:39:26.544685+08:00",
+      "lastSeen": "2026-12-03T17:52:34+08:00",
+      "lastMentionPostId": "5372098499577580",
+      "discoveredBy": "侯明昊澳门"
+    },
+    {
       "uid": "1731986465",
       "name": "爱奇艺",
       "classification": "Verified Brand",
@@ -253,9 +268,9 @@
       "autoDiscovered": true,
       "verificationDescription": "爱奇艺官方微博",
       "firstSeen": "2026-11-18T12:49:23.961400+08:00",
-      "lastSeen": "2026-11-30T18:00:00+08:00",
-      "lastMentionPostId": "5371013212405775",
-      "discoveredBy": "侯明昊澳门"
+      "lastSeen": "2026-12-03T18:10:00+08:00",
+      "lastMentionPostId": "5372102888391159",
+      "discoveredBy": "侯明昊尖叫之夜"
     },
     {
       "uid": "6525010965",
@@ -358,9 +373,9 @@
       "autoDiscovered": true,
       "verificationDescription": "微综艺《麦穗视频》官方微博",
       "firstSeen": "2026-11-17T12:18:03.733496+08:00",
-      "lastSeen": "2026-11-17T04:06:00+08:00",
-      "lastMentionPostId": "5366092282200423",
-      "discoveredBy": "侯明昊颁奖"
+      "lastSeen": "2026-12-03T08:02:30+08:00",
+      "lastMentionPostId": "5371950005486876",
+      "discoveredBy": "侯明昊红毯"
     }
   ]
 }
