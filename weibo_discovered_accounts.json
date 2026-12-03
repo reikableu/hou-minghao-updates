@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T18:39:26.544685+08:00",
+  "updatedAt": "2026-12-03T21:40:57.391997+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -268,8 +268,8 @@
       "autoDiscovered": true,
       "verificationDescription": "爱奇艺官方微博",
       "firstSeen": "2026-11-18T12:49:23.961400+08:00",
-      "lastSeen": "2026-12-03T18:10:00+08:00",
-      "lastMentionPostId": "5372102888391159",
+      "lastSeen": "2026-12-03T10:46:00+08:00",
+      "lastMentionPostId": "5371991151350917",
       "discoveredBy": "侯明昊尖叫之夜"
     },
     {
@@ -300,6 +300,21 @@
       "firstSeen": "2026-12-03T14:24:09.979865+08:00",
       "lastSeen": "2026-12-03T13:49:16+08:00",
       "lastMentionPostId": "5372037273224036",
+      "discoveredBy": "侯明昊尖叫之夜"
+    },
+    {
+      "uid": "7899834722",
+      "name": "电视剧逍遥",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "7",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "电视剧《逍遥》官方账号",
+      "firstSeen": "2026-12-03T21:40:57.391997+08:00",
+      "lastSeen": "2026-12-03T14:00:44+08:00",
+      "lastMentionPostId": "5372040156811031",
       "discoveredBy": "侯明昊尖叫之夜"
     },
     {
@@ -345,7 +360,7 @@
       "firstSeen": "2026-12-03T14:24:09.979865+08:00",
       "lastSeen": "2026-12-03T13:30:30+08:00",
       "lastMentionPostId": "5372032549389102",
-      "discoveredBy": "侯明昊尖叫之夜"
+      "discoveredBy": "侯明昊红毯"
     },
     {
       "uid": "1223849864",
