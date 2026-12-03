@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T12:40:05.455049+08:00",
+  "updatedAt": "2026-12-03T14:24:09.979865+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -183,6 +183,21 @@
       "discoveredBy": "侯明昊尖叫之夜"
     },
     {
+      "uid": "1843633441",
+      "name": "搜狐娱乐",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "3",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "搜狐网（娱乐频道）http://yule.sohu.com/ ，搜狐娱乐官方微博。",
+      "firstSeen": "2026-12-03T14:24:09.979865+08:00",
+      "lastSeen": "2026-12-03T09:45:28+08:00",
+      "lastMentionPostId": "5371975923138759",
+      "discoveredBy": "侯明昊尖叫之夜"
+    },
+    {
       "uid": "1765148101",
       "name": "新浪时尚",
       "classification": "Verified Brand",
@@ -258,6 +273,21 @@
       "discoveredBy": "侯明昊活动"
     },
     {
+      "uid": "1974576991",
+      "name": "环球时报",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "3",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "《环球时报》社有限公司官方微博",
+      "firstSeen": "2026-12-03T14:24:09.979865+08:00",
+      "lastSeen": "2026-12-03T13:49:16+08:00",
+      "lastMentionPostId": "5372037273224036",
+      "discoveredBy": "侯明昊尖叫之夜"
+    },
+    {
       "uid": "5633596000",
       "name": "社会化营销快讯",
       "classification": "Verified Brand",
@@ -286,6 +316,21 @@
       "lastSeen": "2026-12-01T21:22:57+08:00",
       "lastMentionPostId": "5371426668550866",
       "discoveredBy": "侯明昊活动"
+    },
+    {
+      "uid": "8009692919",
+      "name": "雀骨官微",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "7",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "《雀骨》官方微博",
+      "firstSeen": "2026-12-03T14:24:09.979865+08:00",
+      "lastSeen": "2026-12-03T13:30:30+08:00",
+      "lastMentionPostId": "5372032549389102",
+      "discoveredBy": "侯明昊尖叫之夜"
     },
     {
       "uid": "1223849864",
