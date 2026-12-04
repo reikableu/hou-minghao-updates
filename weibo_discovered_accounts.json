@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T18:39:36.643774+08:00",
+  "updatedAt": "2026-12-04T21:39:39.399135+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -256,6 +256,21 @@
       "lastSeen": "2026-11-18T16:00:00+08:00",
       "lastMentionPostId": "5366634354051444",
       "discoveredBy": "侯明昊颁奖"
+    },
+    {
+      "uid": "5634177799",
+      "name": "欢网大数据",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "2",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "广州欢网科技有限责任公司",
+      "firstSeen": "2026-12-04T21:39:39.399135+08:00",
+      "lastSeen": "2026-12-04T20:16:49+08:00",
+      "lastMentionPostId": "5372497195172084",
+      "discoveredBy": "侯明昊活动"
     },
     {
       "uid": "3367424764",
