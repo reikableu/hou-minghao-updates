@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T03:39:37.185000+08:00",
+  "updatedAt": "2026-12-05T06:39:42.167478+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -120,6 +120,21 @@
       "firstSeen": "2026-11-25T21:39:14.540078+08:00",
       "lastSeen": "2026-11-25T20:35:52+08:00",
       "lastMentionPostId": "5369240494540077",
+      "discoveredBy": "侯明昊活动"
+    },
+    {
+      "uid": "7010368671",
+      "name": "和颂传媒",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "2",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "和颂传媒官方微博",
+      "firstSeen": "2026-12-05T06:39:42.167478+08:00",
+      "lastSeen": "2026-12-04T17:42:29+08:00",
+      "lastMentionPostId": "5372458351726679",
       "discoveredBy": "侯明昊活动"
     },
     {
