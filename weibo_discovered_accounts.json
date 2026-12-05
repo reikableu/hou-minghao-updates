@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T07:32:30.919591+08:00",
+  "updatedAt": "2026-12-05T09:39:32.154319+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -165,7 +165,7 @@
       "firstSeen": "2026-12-04T13:05:56.582466+08:00",
       "lastSeen": "2026-12-04T11:37:49+08:00",
       "lastMentionPostId": "5372366584807551",
-      "discoveredBy": "侯明昊红毯"
+      "discoveredBy": "侯明昊盛典"
     },
     {
       "uid": "2535760180",
@@ -283,9 +283,24 @@
       "autoDiscovered": true,
       "verificationDescription": "广州欢网科技有限责任公司",
       "firstSeen": "2026-12-04T21:39:39.399135+08:00",
-      "lastSeen": "2026-12-04T20:16:49+08:00",
-      "lastMentionPostId": "5372497195172084",
+      "lastSeen": "2026-12-04T20:11:12+08:00",
+      "lastMentionPostId": "5372495775402141",
       "discoveredBy": "侯明昊活动"
+    },
+    {
+      "uid": "6144138895",
+      "name": "歌曲派递员",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "3",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "歌曲派递员官方微博",
+      "firstSeen": "2026-12-05T09:39:32.154319+08:00",
+      "lastSeen": "2026-12-04T22:21:20+08:00",
+      "lastMentionPostId": "5372528531079513",
+      "discoveredBy": "侯明昊盛典"
     },
     {
       "uid": "3367424764",
