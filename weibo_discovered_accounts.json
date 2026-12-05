@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T18:39:35.576718+08:00",
+  "updatedAt": "2026-12-05T20:05:10.854825+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -198,6 +198,21 @@
       "discoveredBy": "侯明昊盛典"
     },
     {
+      "uid": "5737990122",
+      "name": "娱理",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "7",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "娱理工作室官方账号",
+      "firstSeen": "2026-12-05T20:05:10.854825+08:00",
+      "lastSeen": "2026-12-05T17:05:41+08:00",
+      "lastMentionPostId": "5372811476472411",
+      "discoveredBy": "侯明昊尖叫之夜"
+    },
+    {
       "uid": "2535760180",
       "name": "安徽视讯",
       "classification": "Verified Brand",
@@ -268,9 +283,9 @@
       "autoDiscovered": true,
       "verificationDescription": "搜狐网（娱乐频道）http://yule.sohu.com/ ，搜狐娱乐官方微博。",
       "firstSeen": "2026-12-03T14:24:09.979865+08:00",
-      "lastSeen": "2026-12-04T09:53:28+08:00",
-      "lastMentionPostId": "5372340319816300",
-      "discoveredBy": "侯明昊澳门"
+      "lastSeen": "2026-12-05T16:31:22+08:00",
+      "lastMentionPostId": "5372802842232606",
+      "discoveredBy": "侯明昊红毯"
     },
     {
       "uid": "1765148101",
@@ -478,8 +493,8 @@
       "autoDiscovered": true,
       "verificationDescription": "腾讯娱乐官方微博",
       "firstSeen": "2026-11-20T15:39:16.244753+08:00",
-      "lastSeen": "2026-12-01T21:22:57+08:00",
-      "lastMentionPostId": "5371426668550866",
+      "lastSeen": "2026-12-04T23:17:10+08:00",
+      "lastMentionPostId": "5372542575447976",
       "discoveredBy": "侯明昊活动"
     },
     {
