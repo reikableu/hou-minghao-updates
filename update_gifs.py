@@ -63,7 +63,7 @@ TARGET_UIDS = [
 # Login cookie, stored as a GitHub secret named WEIBO_COOKIE
 WEIBO_COOKIE = os.environ.get("WEIBO_COOKIE", "").strip()
 
-MAX_GIF_ITEMS = 150
+MAX_GIF_ITEMS = 250
 MAX_GIF_SIZE_BYTES = int(14.5 * 1024 * 1024)    # 14.5MB limit for final GIFs
 MAX_VIDEO_SIZE_BYTES = 40 * 1024 * 1024  # 40MB limit for live photo videos
 LIVE_PHOTO_MAX_SECONDS = 6               # trim live photo videos to this length
