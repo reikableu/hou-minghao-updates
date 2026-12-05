@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T12:39:34.018447+08:00",
+  "updatedAt": "2026-12-05T15:39:34.438701+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -76,6 +76,36 @@
       "lastSeen": "2026-11-27T10:00:00+08:00",
       "lastMentionPostId": "5369805248140881",
       "discoveredBy": "侯明昊盛典"
+    },
+    {
+      "uid": "2010802407",
+      "name": "中国台州网",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "3",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "中国台州网官方微博",
+      "firstSeen": "2026-12-05T15:39:34.438701+08:00",
+      "lastSeen": "2026-12-05T10:45:41+08:00",
+      "lastMentionPostId": "5372715852628645",
+      "discoveredBy": "侯明昊盛典"
+    },
+    {
+      "uid": "7728745629",
+      "name": "中新文娱",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "3",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "中国新闻网文娱官方微博",
+      "firstSeen": "2026-12-05T15:39:34.438701+08:00",
+      "lastSeen": "2026-12-05T15:37:37+08:00",
+      "lastMentionPostId": "5372789320319058",
+      "discoveredBy": "侯明昊红毯"
     },
     {
       "uid": "5829993057",
@@ -196,6 +226,21 @@
       "lastSeen": "2026-11-17T04:09:00+08:00",
       "lastMentionPostId": "5366093038485661",
       "discoveredBy": "侯明昊颁奖"
+    },
+    {
+      "uid": "3514732862",
+      "name": "广西日报",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "3",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "广西日报官方微博",
+      "firstSeen": "2026-12-05T15:39:34.438701+08:00",
+      "lastSeen": "2026-12-04T20:27:00+08:00",
+      "lastMentionPostId": "5372499753438163",
+      "discoveredBy": "侯明昊澳门"
     },
     {
       "uid": "6580603676",
