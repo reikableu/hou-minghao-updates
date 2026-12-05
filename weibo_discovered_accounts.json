@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T16:25:55.231490+08:00",
+  "updatedAt": "2026-12-05T18:39:35.576718+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -288,6 +288,21 @@
       "discoveredBy": "侯明昊活动"
     },
     {
+      "uid": "1878335471",
+      "name": "新浪综艺",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "3",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "新浪综艺频道官方微博",
+      "firstSeen": "2026-12-05T18:39:35.576718+08:00",
+      "lastSeen": "2026-12-05T18:11:59+08:00",
+      "lastMentionPostId": "5372828161409363",
+      "discoveredBy": "侯明昊盛典"
+    },
+    {
       "uid": "1667999147",
       "name": "智族",
       "classification": "Verified Brand",
@@ -388,8 +403,8 @@
       "autoDiscovered": true,
       "verificationDescription": "爱奇艺官方微博",
       "firstSeen": "2026-11-18T12:49:23.961400+08:00",
-      "lastSeen": "2026-12-03T10:46:00+08:00",
-      "lastMentionPostId": "5371991151350917",
+      "lastSeen": "2026-12-05T17:30:36+08:00",
+      "lastMentionPostId": "5372817749312645",
       "discoveredBy": "侯明昊尖叫之夜"
     },
     {
@@ -403,9 +418,9 @@
       "autoDiscovered": true,
       "verificationDescription": "搜狐娱乐《狐厂大拷问》官方微博",
       "firstSeen": "2026-11-20T18:39:30.035786+08:00",
-      "lastSeen": "2026-11-20T15:54:28+08:00",
-      "lastMentionPostId": "5367357736486945",
-      "discoveredBy": "侯明昊活动"
+      "lastSeen": "2026-12-05T16:32:38+08:00",
+      "lastMentionPostId": "5372803159164550",
+      "discoveredBy": "侯明昊尖叫之夜"
     },
     {
       "uid": "1974576991",
