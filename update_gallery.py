@@ -369,6 +369,9 @@ async def fetch_profile_candidates(page, uid):
                         "title": title,
                         "author": user_name,
                         "uid": uid,
+                        "date": parse_weibo_date(
+                            mblog.get("created_at")
+                        ),
                     }
                 )
 
@@ -748,10 +751,10 @@ async def download_candidate(
                             "platform": "Weibo",
                             "source": f"Weibo (@{item['author']})",  # <--- Explicitly sets the Weibo account name source[span_2](start_span)[span_2](end_span)
                             "title": item["title"],
-                            "date": "",
+                            "date": item.get("date") or "",
                             "origin": "Weibo Profile",
                             "imageHash": content_hash,
-                            "collectedAt": now_iso(),
+                            "collectedAt": RUN_STARTED_AT,
                         }
 
                     if result["status"] in {
@@ -802,11 +805,69 @@ async def download_candidate(
     raise RuntimeError(error_details)
 
 
+
+# ============================================================
+# NEWEST-FIRST ORDERING (by collection time)
+# ============================================================
+
+# One timestamp shared by every item collected in this run.
+RUN_STARTED_AT = now_iso()
+
+ITEM_ID_PATTERN = re.compile(
+    r"^wb_(?:live_|gif_)?(\d+)_(\d+)$"
+)
+
+
+def parse_weibo_date(value):
+    """Convert a Weibo created_at string to an ISO date, or ''."""
+    value = str(value or "").strip()
+
+    if not value:
+        return ""
+
+    try:
+        parsed = datetime.strptime(
+            value,
+            "%a %b %d %H:%M:%S %z %Y",
+        )
+
+        return parsed.astimezone(SINGAPORE).isoformat(
+            timespec="seconds"
+        )
+
+    except ValueError:
+        return ""
+
+
+def newest_first_key(item):
+    """
+    Sort key: most recently collected first.
+
+    Items collected in the same run share one collectedAt value,
+    so within a run the newer Weibo post (higher post ID) comes
+    first and pictures from one post keep their original order.
+    Items with no collectedAt go last.
+    """
+    match = ITEM_ID_PATTERN.match(str(item.get("id") or ""))
+
+    post_id = int(match.group(1)) if match else 0
+    picture_index = int(match.group(2)) if match else 0
+
+    return (
+        str(item.get("collectedAt") or ""),
+        post_id,
+        -picture_index,
+    )
+
+def sort_newest_first(items):
+    return sorted(items, key=newest_first_key, reverse=True)
+
+
 # ============================================================
 # GALLERY MERGING
 # ============================================================
 
-def merge_and_shuffle_items(
+def merge_newest_first(
     new_items,
     old_items,
 ):
@@ -857,7 +918,9 @@ def merge_and_shuffle_items(
 
         combined.append(item)
 
-    random.shuffle(combined)
+    # Most recently collected first. The page shows this order on load; only the
+    # Shuffle button randomizes it (in the browser).
+    combined = sort_newest_first(combined)
 
     return combined[:MAX_GALLERY_ITEMS]
 
@@ -1102,7 +1165,9 @@ async def main_async():
 
             unique_candidates.append(candidate)
 
-        random.shuffle(unique_candidates)
+        unique_candidates = sort_newest_first(
+            [dict(c, id=c["photo_id"]) for c in unique_candidates]
+        )
 
         print(
             f"Unique photo candidates: "
@@ -1203,7 +1268,7 @@ async def main_async():
         await context.close()
         await browser.close()
 
-    final_items = merge_and_shuffle_items(
+    final_items = merge_newest_first(
         new_items,
         existing_items,
     )
