@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-07T15:39:42.941283+08:00",
+  "updatedAt": "2026-12-07T16:56:00.314804+08:00",
   "windowHours": 24,
   "accounts": [
+    {
+      "uid": "2279650092",
+      "name": "Buccellati布契拉提",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "2",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "意大利珠宝品牌Buccellati布契拉提官方微博",
+      "firstSeen": "2026-12-07T16:56:00.314804+08:00",
+      "lastSeen": "2026-12-07T16:40:41+08:00",
+      "lastMentionPostId": "5373529964937489",
+      "discoveredBy": "侯明昊尖叫之夜"
+    },
     {
       "uid": "1765870915",
       "name": "VOGUE服饰与美容",
@@ -403,9 +418,9 @@
       "autoDiscovered": true,
       "verificationDescription": "广州欢网科技有限责任公司",
       "firstSeen": "2026-12-04T21:39:39.399135+08:00",
-      "lastSeen": "2026-12-05T10:50:01+08:00",
-      "lastMentionPostId": "5372716938169754",
-      "discoveredBy": "侯明昊活动"
+      "lastSeen": "2026-12-07T16:05:51+08:00",
+      "lastMentionPostId": "5373521199104042",
+      "discoveredBy": "侯明昊尖叫之夜"
     },
     {
       "uid": "6144138895",
