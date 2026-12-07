@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:40:19.504102+08:00",
+  "updatedAt": "2026-12-08T00:39:58.166742+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -151,6 +151,21 @@
       "lastSeen": "2026-12-05T15:37:37+08:00",
       "lastMentionPostId": "5372789320319058",
       "discoveredBy": "侯明昊红毯"
+    },
+    {
+      "uid": "7422806367",
+      "name": "中网传播",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "3",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "北京中国网传播有限公司官方微博",
+      "firstSeen": "2026-12-08T00:39:58.166742+08:00",
+      "lastSeen": "2026-12-08T00:31:26+08:00",
+      "lastMentionPostId": "5373648430957956",
+      "discoveredBy": "侯明昊尖叫之夜"
     },
     {
       "uid": "5829993057",
@@ -451,6 +466,21 @@
       "lastSeen": "2026-12-04T22:21:20+08:00",
       "lastMentionPostId": "5372528531079513",
       "discoveredBy": "侯明昊盛典"
+    },
+    {
+      "uid": "3236334782",
+      "name": "江诗丹顿",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "2",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "江诗丹顿官方微博",
+      "firstSeen": "2026-12-08T00:39:58.166742+08:00",
+      "lastSeen": "2026-12-07T22:27:54+08:00",
+      "lastMentionPostId": "5373617343040045",
+      "discoveredBy": "侯明昊尖叫之夜"
     },
     {
       "uid": "3367424764",
