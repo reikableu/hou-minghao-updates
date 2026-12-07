@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T18:55:45.584214+08:00",
+  "updatedAt": "2026-12-07T21:40:19.504102+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -16,6 +16,21 @@
       "lastSeen": "2026-12-07T16:40:41+08:00",
       "lastMentionPostId": "5373529964937489",
       "discoveredBy": "侯明昊尖叫之夜"
+    },
+    {
+      "uid": "2810967624",
+      "name": "Chopard萧邦",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "2",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "瑞士萧邦品牌官方微博",
+      "firstSeen": "2026-12-07T21:40:19.504102+08:00",
+      "lastSeen": "2026-12-07T18:42:36+08:00",
+      "lastMentionPostId": "5373560642340564",
+      "discoveredBy": "侯明昊活动"
     },
     {
       "uid": "1765870915",
@@ -283,9 +298,9 @@
       "autoDiscovered": true,
       "verificationDescription": "安徽广播电视台安徽视讯官方微博",
       "firstSeen": "2026-12-02T12:39:47.832739+08:00",
-      "lastSeen": "2026-12-07T09:39:10+08:00",
-      "lastMentionPostId": "5373423882603670",
-      "discoveredBy": "侯明昊盛典"
+      "lastSeen": "2026-12-07T20:33:16+08:00",
+      "lastMentionPostId": "5373588493569732",
+      "discoveredBy": "侯明昊红毯"
     },
     {
       "uid": "1952433323",
