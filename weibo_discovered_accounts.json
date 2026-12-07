@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:39:39.547209+08:00",
+  "updatedAt": "2026-12-07T12:39:44.088710+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -45,6 +45,21 @@
       "firstSeen": "2026-11-19T15:46:00.373237+08:00",
       "lastSeen": "2026-11-19T18:51:08+08:00",
       "lastMentionPostId": "5367039809029928",
+      "discoveredBy": "侯明昊活动"
+    },
+    {
+      "uid": "1893967191",
+      "name": "itTIME国际精表",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "3",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "《国际精表》官方微博",
+      "firstSeen": "2026-12-07T12:39:44.088710+08:00",
+      "lastSeen": "2026-12-07T12:32:26+08:00",
+      "lastMentionPostId": "5373467486586246",
       "discoveredBy": "侯明昊活动"
     },
     {
@@ -253,8 +268,8 @@
       "autoDiscovered": true,
       "verificationDescription": "安徽广播电视台安徽视讯官方微博",
       "firstSeen": "2026-12-02T12:39:47.832739+08:00",
-      "lastSeen": "2026-12-04T16:37:34+08:00",
-      "lastMentionPostId": "5372442014912638",
+      "lastSeen": "2026-12-07T09:39:10+08:00",
+      "lastMentionPostId": "5373423882603670",
       "discoveredBy": "侯明昊盛典"
     },
     {
