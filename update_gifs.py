@@ -234,6 +234,64 @@ def convert_video_to_gif(video_bytes):
     raise RuntimeError(f"ffmpeg conversion failed: {last_error}")
 
 
+
+# ============================================================
+# NEWEST-FIRST ORDERING (by collection time)
+# ============================================================
+
+# One timestamp shared by every item collected in this run.
+RUN_STARTED_AT = now_iso()
+
+ITEM_ID_PATTERN = re.compile(
+    r"^wb_(?:live_|gif_)?(\d+)_(\d+)$"
+)
+
+
+def parse_weibo_date(value):
+    """Convert a Weibo created_at string to an ISO date, or ''."""
+    value = str(value or "").strip()
+
+    if not value:
+        return ""
+
+    try:
+        parsed = datetime.strptime(
+            value,
+            "%a %b %d %H:%M:%S %z %Y",
+        )
+
+        return parsed.astimezone(SINGAPORE).isoformat(
+            timespec="seconds"
+        )
+
+    except ValueError:
+        return ""
+
+
+def newest_first_key(item):
+    """
+    Sort key: most recently collected first.
+
+    Items collected in the same run share one collectedAt value,
+    so within a run the newer Weibo post (higher post ID) comes
+    first and pictures from one post keep their original order.
+    Items with no collectedAt go last.
+    """
+    match = ITEM_ID_PATTERN.match(str(item.get("id") or ""))
+
+    post_id = int(match.group(1)) if match else 0
+    picture_index = int(match.group(2)) if match else 0
+
+    return (
+        str(item.get("collectedAt") or ""),
+        post_id,
+        -picture_index,
+    )
+
+def sort_newest_first(items):
+    return sorted(items, key=newest_first_key, reverse=True)
+
+
 # ============================================================
 # WEIBO API FETCHING + PARSING
 # ============================================================
@@ -312,6 +370,7 @@ def extract_candidates_from_cards(cards, stats, debug_state, diagnostic=False):
                             "title": title,
                             "author": user_name,
                             "is_video": True,
+                            "date": parse_weibo_date(mblog.get("created_at")),
                         })
                         continue
 
@@ -329,6 +388,7 @@ def extract_candidates_from_cards(cards, stats, debug_state, diagnostic=False):
                         "title": title,
                         "author": user_name,
                         "is_video": False,
+                        "date": parse_weibo_date(mblog.get("created_at")),
                     })
 
     return candidates
@@ -518,6 +578,11 @@ async def main_async():
             seen_candidate_urls.add(cand["image_url"])
             unique_candidates.append(cand)
 
+        # Download newest posts first so the time budget favors them.
+        unique_candidates = sort_newest_first(
+            [dict(c, id=c["photo_id"]) for c in unique_candidates]
+        )
+
         print(f"\nTotal unique candidates collected: {len(unique_candidates)}")
 
         new_items = []
@@ -586,10 +651,10 @@ async def main_async():
                     "platform": platform_name,
                     "source": f"{platform_name} (@{item['author']})",
                     "title": item["title"],
-                    "date": "",
+                    "date": item.get("date") or "",
                     "origin": f"{platform_name} Media",
                     "imageHash": content_hash,
-                    "collectedAt": now_iso(),
+                    "collectedAt": RUN_STARTED_AT,
                 })
                 print(f"Saved: {filename}")
 
@@ -602,8 +667,9 @@ async def main_async():
         await browser.close()
 
     combined = new_items + existing_items
-    random.shuffle(combined)
-    final_items = combined[:MAX_GIF_ITEMS]
+    # Most recently collected first. The page shows this order on load; only the
+    # Shuffle button randomizes it (in the browser).
+    final_items = sort_newest_first(combined)[:MAX_GIF_ITEMS]
 
     remove_unused_files(final_items)
 
