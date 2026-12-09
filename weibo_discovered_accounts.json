@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T12:39:55.144654+08:00",
+  "updatedAt": "2026-12-09T15:40:20.269345+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -363,6 +363,21 @@
       "discoveredBy": "侯明昊尖叫之夜"
     },
     {
+      "uid": "1497418417",
+      "name": "掌上温岭",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "3",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "温岭市融媒体中心官方微博",
+      "firstSeen": "2026-12-09T15:40:20.269345+08:00",
+      "lastSeen": "2026-12-09T15:38:45+08:00",
+      "lastMentionPostId": "5374239152278142",
+      "discoveredBy": "侯明昊尖叫之夜"
+    },
+    {
       "uid": "1843633441",
       "name": "搜狐娱乐",
       "classification": "Verified Brand",
@@ -600,6 +615,21 @@
       "firstSeen": "2026-11-20T15:39:16.244753+08:00",
       "lastSeen": "2026-12-05T22:33:05+08:00",
       "lastMentionPostId": "5372893875667208",
+      "discoveredBy": "侯明昊活动"
+    },
+    {
+      "uid": "7735882618",
+      "name": "银河左岸-",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "2",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "银河左岸官方微博",
+      "firstSeen": "2026-12-09T15:40:20.269345+08:00",
+      "lastSeen": "2026-12-09T14:00:28+08:00",
+      "lastMentionPostId": "5374214416893858",
       "discoveredBy": "侯明昊活动"
     },
     {
