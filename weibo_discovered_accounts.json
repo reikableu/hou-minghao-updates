@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T00:39:49.900448+08:00",
+  "updatedAt": "2026-12-10T02:25:17.713140+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -328,8 +328,8 @@
       "autoDiscovered": true,
       "verificationDescription": "安徽广播电视台安徽视讯官方微博",
       "firstSeen": "2026-12-02T12:39:47.832739+08:00",
-      "lastSeen": "2026-12-09T13:42:08+08:00",
-      "lastMentionPostId": "5374209805255757",
+      "lastSeen": "2026-12-09T14:22:16+08:00",
+      "lastMentionPostId": "5374219909071368",
       "discoveredBy": "侯明昊盛典"
     },
     {
@@ -436,6 +436,21 @@
       "lastSeen": "2026-12-05T18:11:59+08:00",
       "lastMentionPostId": "5372828161409363",
       "discoveredBy": "侯明昊盛典"
+    },
+    {
+      "uid": "2387903701",
+      "name": "明星爱街拍",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "7",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "新浪娱乐明星爱街拍官方微博",
+      "firstSeen": "2026-12-10T02:25:17.713140+08:00",
+      "lastSeen": "2026-12-09T12:49:20+08:00",
+      "lastMentionPostId": "5374196515606461",
+      "discoveredBy": "侯明昊活动"
     },
     {
       "uid": "1667999147",
