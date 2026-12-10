@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T09:40:13.525350+08:00",
+  "updatedAt": "2026-12-10T12:39:53.800551+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -30,6 +30,21 @@
       "firstSeen": "2026-12-07T21:40:19.504102+08:00",
       "lastSeen": "2026-12-07T18:42:36+08:00",
       "lastMentionPostId": "5373560642340564",
+      "discoveredBy": "侯明昊活动"
+    },
+    {
+      "uid": "7954477778",
+      "name": "PLUG-INPET",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "2",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "PLUG-IN PET官方微博",
+      "firstSeen": "2026-12-10T12:39:53.800551+08:00",
+      "lastSeen": "2026-12-10T11:00:00+08:00",
+      "lastMentionPostId": "5374531389883424",
       "discoveredBy": "侯明昊活动"
     },
     {
