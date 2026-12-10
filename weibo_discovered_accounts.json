@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T12:39:53.800551+08:00",
+  "updatedAt": "2026-12-10T15:40:08.744454+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -333,6 +333,21 @@
       "discoveredBy": "侯明昊尖叫之夜"
     },
     {
+      "uid": "1782599645",
+      "name": "安徽卫视",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "3",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "安徽卫视官方微博",
+      "firstSeen": "2026-12-10T15:40:08.744454+08:00",
+      "lastSeen": "2026-12-10T13:20:01+08:00",
+      "lastMentionPostId": "5374566626756884",
+      "discoveredBy": "侯明昊活动"
+    },
+    {
       "uid": "2535760180",
       "name": "安徽视讯",
       "classification": "Verified Brand",
@@ -343,9 +358,9 @@
       "autoDiscovered": true,
       "verificationDescription": "安徽广播电视台安徽视讯官方微博",
       "firstSeen": "2026-12-02T12:39:47.832739+08:00",
-      "lastSeen": "2026-12-09T14:22:16+08:00",
-      "lastMentionPostId": "5374219909071368",
-      "discoveredBy": "侯明昊盛典"
+      "lastSeen": "2026-12-10T15:09:41+08:00",
+      "lastMentionPostId": "5374594223706886",
+      "discoveredBy": "侯明昊活动"
     },
     {
       "uid": "1952433323",
