@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T18:39:41.941501+08:00",
+  "updatedAt": "2026-12-11T21:39:33.874124+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -136,6 +136,21 @@
       "lastSeen": "2026-11-27T10:00:00+08:00",
       "lastMentionPostId": "5369805248140881",
       "discoveredBy": "侯明昊盛典"
+    },
+    {
+      "uid": "1767910704",
+      "name": "东方卫视番茄台",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "3",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "上海广播电视台东方娱乐传媒",
+      "firstSeen": "2026-12-11T21:39:33.874124+08:00",
+      "lastSeen": "2026-12-11T21:17:27+08:00",
+      "lastMentionPostId": "5375049164654445",
+      "discoveredBy": "侯明昊活动"
     },
     {
       "uid": "2010802407",
