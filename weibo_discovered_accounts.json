@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T09:39:41.706796+08:00",
+  "updatedAt": "2026-12-12T12:39:42.463371+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -376,6 +376,21 @@
       "lastSeen": "2026-12-10T15:09:41+08:00",
       "lastMentionPostId": "5374594223706886",
       "discoveredBy": "侯明昊盛典"
+    },
+    {
+      "uid": "7393253465",
+      "name": "岛ISLAND画报",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "3",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "《岛ISLAND画报》官方微博",
+      "firstSeen": "2026-12-12T12:39:42.463371+08:00",
+      "lastSeen": "2026-12-12T12:30:27+08:00",
+      "lastMentionPostId": "5375278927839822",
+      "discoveredBy": "侯明昊活动"
     },
     {
       "uid": "1952433323",
