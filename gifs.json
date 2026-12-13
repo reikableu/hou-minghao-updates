@@ -1,8 +1,21 @@
 {
-  "lastUpdated": "2026-12-13T19:01:57+08:00",
-  "status": "GIF update: 0 new, 18 failed, 168 total items",
-  "total": 168,
+  "lastUpdated": "2026-12-13T22:02:51+08:00",
+  "status": "GIF update: 1 new, 18 failed, 169 total items",
+  "total": 169,
   "items": [
+    {
+      "id": "wb_live_5374587756874131_0",
+      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5374587756874131_0_830561715d32.gif",
+      "remoteImage": "https://f.video.weibocdn.com/o0/8HjAGvyGlx08D1StHHSw01041200IhPQ0E010.mp4?label=mp4_720p&template=720x1280.24.0&ori=0&ps=1CwnkDw1GXwCQx&Expires=1797173892&ssig=H4CspgdEnt&KID=unistore,video",
+      "sourceUrl": "https://m.weibo.cn/status/5374587756874131",
+      "platform": "Weibo",
+      "source": "Weibo (@猫树主义丨侯明昊)",
+      "title": "GIF by @猫树主义丨侯明昊: 𝟐𝟔𝟏𝟐𝟎𝟗｜𝐍𝐊𝐆🛫 顺毛咪呀 - #侯明昊# - #今日星拍放送#",
+      "date": "2026-12-10T14:43:59+08:00",
+      "origin": "Weibo Media",
+      "imageHash": "830561715d32ca924bdbf4e1edb0c85473fbec477dde0721859bd30c5c540d3e",
+      "collectedAt": "2026-12-13T21:58:03+08:00"
+    },
     {
       "id": "wb_live_5375663838072633_0",
       "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5375663838072633_0_01e93e43c832.gif",
