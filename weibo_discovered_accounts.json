@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T11:59:43.562949+08:00",
+  "updatedAt": "2026-12-14T12:39:42.588286+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -673,9 +673,9 @@
       "autoDiscovered": true,
       "verificationDescription": "电视剧《逍遥》官方账号",
       "firstSeen": "2026-12-03T21:40:57.391997+08:00",
-      "lastSeen": "2026-12-03T14:00:44+08:00",
-      "lastMentionPostId": "5372040156811031",
-      "discoveredBy": "侯明昊尖叫之夜"
+      "lastSeen": "2026-12-14T12:00:00+08:00",
+      "lastMentionPostId": "5375996041364716",
+      "discoveredBy": "侯明昊颁奖"
     },
     {
       "uid": "5633596000",
@@ -691,6 +691,21 @@
       "lastSeen": "2026-12-01T17:49:27+08:00",
       "lastMentionPostId": "5371372940559383",
       "discoveredBy": "侯明昊活动"
+    },
+    {
+      "uid": "1816509270",
+      "name": "美肤宝MEIFUBAO",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "2",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "美肤宝官方微博",
+      "firstSeen": "2026-12-14T12:39:42.588286+08:00",
+      "lastSeen": "2026-12-14T10:05:01+08:00",
+      "lastMentionPostId": "5375967103033782",
+      "discoveredBy": "侯明昊盛典"
     },
     {
       "uid": "3182423937",
