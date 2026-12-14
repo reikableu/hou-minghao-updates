@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T00:39:54.016338+08:00",
+  "updatedAt": "2026-12-15T03:39:51.732290+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -751,6 +751,21 @@
       "lastSeen": "2026-12-14T17:03:36+08:00",
       "lastMentionPostId": "5376072444805763",
       "discoveredBy": "侯明昊颁奖"
+    },
+    {
+      "uid": "6192935507",
+      "name": "青流娱乐",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "3",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "青流视频娱乐官方微博",
+      "firstSeen": "2026-12-15T03:39:51.732290+08:00",
+      "lastSeen": "2026-12-14T18:20:08+08:00",
+      "lastMentionPostId": "5376091703477985",
+      "discoveredBy": "侯明昊活动"
     },
     {
       "uid": "1223849864",
