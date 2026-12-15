@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T12:39:48.295009+08:00",
+  "updatedAt": "2026-12-15T15:39:44.012721+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -253,9 +253,9 @@
       "autoDiscovered": true,
       "verificationDescription": "北京广播电视台“北京时间”官方微博",
       "firstSeen": "2026-12-06T00:39:26.981896+08:00",
-      "lastSeen": "2026-12-05T21:51:02+08:00",
-      "lastMentionPostId": "5372883287414607",
-      "discoveredBy": "侯明昊颁奖"
+      "lastSeen": "2026-12-15T15:39:16+08:00",
+      "lastMentionPostId": "5376413607658183",
+      "discoveredBy": "侯明昊尖叫之夜"
     },
     {
       "uid": "1847173797",
@@ -315,6 +315,21 @@
       "firstSeen": "2026-11-17T12:52:24.699166+08:00",
       "lastSeen": "2026-11-16T15:49:11+08:00",
       "lastMentionPostId": "5365906857265797",
+      "discoveredBy": "侯明昊活动"
+    },
+    {
+      "uid": "7735105675",
+      "name": "央视网文娱",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "3",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "央视网文娱官方微博",
+      "firstSeen": "2026-12-15T15:39:44.012721+08:00",
+      "lastSeen": "2026-12-15T14:35:13+08:00",
+      "lastMentionPostId": "5376397488950456",
       "discoveredBy": "侯明昊活动"
     },
     {
