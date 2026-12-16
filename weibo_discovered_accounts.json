@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T18:40:05.391564+08:00",
+  "updatedAt": "2026-12-16T21:42:12.981172+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -60,7 +60,7 @@
       "firstSeen": "2026-12-16T17:21:58.309373+08:00",
       "lastSeen": "2026-12-16T16:25:41+08:00",
       "lastMentionPostId": "5376787676662877",
-      "discoveredBy": "侯明昊颁奖"
+      "discoveredBy": "侯明昊Prada"
     },
     {
       "uid": "1765870915",
@@ -268,9 +268,9 @@
       "autoDiscovered": true,
       "verificationDescription": "北京广播电视台“北京时间”官方微博",
       "firstSeen": "2026-12-06T00:39:26.981896+08:00",
-      "lastSeen": "2026-12-15T15:39:16+08:00",
-      "lastMentionPostId": "5376413607658183",
-      "discoveredBy": "侯明昊颁奖"
+      "lastSeen": "2026-12-16T20:15:20+08:00",
+      "lastMentionPostId": "5376845470242550",
+      "discoveredBy": "侯明昊红毯"
     },
     {
       "uid": "1847173797",
@@ -301,6 +301,21 @@
       "lastSeen": "2026-12-05T21:12:32+08:00",
       "lastMentionPostId": "5372873598306860",
       "discoveredBy": "侯明昊尖叫之夜"
+    },
+    {
+      "uid": "1043320390",
+      "name": "半岛晨报",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "3",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "半岛晨报官方微博",
+      "firstSeen": "2026-12-16T21:42:12.981172+08:00",
+      "lastSeen": "2026-12-16T10:00:00+08:00",
+      "lastMentionPostId": "5376690617322348",
+      "discoveredBy": "侯明昊颁奖"
     },
     {
       "uid": "7010368671",
@@ -388,9 +403,9 @@
       "autoDiscovered": true,
       "verificationDescription": "安徽卫视官方微博",
       "firstSeen": "2026-12-10T15:40:08.744454+08:00",
-      "lastSeen": "2026-12-10T13:20:01+08:00",
-      "lastMentionPostId": "5374566626756884",
-      "discoveredBy": "侯明昊盛典"
+      "lastSeen": "2026-12-16T19:20:06+08:00",
+      "lastMentionPostId": "5376831572414831",
+      "discoveredBy": "侯明昊红毯"
     },
     {
       "uid": "2535760180",
