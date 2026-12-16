@@ -1,8 +1,21 @@
 {
-  "lastUpdated": "2026-12-16T22:09:42+08:00",
-  "status": "GIF update: 0 new, 18 failed, 172 total items",
-  "total": 172,
+  "lastUpdated": "2026-12-17T01:05:44+08:00",
+  "status": "GIF update: 1 new, 18 failed, 173 total items",
+  "total": 173,
   "items": [
+    {
+      "id": "wb_live_5376888591615442_0",
+      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5376888591615442_0_ff9ca0a22afe.gif",
+      "remoteImage": "https://video.weibo.com/media/play?livephoto=https%3A%2F%2Flivephoto.us.sinaimg.cn%2F002sVM8wgx08Dc0lxmu30f0f0100dvHB0k01.mov",
+      "sourceUrl": "https://m.weibo.cn/status/5376888591615442",
+      "platform": "Weibo",
+      "source": "Weibo (@-是个小甜豆-)",
+      "title": "GIF by @-是个小甜豆-: 有人懂这个挑眉吗",
+      "date": "2026-12-16T23:06:41+08:00",
+      "origin": "Weibo Media",
+      "imageHash": "ff9ca0a22afe698feaae4fa363e73e4811d168c38d87ec60429bddc417d41d31",
+      "collectedAt": "2026-12-17T01:02:49+08:00"
+    },
     {
       "id": "wb_live_5376808532841078_0",
       "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5376808532841078_0_26459b298d24.gif",
