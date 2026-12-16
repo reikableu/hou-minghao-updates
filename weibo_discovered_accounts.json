@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T09:39:29.042549+08:00",
+  "updatedAt": "2026-12-16T12:39:36.661072+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -481,6 +481,21 @@
       "lastSeen": "2026-12-05T16:31:22+08:00",
       "lastMentionPostId": "5372802842232606",
       "discoveredBy": "侯明昊红毯"
+    },
+    {
+      "uid": "1642591402",
+      "name": "新浪娱乐",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "3",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "新浪娱乐频道官方微博",
+      "firstSeen": "2026-12-16T12:39:36.661072+08:00",
+      "lastSeen": "2026-12-16T11:00:02+08:00",
+      "lastMentionPostId": "5376705725730570",
+      "discoveredBy": "侯明昊盛典"
     },
     {
       "uid": "1765148101",
