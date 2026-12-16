@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:39:51.549640+08:00",
+  "updatedAt": "2026-12-16T17:21:58.309373+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -46,6 +46,21 @@
       "lastSeen": "2026-12-10T11:00:00+08:00",
       "lastMentionPostId": "5374531389883424",
       "discoveredBy": "侯明昊活动"
+    },
+    {
+      "uid": "5813211408",
+      "name": "Prada普拉达",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "2",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "普拉达时装商业（上海）有限公司",
+      "firstSeen": "2026-12-16T17:21:58.309373+08:00",
+      "lastSeen": "2026-12-16T16:25:41+08:00",
+      "lastMentionPostId": "5376787676662877",
+      "discoveredBy": "侯明昊颁奖"
     },
     {
       "uid": "1765870915",
