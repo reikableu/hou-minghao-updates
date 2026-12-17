@@ -1,8 +1,21 @@
 {
-  "lastUpdated": "2026-12-17T07:09:11+08:00",
-  "status": "GIF update: 0 new, 18 failed, 173 total items",
-  "total": 173,
+  "lastUpdated": "2026-12-17T10:04:37+08:00",
+  "status": "GIF update: 1 new, 18 failed, 174 total items",
+  "total": 174,
   "items": [
+    {
+      "id": "wb_live_5376834852095127_4",
+      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5376834852095127_4_0d32ff8215dd.gif",
+      "remoteImage": "https://f.video.weibocdn.com/o0/RUwxtptrlx08DcAcrfMA01041200HTzV0E010.mp4?label=mp4_720p&template=720x1280.24.0&ori=0&ps=1CwnkDw1GXwCQx&Expires=1797476438&ssig=vtz%2FrXF7DJ&KID=unistore,video",
+      "sourceUrl": "https://m.weibo.cn/status/5376834852095127",
+      "platform": "Weibo",
+      "source": "Weibo (@Everglow_侯明昊)",
+      "title": "GIF by @Everglow_侯明昊: - 𝟐𝟔𝟏𝟐𝟏𝟔 国剧盛典 感受 @侯明昊 #侯明昊国剧盛典# / #2026国剧盛典# / #今日星拍放送#",
+      "date": "2026-12-16T19:33:08+08:00",
+      "origin": "Weibo Media",
+      "imageHash": "0d32ff8215dda876ef87347a277da0c1095c18b8bf2a2fd66642538671fa6cbb",
+      "collectedAt": "2026-12-17T10:00:07+08:00"
+    },
     {
       "id": "wb_live_5376888591615442_0",
       "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5376888591615442_0_ff9ca0a22afe.gif",
