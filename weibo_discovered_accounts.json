@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T15:40:01.558248+08:00",
+  "updatedAt": "2026-12-17T18:40:12.387123+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -16,6 +16,21 @@
       "lastSeen": "2026-12-07T16:40:41+08:00",
       "lastMentionPostId": "5373529964937489",
       "discoveredBy": "侯明昊尖叫之夜"
+    },
+    {
+      "uid": "7728002071",
+      "name": "CASETiFY",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "2",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "CASETiFY官方微博",
+      "firstSeen": "2026-12-17T18:40:12.387123+08:00",
+      "lastSeen": "2026-12-17T18:12:25+08:00",
+      "lastMentionPostId": "5377176925111286",
+      "discoveredBy": "侯明昊活动"
     },
     {
       "uid": "2810967624",
