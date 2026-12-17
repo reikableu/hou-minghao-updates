@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-17T13:02:21+08:00",
+  "lastUpdated": "2026-12-17T14:56:13+08:00",
   "status": "Completed: 83 sources successful, 0 failed",
   "translationStatus": {
-    "translationsAdded": 20,
-    "postsTranslatedThisRun": 10,
+    "translationsAdded": 0,
+    "postsTranslatedThisRun": 0,
     "rateLimited": false,
     "providersUsed": {
       "Google": 0,
-      "MyMemory": 20
+      "MyMemory": 0
     }
   },
   "sourceStatus": [
@@ -15,499 +15,499 @@
       "source": "Weibo @侯明昊工作室",
       "status": "Success",
       "itemsFound": 11,
-      "checkedAt": "2026-12-17T12:40:15.755152+08:00"
+      "checkedAt": "2026-12-17T14:36:07.867224+08:00"
     },
     {
       "source": "Weibo @侯明昊",
       "status": "Success",
       "itemsFound": 10,
-      "checkedAt": "2026-12-17T12:40:18.865032+08:00"
+      "checkedAt": "2026-12-17T14:36:11.013379+08:00"
     },
     {
       "source": "Weibo @Monkey是猪不是侯",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:40:22.820248+08:00"
+      "checkedAt": "2026-12-17T14:36:15.053544+08:00"
     },
     {
       "source": "Weibo @旭东食品",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:40:25.721524+08:00"
+      "checkedAt": "2026-12-17T14:36:18.029004+08:00"
     },
     {
       "source": "Weibo @海信电视",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:40:28.030357+08:00"
+      "checkedAt": "2026-12-17T14:36:20.377743+08:00"
     },
     {
       "source": "Weibo @olayks立时",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:40:30.368430+08:00"
+      "checkedAt": "2026-12-17T14:36:22.724596+08:00"
     },
     {
       "source": "Weibo @美肤宝MEIFUBAO",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:40:32.690719+08:00"
+      "checkedAt": "2026-12-17T14:36:25.073153+08:00"
     },
     {
       "source": "Weibo @DearIrean独特艾琳",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:40:35.003806+08:00"
+      "checkedAt": "2026-12-17T14:36:27.423811+08:00"
     },
     {
       "source": "Weibo @好流Official",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:40:37.923758+08:00"
+      "checkedAt": "2026-12-17T14:36:30.367525+08:00"
     },
     {
       "source": "Weibo @HM中国",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:40:40.272693+08:00"
+      "checkedAt": "2026-12-17T14:36:32.705979+08:00"
     },
     {
       "source": "Weibo @珀芙研",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:40:44.999523+08:00"
+      "checkedAt": "2026-12-17T14:36:37.545401+08:00"
     },
     {
       "source": "Weibo @棉致MIANZHI",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:40:47.334689+08:00"
+      "checkedAt": "2026-12-17T14:36:39.937717+08:00"
     },
     {
       "source": "Weibo @千层雪Viennetta",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:40:50.235809+08:00"
+      "checkedAt": "2026-12-17T14:36:42.864410+08:00"
     },
     {
       "source": "Weibo @MAC魅可",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:40:53.135985+08:00"
+      "checkedAt": "2026-12-17T14:36:45.821561+08:00"
     },
     {
       "source": "Weibo @fino芬浓",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:40:56.153080+08:00"
+      "checkedAt": "2026-12-17T14:36:48.872720+08:00"
     },
     {
       "source": "Weibo @珍宝珠ChupaChups",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:40:58.458992+08:00"
+      "checkedAt": "2026-12-17T14:36:51.218439+08:00"
     },
     {
       "source": "Weibo @CASETiFY",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:41:00.774462+08:00"
+      "checkedAt": "2026-12-17T14:36:53.556156+08:00"
     },
     {
       "source": "Weibo @PLUG-INPET",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:41:03.702107+08:00"
+      "checkedAt": "2026-12-17T14:36:56.480130+08:00"
     },
     {
       "source": "Weibo @Immortalis",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2026-12-17T12:41:06.057135+08:00"
+      "checkedAt": "2026-12-17T14:36:58.905985+08:00"
     },
     {
       "source": "Weibo @Biorrier",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:41:10.865061+08:00"
+      "checkedAt": "2026-12-17T14:37:03.663502+08:00"
     },
     {
       "source": "Weibo @旭东百里挑一",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:41:14.296394+08:00"
+      "checkedAt": "2026-12-17T14:37:06.876685+08:00"
     },
     {
       "source": "Weibo @W中文版",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:41:17.217701+08:00"
+      "checkedAt": "2026-12-17T14:37:09.829908+08:00"
     },
     {
       "source": "Weibo @微博之夜",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:41:27.676763+08:00"
+      "checkedAt": "2026-12-17T14:37:20.655359+08:00"
     },
     {
       "source": "Weibo @微博音乐盛典",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:41:34.951522+08:00"
+      "checkedAt": "2026-12-17T14:37:28.007004+08:00"
     },
     {
       "source": "Weibo @新华网",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:41:39.730115+08:00"
+      "checkedAt": "2026-12-17T14:37:32.766153+08:00"
     },
     {
       "source": "Weibo @和颂传媒",
       "status": "Success",
       "itemsFound": 3,
-      "checkedAt": "2026-12-17T12:41:46.017779+08:00"
+      "checkedAt": "2026-12-17T14:37:38.380976+08:00"
     },
     {
       "source": "Weibo @Prada普拉达",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2026-12-17T12:42:00.838303+08:00"
+      "checkedAt": "2026-12-17T14:37:54.349107+08:00"
     },
     {
       "source": "Weibo @Buccellati布契拉提",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2026-12-17T12:42:22.192122+08:00"
+      "checkedAt": "2026-12-17T14:38:17.674682+08:00"
     },
     {
       "source": "Weibo @Chopard萧邦",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:42:36.147620+08:00"
+      "checkedAt": "2026-12-17T14:38:32.355939+08:00"
     },
     {
       "source": "Weibo @PLUG-INPET",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:42:52.587513+08:00"
+      "checkedAt": "2026-12-17T14:38:49.685801+08:00"
     },
     {
       "source": "Weibo @VOGUE服饰与美容",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:43:05.569938+08:00"
+      "checkedAt": "2026-12-17T14:39:03.365235+08:00"
     },
     {
       "source": "Weibo @Z视介",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:43:25.222840+08:00"
+      "checkedAt": "2026-12-17T14:39:24.112040+08:00"
     },
     {
       "source": "Weibo @fino芬浓官方微博",
       "status": "Success",
       "itemsFound": 8,
-      "checkedAt": "2026-12-17T12:43:39.977307+08:00"
+      "checkedAt": "2026-12-17T14:39:40.492949+08:00"
     },
     {
       "source": "Weibo @itTIME国际精表",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2026-12-17T12:44:00.502630+08:00"
+      "checkedAt": "2026-12-17T14:40:01.893725+08:00"
     },
     {
       "source": "Weibo @olayks立时",
       "status": "Success",
       "itemsFound": 6,
-      "checkedAt": "2026-12-17T12:44:17.765884+08:00"
+      "checkedAt": "2026-12-17T14:40:20.000886+08:00"
     },
     {
       "source": "Weibo @三福百货",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2026-12-17T12:44:34.154199+08:00"
+      "checkedAt": "2026-12-17T14:40:37.206531+08:00"
     },
     {
       "source": "Weibo @东方卫视番茄台",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:44:50.541505+08:00"
+      "checkedAt": "2026-12-17T14:40:54.425425+08:00"
     },
     {
       "source": "Weibo @中国台州网",
       "status": "Success",
-      "itemsFound": 1,
-      "checkedAt": "2026-12-17T12:45:05.297134+08:00"
+      "itemsFound": 0,
+      "checkedAt": "2026-12-17T14:41:09.096752+08:00"
     },
     {
       "source": "Weibo @中新文娱",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2026-12-17T12:45:23.322502+08:00"
+      "checkedAt": "2026-12-17T14:41:29.616856+08:00"
     },
     {
       "source": "Weibo @中网传播",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:45:44.041664+08:00"
+      "checkedAt": "2026-12-17T14:41:51.529570+08:00"
     },
     {
       "source": "Weibo @全球星榜-筑和",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:46:06.348945+08:00"
+      "checkedAt": "2026-12-17T14:42:13.939548+08:00"
     },
     {
       "source": "Weibo @北京文艺广播",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:46:22.814123+08:00"
+      "checkedAt": "2026-12-17T14:42:31.146261+08:00"
     },
     {
       "source": "Weibo @北京日报",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:46:37.619418+08:00"
+      "checkedAt": "2026-12-17T14:42:48.479500+08:00"
     },
     {
       "source": "Weibo @北京时间",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:46:59.884836+08:00"
+      "checkedAt": "2026-12-17T14:43:11.775613+08:00"
     },
     {
       "source": "Weibo @北京晚报时尚",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:47:18.832371+08:00"
+      "checkedAt": "2026-12-17T14:43:30.062252+08:00"
     },
     {
       "source": "Weibo @北京青年报",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:47:39.189695+08:00"
+      "checkedAt": "2026-12-17T14:43:51.514383+08:00"
     },
     {
       "source": "Weibo @半岛晨报",
       "status": "Success",
-      "itemsFound": 1,
-      "checkedAt": "2026-12-17T12:47:57.248941+08:00"
+      "itemsFound": 2,
+      "checkedAt": "2026-12-17T14:44:08.778143+08:00"
     },
     {
       "source": "Weibo @大象新闻",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:48:17.781530+08:00"
+      "checkedAt": "2026-12-17T14:44:27.824299+08:00"
     },
     {
       "source": "Weibo @央视网文娱",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2026-12-17T12:48:40.830630+08:00"
+      "checkedAt": "2026-12-17T14:44:49.465521+08:00"
     },
     {
       "source": "Weibo @娱情Lab",
       "status": "Success",
       "itemsFound": 4,
-      "checkedAt": "2026-12-17T12:48:54.747273+08:00"
+      "checkedAt": "2026-12-17T14:45:04.154564+08:00"
     },
     {
       "source": "Weibo @娱理",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:49:10.502770+08:00"
+      "checkedAt": "2026-12-17T14:45:20.560510+08:00"
     },
     {
       "source": "Weibo @安徽卫视",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:49:28.068155+08:00"
+      "checkedAt": "2026-12-17T14:45:38.873386+08:00"
     },
     {
       "source": "Weibo @安徽视讯",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:49:43.716937+08:00"
+      "checkedAt": "2026-12-17T14:45:54.477807+08:00"
     },
     {
       "source": "Weibo @岛ISLAND画报",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2026-12-17T12:50:03.432129+08:00"
+      "checkedAt": "2026-12-17T14:46:16.810227+08:00"
     },
     {
       "source": "Weibo @平顶山身边事",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2026-12-17T12:50:22.385540+08:00"
+      "checkedAt": "2026-12-17T14:46:36.618999+08:00"
     },
     {
       "source": "Weibo @广西日报",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:50:38.876296+08:00"
+      "checkedAt": "2026-12-17T14:46:53.847272+08:00"
     },
     {
       "source": "Weibo @戏骨",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:51:01.805516+08:00"
+      "checkedAt": "2026-12-17T14:47:15.326754+08:00"
     },
     {
       "source": "Weibo @掌上温岭",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:51:15.766501+08:00"
+      "checkedAt": "2026-12-17T14:47:30.105905+08:00"
     },
     {
       "source": "Weibo @搜狐娱乐",
       "status": "Success",
-      "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:51:38.029778+08:00"
+      "itemsFound": 1,
+      "checkedAt": "2026-12-17T14:47:52.523353+08:00"
     },
     {
       "source": "Weibo @新浪娱乐",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2026-12-17T12:51:52.824769+08:00"
+      "checkedAt": "2026-12-17T14:48:08.021581+08:00"
     },
     {
       "source": "Weibo @新浪时尚",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:52:09.226208+08:00"
+      "checkedAt": "2026-12-17T14:48:23.601960+08:00"
     },
     {
       "source": "Weibo @新浪综艺",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:52:25.631897+08:00"
+      "checkedAt": "2026-12-17T14:48:44.162866+08:00"
     },
     {
       "source": "Weibo @明星爱街拍",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:52:40.387377+08:00"
+      "checkedAt": "2026-12-17T14:48:58.867901+08:00"
     },
     {
       "source": "Weibo @智族",
       "status": "Success",
-      "itemsFound": 3,
-      "checkedAt": "2026-12-17T12:52:55.931748+08:00"
+      "itemsFound": 4,
+      "checkedAt": "2026-12-17T14:49:15.192075+08:00"
     },
     {
       "source": "Weibo @杭州日报",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:53:13.101758+08:00"
+      "checkedAt": "2026-12-17T14:49:33.229653+08:00"
     },
     {
       "source": "Weibo @欢网大数据",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:53:33.902890+08:00"
+      "checkedAt": "2026-12-17T14:49:55.554093+08:00"
     },
     {
       "source": "Weibo @歌曲派递员",
       "status": "Success",
       "itemsFound": 3,
-      "checkedAt": "2026-12-17T12:53:54.528875+08:00"
+      "checkedAt": "2026-12-17T14:50:17.974602+08:00"
     },
     {
       "source": "Weibo @江诗丹顿",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2026-12-17T12:54:09.292219+08:00"
+      "checkedAt": "2026-12-17T14:50:33.500585+08:00"
     },
     {
       "source": "Weibo @润百颜",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:54:27.330265+08:00"
+      "checkedAt": "2026-12-17T14:50:52.396828+08:00"
     },
     {
       "source": "Weibo @深圳卫视",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:54:47.069903+08:00"
+      "checkedAt": "2026-12-17T14:51:13.903414+08:00"
     },
     {
       "source": "Weibo @爱奇艺",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:55:04.333408+08:00"
+      "checkedAt": "2026-12-17T14:51:32.875494+08:00"
     },
     {
       "source": "Weibo @狐厂大拷问",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2026-12-17T12:55:23.189256+08:00"
+      "checkedAt": "2026-12-17T14:51:49.315754+08:00"
     },
     {
       "source": "Weibo @环球时报",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:55:37.135846+08:00"
+      "checkedAt": "2026-12-17T14:52:04.070376+08:00"
     },
     {
       "source": "Weibo @电视剧逍遥",
       "status": "Success",
       "itemsFound": 3,
-      "checkedAt": "2026-12-17T12:55:56.809225+08:00"
+      "checkedAt": "2026-12-17T14:52:23.839678+08:00"
     },
     {
       "source": "Weibo @社会化营销快讯",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:56:12.419982+08:00"
+      "checkedAt": "2026-12-17T14:52:40.244660+08:00"
     },
     {
       "source": "Weibo @美肤宝MEIFUBAO",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2026-12-17T12:56:28.064869+08:00"
+      "checkedAt": "2026-12-17T14:52:56.695458+08:00"
     },
     {
       "source": "Weibo @腾讯娱乐",
       "status": "Success",
       "itemsFound": 3,
-      "checkedAt": "2026-12-17T12:56:50.420713+08:00"
+      "checkedAt": "2026-12-17T14:53:19.970601+08:00"
     },
     {
       "source": "Weibo @银河左岸-",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:57:08.572718+08:00"
+      "checkedAt": "2026-12-17T14:53:38.907482+08:00"
     },
     {
       "source": "Weibo @雀骨官微",
       "status": "Success",
       "itemsFound": 3,
-      "checkedAt": "2026-12-17T12:57:24.169870+08:00"
+      "checkedAt": "2026-12-17T14:53:55.235838+08:00"
     },
     {
       "source": "Weibo @青流娱乐",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:57:38.069770+08:00"
+      "checkedAt": "2026-12-17T14:54:09.941064+08:00"
     },
     {
       "source": "Weibo @风度mensuno",
       "status": "Success",
-      "itemsFound": 1,
-      "checkedAt": "2026-12-17T12:57:53.759039+08:00"
+      "itemsFound": 0,
+      "checkedAt": "2026-12-17T14:54:26.247640+08:00"
     },
     {
       "source": "Weibo @麦穗视频",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-17T12:58:14.370377+08:00"
+      "checkedAt": "2026-12-17T14:54:47.695375+08:00"
     },
     {
       "source": "Hou Minghao X List",
       "status": "Success",
       "itemsFound": 28,
-      "checkedAt": "2026-12-17T12:58:32.372921+08:00"
+      "checkedAt": "2026-12-17T14:55:08.283855+08:00"
     }
   ],
   "weiboUsernameCache": {
@@ -604,6 +604,234 @@
     "9150715932": "GQofficial"
   },
   "posts": [
+    {
+      "id": "27a275267f4031f44575",
+      "platform": "X",
+      "source": "Hou Minghao X Updates",
+      "author": "@HouMinghaobase",
+      "title": "17.12.2026 | Chengdu · Bvlgari Event So many fans have gathered in Chengdu to welcome him. The love is real Hope everyone has a wonderful time today!…",
+      "excerpt": "17.12.2026 | Chengdu · Bvlgari Event So many fans have gathered in Chengdu to welcome him. The love is real Hope everyone has a wonderful time today! #HouMinghao #侯明昊 #Bvlgari",
+      "images": [],
+      "category": "X Update",
+      "date": "2026-12-17T14:48:06+08:00",
+      "url": "https://x.com/HouMinghaobase/status/2133454169940128098",
+      "official": false,
+      "verified": true,
+      "collectionMethod": "Automatic",
+      "videos": [],
+      "dateExact": false
+    },
+    {
+      "id": "ad0a216a87baeb4b1a00",
+      "platform": "Weibo",
+      "source": "Weibo @狐厂大拷问",
+      "title": "今日线下活动路透，黑色深v西装贵公子感",
+      "excerpt": "侯明昊今日线下活动路透，黑色深v西装贵公子感",
+      "images": [
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/98091c1eaf26c88b1982e970.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/a4bb748599842a0f0f17679f.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/2473d860c5e2a4b90d08f2e7.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/8c7dd1296b22c5cb2f21fcf8.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/b226d7fb715ce4f58fc27777.jpg"
+      ],
+      "videos": [
+        {
+          "id": "855c99fdbc1b88fde939fcad",
+          "kind": "live",
+          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/98091c1eaf26c88b1982e970.jpg",
+          "url": "https://cdn.jsdelivr.net/gh/reikableu/hou-minghao-updates@main/media/855c99fdbc1b88fde939fcad.mp4"
+        },
+        {
+          "id": "7c733680c8a13a8bec3ac92a",
+          "kind": "live",
+          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/a4bb748599842a0f0f17679f.jpg",
+          "url": "https://cdn.jsdelivr.net/gh/reikableu/hou-minghao-updates@main/media/7c733680c8a13a8bec3ac92a.mp4"
+        },
+        {
+          "id": "2e00bd5893d553e9a16d72c1",
+          "kind": "live",
+          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/2473d860c5e2a4b90d08f2e7.jpg",
+          "url": "https://cdn.jsdelivr.net/gh/reikableu/hou-minghao-updates@main/media/2e00bd5893d553e9a16d72c1.mp4"
+        },
+        {
+          "id": "c6d260fb51422972436e9105",
+          "kind": "live",
+          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/8c7dd1296b22c5cb2f21fcf8.jpg",
+          "url": "https://cdn.jsdelivr.net/gh/reikableu/hou-minghao-updates@main/media/c6d260fb51422972436e9105.mp4"
+        },
+        {
+          "id": "b806c5292ec51570f8f55952",
+          "kind": "video",
+          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/b226d7fb715ce4f58fc27777.jpg",
+          "duration": 8.149,
+          "url": "https://cdn.jsdelivr.net/gh/reikableu/hou-minghao-updates@main/media/b806c5292ec51570f8f55952.mp4"
+        }
+      ],
+      "category": "Event",
+      "sourceCategory": "Verified Brand",
+      "date": "2026-12-17T14:44:06+08:00",
+      "dateExact": true,
+      "dateSource": "detail",
+      "url": "https://m.weibo.cn/status/5377124500244177",
+      "official": false,
+      "verified": true,
+      "sourceUid": "6525010965",
+      "collectionMethod": "Weibo API",
+      "titleOriginal": "今日线下活动路透，黑色深v西装贵公子感",
+      "excerptOriginal": "侯明昊今日线下活动路透，黑色深v西装贵公子感"
+    },
+    {
+      "id": "6f8110cf7b8d534cebe8",
+      "platform": "X",
+      "source": "Hou Minghao X Updates",
+      "author": "@HouMinghaobase",
+      "title": "2026.12.17 | BVLGARI Event, Chengdu No rest days for our hardworking cat! Straight from last night’s win to shining in Chengdu today in a sleek black…",
+      "excerpt": "2026.12.17 | BVLGARI Event, Chengdu No rest days for our hardworking cat! Straight from last night’s win to shining in Chengdu today in a sleek black deep V-neck suit and BVLGARI. Always waving and sending hearts to fans—we’re so lucky to love Hou Minghao. #HouMinghao #侯明昊",
+      "images": [],
+      "category": "X Update",
+      "date": "2026-12-17T14:40:42+08:00",
+      "url": "https://x.com/HouMinghaobase/status/2133452308000432630",
+      "official": false,
+      "verified": true,
+      "collectionMethod": "Automatic",
+      "videos": [],
+      "dateExact": false
+    },
+    {
+      "id": "40b5bfbb97545ceef76f",
+      "platform": "Weibo",
+      "source": "Weibo @半岛晨报",
+      "title": "【 #国剧盛典# 红毯 你Pick哪位男艺人的骨相最绝？生图状态最佳 】 @任嘉伦Allen @侯明昊 @罗云熙Leo @田嘉瑞6 @曹骏JunCao @刘宇Yu_ @演员夏之光 @代旭 @张哲华1649 @我是马小宇 @王子奇是演员王子…",
+      "excerpt": "【 #国剧盛典# 红毯 你Pick哪位男艺人的骨相最绝？生图状态最佳 】 @任嘉伦Allen @侯明昊 @罗云熙Leo @田嘉瑞6 @曹骏JunCao @刘宇Yu_ @演员夏之光 @代旭 @张哲华1649 @我是马小宇 @王子奇是演员王子奇 @王皓祯 任嘉伦 侯明昊 罗云熙 田嘉瑞 曹骏 刘宇 夏之光 代旭 张哲华 马小宇 王子奇 王皓祯 网页链接",
+      "images": [],
+      "videos": [],
+      "category": "Event",
+      "sourceCategory": "Verified Brand",
+      "date": "2026-12-17T14:30:00+08:00",
+      "dateExact": true,
+      "dateSource": "detail",
+      "url": "https://m.weibo.cn/status/5377120952910761",
+      "official": false,
+      "verified": true,
+      "sourceUid": "1043320390",
+      "collectionMethod": "Weibo API",
+      "titleOriginal": "【 #国剧盛典# 红毯 你Pick哪位男艺人的骨相最绝？生图状态最佳 】 @任嘉伦Allen @侯明昊 @罗云熙Leo @田嘉瑞6 @曹骏JunCao @刘宇Yu_ @演员夏之光 @代旭 @张哲华1649 @我是马小宇 @王子奇是演员王子…",
+      "excerptOriginal": "【 #国剧盛典# 红毯 你Pick哪位男艺人的骨相最绝？生图状态最佳 】 @任嘉伦Allen @侯明昊 @罗云熙Leo @田嘉瑞6 @曹骏JunCao @刘宇Yu_ @演员夏之光 @代旭 @张哲华1649 @我是马小宇 @王子奇是演员王子奇 @王皓祯 任嘉伦 侯明昊 罗云熙 田嘉瑞 曹骏 刘宇 夏之光 代旭 张哲华 马小宇 王子奇 王皓祯 网页链接"
+    },
+    {
+      "id": "4ae4806ffbac073433ce",
+      "platform": "Weibo",
+      "source": "Weibo @搜狐娱乐",
+      "title": "@侯明昊 出席品牌活动，深V黑西装造型也太帅了吧！昨天参加国剧盛典，今天又来成都，超级忙碌但状态超好👍 搜狐娱乐的微博视频",
+      "excerpt": "@侯明昊 出席品牌活动，深V黑西装造型也太帅了吧！昨天参加国剧盛典，今天又来成都，超级忙碌但状态超好👍 搜狐娱乐的微博视频",
+      "images": [
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/8de63d356316ffbf16269c09.jpg"
+      ],
+      "videos": [
+        {
+          "id": "5401196c978ef2167327c61c",
+          "kind": "video",
+          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/8de63d356316ffbf16269c09.jpg",
+          "duration": 16.487,
+          "url": "https://cdn.jsdelivr.net/gh/reikableu/hou-minghao-updates@main/media/5401196c978ef2167327c61c.mp4"
+        }
+      ],
+      "category": "Event",
+      "sourceCategory": "Verified Brand",
+      "date": "2026-12-17T14:19:57+08:00",
+      "dateExact": true,
+      "dateSource": "detail",
+      "url": "https://m.weibo.cn/status/5377118428987522",
+      "official": false,
+      "verified": true,
+      "sourceUid": "1843633441",
+      "collectionMethod": "Weibo API",
+      "titleOriginal": "@侯明昊 出席品牌活动，深V黑西装造型也太帅了吧！昨天参加国剧盛典，今天又来成都，超级忙碌但状态超好👍 搜狐娱乐的微博视频",
+      "excerptOriginal": "@侯明昊 出席品牌活动，深V黑西装造型也太帅了吧！昨天参加国剧盛典，今天又来成都，超级忙碌但状态超好👍 搜狐娱乐的微博视频"
+    },
+    {
+      "id": "f9e6a5bcd2a249ccf717",
+      "platform": "Weibo",
+      "source": "Weibo @半岛晨报",
+      "title": "#2026最惊艳演唱会TOP100# 【 #新浪娱乐年度星光榜# 】2026最惊艳演唱会TOP100来了！恭喜 @我是梓渝_ @华晨宇yu @侯明昊 @种地吧何浩楠 @于适Yosh @十个勤天 @种地吧鹭卓 @TFBOYS-王源 @许飞…",
+      "excerpt": "#2026最惊艳演唱会TOP100# 【 #新浪娱乐年度星光榜# 】2026最惊艳演唱会TOP100来了！恭喜 @我是梓渝_ @华晨宇yu @侯明昊 @种地吧何浩楠 @于适Yosh @十个勤天 @种地吧鹭卓 @TFBOYS-王源 @许飞 @刘宇Yu_ 的演唱会获得本赛段的TOP10！快来为你心中的神仙现场打call！ 梓渝 华晨宇 侯明昊 何浩楠 于适yosh 十个勤天 鹭卓winner 王源 许飞 刘宇 网页链接",
+      "images": [],
+      "videos": [],
+      "category": "Event",
+      "sourceCategory": "Verified Brand",
+      "date": "2026-12-17T14:15:00+08:00",
+      "dateExact": true,
+      "dateSource": "detail",
+      "url": "https://m.weibo.cn/status/5377117178036546",
+      "official": false,
+      "verified": true,
+      "sourceUid": "1043320390",
+      "collectionMethod": "Weibo API",
+      "titleOriginal": "#2026最惊艳演唱会TOP100# 【 #新浪娱乐年度星光榜# 】2026最惊艳演唱会TOP100来了！恭喜 @我是梓渝_ @华晨宇yu @侯明昊 @种地吧何浩楠 @于适Yosh @十个勤天 @种地吧鹭卓 @TFBOYS-王源 @许飞…",
+      "excerptOriginal": "#2026最惊艳演唱会TOP100# 【 #新浪娱乐年度星光榜# 】2026最惊艳演唱会TOP100来了！恭喜 @我是梓渝_ @华晨宇yu @侯明昊 @种地吧何浩楠 @于适Yosh @十个勤天 @种地吧鹭卓 @TFBOYS-王源 @许飞 @刘宇Yu_ 的演唱会获得本赛段的TOP10！快来为你心中的神仙现场打call！ 梓渝 华晨宇 侯明昊 何浩楠 于适yosh 十个勤天 鹭卓winner 王源 许飞 刘宇 网页链接"
+    },
+    {
+      "id": "96a9f0b903dcb14b8edb",
+      "platform": "X",
+      "source": "Hou Minghao X Updates",
+      "author": "@neohou_feed",
+      "title": "New Melon The variety show “Mr. Magical Music 2” is scheduled to be filmed in January. #HouMinghao ’s name is among the potential lineup of invited a…",
+      "excerpt": "New Melon The variety show “Mr. Magical Music 2” is scheduled to be filmed in January. #HouMinghao ’s name is among the potential lineup of invited artists. #侯明昊",
+      "images": [
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/f31e33348a7f67b8b1d790a0.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/ab534ee63daea91c2ff4115d.jpg"
+      ],
+      "category": "X Update",
+      "date": "2026-12-17T14:06:27+08:00",
+      "url": "https://x.com/neohou_feed/status/2133443688059556235",
+      "official": false,
+      "verified": true,
+      "collectionMethod": "Automatic",
+      "videos": [],
+      "dateExact": false
+    },
+    {
+      "id": "0c3d05e2bf1fa5bd29a4",
+      "platform": "Weibo",
+      "source": "Weibo @娱情Lab",
+      "title": "#2026最惊艳演唱会TOP10# 丨 #饭点闲聊# 2026最惊艳演唱会TOP100第一轮已经决出TOP10，哪一场神仙现场是你的心头好？ 梓渝丨华晨宇丨侯明昊丨何浩楠丨于适丨十个勤天丨鹭卓丨王源丨许飞丨刘宇丨都喜欢 网页链接",
+      "excerpt": "#2026最惊艳演唱会TOP10# 丨 #饭点闲聊# 2026最惊艳演唱会TOP100第一轮已经决出TOP10，哪一场神仙现场是你的心头好？ 梓渝丨华晨宇丨侯明昊丨何浩楠丨于适丨十个勤天丨鹭卓丨王源丨许飞丨刘宇丨都喜欢 网页链接",
+      "images": [],
+      "videos": [],
+      "category": "Event",
+      "sourceCategory": "Verified Brand",
+      "date": "2026-12-17T13:40:39+08:00",
+      "dateExact": true,
+      "dateSource": "detail",
+      "url": "https://m.weibo.cn/status/5377108532530016",
+      "official": false,
+      "verified": true,
+      "sourceUid": "6579479488",
+      "collectionMethod": "Weibo API",
+      "titleOriginal": "#2026最惊艳演唱会TOP10# 丨 #饭点闲聊# 2026最惊艳演唱会TOP100第一轮已经决出TOP10，哪一场神仙现场是你的心头好？ 梓渝丨华晨宇丨侯明昊丨何浩楠丨于适丨十个勤天丨鹭卓丨王源丨许飞丨刘宇丨都喜欢 网页链接",
+      "excerptOriginal": "#2026最惊艳演唱会TOP10# 丨 #饭点闲聊# 2026最惊艳演唱会TOP100第一轮已经决出TOP10，哪一场神仙现场是你的心头好？ 梓渝丨华晨宇丨侯明昊丨何浩楠丨于适丨十个勤天丨鹭卓丨王源丨许飞丨刘宇丨都喜欢 网页链接"
+    },
+    {
+      "id": "1934aede2276c0d1fbc2",
+      "platform": "Weibo",
+      "source": "Weibo @智族",
+      "title": "【 #没人能拒绝眼镜撕漫男# 】镜片将视线切割成两个世界，作为极具性价比的时尚单品，戴上眼镜后好像从漫画里走出来的男主角，谁是你心中的眼镜撕漫男top1？ #z面娱乐# @肖战 @TFBOYS-易烊千玺 @张凌赫z @侯明昊 @时代少年团…",
+      "excerpt": "【 #没人能拒绝眼镜撕漫男# 】镜片将视线切割成两个世界，作为极具性价比的时尚单品，戴上眼镜后好像从漫画里走出来的男主角，谁是你心中的眼镜撕漫男top1？ #z面娱乐# @肖战 @TFBOYS-易烊千玺 @张凌赫z @侯明昊 @时代少年团-张真源 @时代少年团-刘耀文 @时代少年团-严浩翔 @闫桉 @MIC檀健次JC-T @王安宇buss 网页链接",
+      "images": [],
+      "videos": [],
+      "category": "Official",
+      "sourceCategory": "Verified Brand",
+      "date": "2026-12-17T13:15:41+08:00",
+      "dateExact": true,
+      "dateSource": "detail",
+      "url": "https://m.weibo.cn/status/5377102255752188",
+      "official": false,
+      "verified": true,
+      "sourceUid": "1667999147",
+      "collectionMethod": "Weibo API",
+      "titleOriginal": "【 #没人能拒绝眼镜撕漫男# 】镜片将视线切割成两个世界，作为极具性价比的时尚单品，戴上眼镜后好像从漫画里走出来的男主角，谁是你心中的眼镜撕漫男top1？ #z面娱乐# @肖战 @TFBOYS-易烊千玺 @张凌赫z @侯明昊 @时代少年团…",
+      "excerptOriginal": "【 #没人能拒绝眼镜撕漫男# 】镜片将视线切割成两个世界，作为极具性价比的时尚单品，戴上眼镜后好像从漫画里走出来的男主角，谁是你心中的眼镜撕漫男top1？ #z面娱乐# @肖战 @TFBOYS-易烊千玺 @张凌赫z @侯明昊 @时代少年团-张真源 @时代少年团-刘耀文 @时代少年团-严浩翔 @闫桉 @MIC檀健次JC-T @王安宇buss 网页链接"
+    },
     {
       "id": "5f11789782f5abdbca40",
       "platform": "Weibo",
@@ -930,12 +1158,12 @@
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/c32c27d9c685f71187091909.jpg",
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/f0d0aa6cfad87fa72d588e4d.jpg",
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/7eff73f08417b12e644b831e.jpg",
-        "https://wx4.sinaimg.cn/mw2000/007bgPaUly1ik2z2wxb1ej30u0140k1h.jpg",
-        "https://wx4.sinaimg.cn/mw2000/007bgPaUly1ik2z2x82q7j30wr0n2n2f.jpg",
-        "https://wx1.sinaimg.cn/mw2000/007bgPaUly1ik2z2xirz3j30wr17bwmp.jpg",
-        "https://wx2.sinaimg.cn/mw2000/007bgPaUly1ik2z2xtzflj30wr0li7bm.jpg",
-        "https://wx2.sinaimg.cn/mw2000/007bgPaUly1ik2z2y4m6nj30wr14ngt8.jpg",
-        "https://wx1.sinaimg.cn/mw2000/007bgPaUly1ik2z2ypem4j30wr17814o.jpg"
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/1b3dd60dc2262b84a1f0ba27.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/3b0dc1270e3ca2db97e2c525.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/568caaa36b186e351130c0bd.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/516677b74b3163cd298b1aa7.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/3caefc57b9f9d3dc5bbcb489.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/2bd763f02969dccf16d66872.jpg"
       ],
       "videos": [],
       "category": "Photos",
@@ -1007,10 +1235,7 @@
       "images": [
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/946ab97f9f06084d8ac4373f.jpg",
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/b882a93317bdb93352b07e64.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/ce055bce3de4459896f377c9.jpg",
-        "https://pbs.twimg.com/media/HZr3HvabMAAumTJ?format=jpg&name=large",
-        "https://pbs.twimg.com/media/HZr3ITMbYAIQg5F?format=jpg&name=large",
-        "https://pbs.twimg.com/media/HZr3I90aYAAgICR?format=jpg&name=large"
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/ce055bce3de4459896f377c9.jpg"
       ],
       "category": "X Update",
       "date": "2026-12-17T03:52:14+08:00",
@@ -1030,10 +1255,7 @@
       "images": [
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/7660c6793edabef368c3ae45.jpg",
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/e81ff1560e29652039dc3f59.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/3c08789b4f5f7dcf159fc67e.jpg",
-        "https://wx3.sinaimg.cn/mw2000/6d2b400bly1ik3ayhmcg6j22681mou0x.jpg",
-        "https://wx4.sinaimg.cn/mw2000/6d2b400bly1ik3ayis6wcj22681mohdt.jpg",
-        "https://wx1.sinaimg.cn/mw2000/6d2b400bly1ik3aygbf16j22681mou0x.jpg"
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/3c08789b4f5f7dcf159fc67e.jpg"
       ],
       "videos": [],
       "category": "Event",
@@ -1059,8 +1281,7 @@
       "title": "Hou Minghao's Award Acceptance Speech & Interview for winning the \"Influential Actor of the Year\" Award. 261217 | \"China TV Drama Awards (国剧盛典)\" Weib…",
       "excerpt": "Hou Minghao's Award Acceptance Speech & Interview for winning the \"Influential Actor of the Year\" Award. 261217 | \"China TV Drama Awards (国剧盛典)\" Weibo Update #HouMinghao #후명호 #侯明昊 #HouMinghaoChinaTVDramaAwards",
       "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/599e8fc146334b977c294331.jpg",
-        "https://pbs.twimg.com/media/HZrlK7JbMAAsCgj?format=jpg&name=large"
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/599e8fc146334b977c294331.jpg"
       ],
       "category": "X Update",
       "date": "2026-12-17T02:33:43+08:00",
@@ -1081,10 +1302,7 @@
       "images": [
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/53af81d6605e71aa5009cd65.jpg",
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/7ef3f18bb1395c507ff1813f.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/bae47906ec6e62f608aec041.jpg",
-        "https://pbs.twimg.com/media/HZrWxGSacAAktDH?format=jpg&name=large",
-        "https://pbs.twimg.com/media/HZrWxGPaQAAnYco?format=jpg&name=large",
-        "https://pbs.twimg.com/media/HZrWxGObMAArd3f?format=jpg&name=large"
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/bae47906ec6e62f608aec041.jpg"
       ],
       "category": "X Update",
       "date": "2026-12-17T01:30:49+08:00",
@@ -1119,8 +1337,7 @@
       "title": "恭喜 @侯明昊 荣获 #2026国剧盛典# 「年度影响力演员」荣誉🏆，以热爱为引，以角色为章，穿行于光影交织的世界，书写荧幕之上的万千可能。 #国剧盛典#",
       "excerpt": "侯明昊 恭喜 @侯明昊 荣获 #2026国剧盛典# 「年度影响力演员」荣誉🏆，以热爱为引，以角色为章，穿行于光影交织的世界，书写荧幕之上的万千可能。 #国剧盛典#",
       "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/c00ede3e6369eb623acc5bea.jpg",
-        "https://wx1.sinaimg.cn/mw2000/006i3hfEly1ik374ayb8gj32234gynpe.jpg"
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/c00ede3e6369eb623acc5bea.jpg"
       ],
       "videos": [],
       "category": "Event",
@@ -1149,11 +1366,7 @@
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/657927031a4624c02591ed73.jpg",
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/b915ee3e9fd7cad5008b3aae.jpg",
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/cbc12e6f767c088a0f3ce055.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/149777e32d403ea02a609a88.jpg",
-        "https://pbs.twimg.com/media/HZrH_HLaQAImuo5?format=jpg&name=large",
-        "https://pbs.twimg.com/media/HZrH_09bMAAzxis?format=jpg&name=large",
-        "https://pbs.twimg.com/media/HZrIAiwaQAYR1tP?format=jpg&name=large",
-        "https://pbs.twimg.com/media/HZrIBHSaQAEh1Z6?format=jpg&name=large"
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/149777e32d403ea02a609a88.jpg"
       ],
       "category": "X Update",
       "date": "2026-12-17T00:26:21+08:00",
@@ -1217,8 +1430,7 @@
       "title": "Congratulations to #HouMinghao , the influential actor of the year ‌ #侯明昊 #HouMinghaoChinaTVDramaAwards",
       "excerpt": "Congratulations to #HouMinghao , the influential actor of the year ‌ #侯明昊 #HouMinghaoChinaTVDramaAwards",
       "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/8014b5ebcee518b9f3e7c4d2.jpg",
-        "https://pbs.twimg.com/media/HZrB5ZXW8AEtTQB?format=jpg&name=large"
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/8014b5ebcee518b9f3e7c4d2.jpg"
       ],
       "category": "X Update",
       "date": "2026-12-16T23:59:43+08:00",
@@ -1237,8 +1449,7 @@
       "title": "Congratulations to Hou Minghao for winning as the \"Influential Actor of the Year\" at 2026 China TV Drama Awards 261216 | \"China TV Drama Awards (国剧盛典…",
       "excerpt": "Congratulations to Hou Minghao for winning as the \"Influential Actor of the Year\" at 2026 China TV Drama Awards 261216 | \"China TV Drama Awards (国剧盛典)\" Weibo Update #HouMinghao #후명호 #侯明昊 #HouMinghaoChinaTVDramaAwards",
       "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/bfcde987ffc46739be1acdca.jpg",
-        "https://pbs.twimg.com/media/HZrBRSzbUAE_L0a?format=jpg&name=large"
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/bfcde987ffc46739be1acdca.jpg"
       ],
       "category": "X Update",
       "date": "2026-12-16T23:56:57+08:00",
@@ -1320,10 +1531,7 @@
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/105caed412a53af26219e30f.jpg",
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/27c24b477e9adeff1dce9212.jpg",
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/acb5f3d89aa35655fce18559.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/e6418159ed23654cd91d9ead.jpg",
-        "https://pbs.twimg.com/media/HZqnJEhaIAAvA47?format=jpg&name=large",
-        "https://pbs.twimg.com/media/HZqnJ2NboAAqIdN?format=jpg&name=large",
-        "https://pbs.twimg.com/media/HZqnKi3akAEkial?format=jpg&name=large"
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/e6418159ed23654cd91d9ead.jpg"
       ],
       "category": "X Update",
       "date": "2026-12-16T22:02:59+08:00",
@@ -12372,205 +12580,6 @@
       "category": "X Update",
       "date": "2026-12-05T22:30:06+08:00",
       "url": "https://x.com/HouMinghaobase/status/2129221783580733761",
-      "official": false,
-      "verified": true,
-      "collectionMethod": "Automatic",
-      "videos": [],
-      "dateExact": false
-    },
-    {
-      "id": "7c9d688c1bd58f35e466",
-      "platform": "X",
-      "source": "Hou Minghao X Updates",
-      "author": "@HouMinghaobase",
-      "title": "05.12.2026 | 2026 iQIYI Scream Night Macao Minghao singing 《今晚就睡在野火旁》 (Sleep by the Wildfire Tonight) and me smiling at the screen like a proud mama.…",
-      "excerpt": "05.12.2026 | 2026 iQIYI Scream Night Macao Minghao singing 《今晚就睡在野火旁》 (Sleep by the Wildfire Tonight) and me smiling at the screen like a proud mama. Look at our boy shining on stage! Every time he sings, I feel so proud of how far he’s come. Keep singing,",
-      "images": [],
-      "category": "X Update",
-      "date": "2026-12-05T22:23:24+08:00",
-      "url": "https://x.com/HouMinghaobase/status/2129220097449644371",
-      "official": false,
-      "verified": true,
-      "collectionMethod": "Automatic",
-      "videos": [],
-      "dateExact": false
-    },
-    {
-      "id": "b82a3aa7e4fe49798aab",
-      "platform": "Weibo",
-      "source": "Weibo @腾讯娱乐",
-      "title": "#侯明昊娜扎台下热聊# #尖叫之夜内场# @侯明昊 和 @我是娜扎 尖叫之夜台下热聊，俊男美女好亮眼～ 腾讯娱乐的微博视频",
-      "excerpt": "#侯明昊娜扎台下热聊# #尖叫之夜内场# @侯明昊 和 @我是娜扎 尖叫之夜台下热聊，俊男美女好亮眼～ 腾讯娱乐的微博视频",
-      "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/246d88527d39fbbb05c6ae34.jpg"
-      ],
-      "videos": [
-        {
-          "id": "090ae1d42fce44e4d4a763be",
-          "kind": "video",
-          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/246d88527d39fbbb05c6ae34.jpg",
-          "duration": 18.089,
-          "url": "https://cdn.jsdelivr.net/gh/reikableu/hou-minghao-updates@main/media/090ae1d42fce44e4d4a763be.mp4"
-        }
-      ],
-      "category": "Video",
-      "sourceCategory": "Verified Brand",
-      "date": "2026-12-05T22:20:14+08:00",
-      "dateExact": true,
-      "dateSource": "detail",
-      "url": "https://m.weibo.cn/status/5372890637668209",
-      "official": false,
-      "verified": true,
-      "sourceUid": "3182423937",
-      "collectionMethod": "Weibo API",
-      "titleOriginal": "#侯明昊娜扎台下热聊# #尖叫之夜内场# @侯明昊 和 @我是娜扎 尖叫之夜台下热聊，俊男美女好亮眼～ 腾讯娱乐的微博视频",
-      "excerptOriginal": "#侯明昊娜扎台下热聊# #尖叫之夜内场# @侯明昊 和 @我是娜扎 尖叫之夜台下热聊，俊男美女好亮眼～ 腾讯娱乐的微博视频",
-      "titleEnglish": "Hou Minghao and Nazha chat animatedly offstage at Scream Night. @Hou Minghao and @I am Nazha chat animatedly offstage at Scream Night. What a stunning pair of handsome men and beautiful women! Weibo video from Tencent Entertainment.",
-      "excerptEnglish": "Hou Minghao and Naza chat animatedly offstage at Scream Night. @Hou Minghao and @I am Naza chat animatedly offstage at Scream Night. The handsome man and beautiful woman are so eye-catching! Tencent Entertainment's Weibo video"
-    },
-    {
-      "id": "9db78b0ed92ab2ea3d60",
-      "platform": "Weibo",
-      "source": "Weibo @平顶山身边事",
-      "title": "【投票：谁的造型超出了你的预期？】 星光集结，氛围感拉满！✨ 男明星阵容大赏来袭！从优雅绅士到暗夜王子，从复古电影男主到元气少年，艺人的“战袍”就已经杀疯了！🔥 @曾舜晞Joseph @何与 @侯明昊 @邓凯-Kai @张康乐_ @种地吧…",
-      "excerpt": "【投票：谁的造型超出了你的预期？】 星光集结，氛围感拉满！✨ 男明星阵容大赏来袭！从优雅绅士到暗夜王子，从复古电影男主到元气少年，艺人的“战袍”就已经杀疯了！🔥 @曾舜晞Joseph @何与 @侯明昊 @邓凯-Kai @张康乐_ @种地吧鹭卓 @种地吧李耕耘 @王天辰 @张凌赫z @成毅 @李乃文 @时代少年团-刘耀文 网页链接",
-      "images": [],
-      "videos": [],
-      "category": "Photos",
-      "sourceCategory": "Verified Brand",
-      "date": "2026-12-05T22:17:00+08:00",
-      "dateExact": true,
-      "dateSource": "detail",
-      "url": "https://m.weibo.cn/status/5372889823187823",
-      "official": false,
-      "verified": true,
-      "sourceUid": "1952433323",
-      "collectionMethod": "Weibo API",
-      "titleOriginal": "【投票：谁的造型超出了你的预期？】 星光集结，氛围感拉满！✨ 男明星阵容大赏来袭！从优雅绅士到暗夜王子，从复古电影男主到元气少年，艺人的“战袍”就已经杀疯了！🔥 @曾舜晞Joseph @何与 @侯明昊 @邓凯-Kai @张康乐_ @种地吧…",
-      "excerptOriginal": "【投票：谁的造型超出了你的预期？】 星光集结，氛围感拉满！✨ 男明星阵容大赏来袭！从优雅绅士到暗夜王子，从复古电影男主到元气少年，艺人的“战袍”就已经杀疯了！🔥 @曾舜晞Joseph @何与 @侯明昊 @邓凯-Kai @张康乐_ @种地吧鹭卓 @种地吧李耕耘 @王天辰 @张凌赫z @成毅 @李乃文 @时代少年团-刘耀文 网页链接",
-      "titleEnglish": "[Poll: Whose look exceeded your expectations?] The stars are gathering, and the atmosphere is at its peak! ✨ The male celebrity lineup extravaganza is here! From elegant gentlemen to princes of the night, from retro movie leading men to energetic young men, the celebrities' \"battle outfits\" have already stolen the show! 🔥 @Joseph Zeng @He Yu @Hou Minghao @Deng Kai-Kai @Zhang Kangle_ @Who Wants to Farm…",
-      "excerptEnglish": "[Poll: Whose look exceeded your expectations?] The stars are gathering, and the atmosphere is at its peak! ✨ The male celebrity lineup extravaganza is here! From elegant gentlemen to princes of the night, from retro movie protagonists to energetic young men, the celebrities' \"battle outfits\" have already taken the stage by storm! 🔥 @Joseph Zeng @He Yu @Hou Minghao @Deng Kai-Kai @Zhang Kangle_ @Farming Boys Lu Zhuo @Farming Boys Li Gengyun @Wang Tianchen @Zhang Linghe z @Cheng Yi @Li Naiwen @TNT-Liu Yaowen Web link"
-    },
-    {
-      "id": "8846491ccd52f93a0482",
-      "platform": "Weibo",
-      "source": "Weibo @麦穗视频",
-      "title": "【投票：谁的造型超出了你的预期？】 星光集结，氛围感拉满！✨ 男明星阵容大赏来袭！从优雅绅士到暗夜王子，从复古电影男主到元气少年，艺人的“战袍”就已经杀疯了！🔥 @曾舜晞Joseph @何与 @侯明昊 @邓凯-Kai @张康乐_ @种地吧…",
-      "excerpt": "【投票：谁的造型超出了你的预期？】 星光集结，氛围感拉满！✨ 男明星阵容大赏来袭！从优雅绅士到暗夜王子，从复古电影男主到元气少年，艺人的“战袍”就已经杀疯了！🔥 @曾舜晞Joseph @何与 @侯明昊 @邓凯-Kai @张康乐_ @种地吧鹭卓 @种地吧李耕耘 @王天辰 @张凌赫z @成毅 @李乃文 @时代少年团-刘耀文 网页链接",
-      "images": [],
-      "videos": [],
-      "category": "Photos",
-      "sourceCategory": "Verified Brand",
-      "date": "2026-12-05T22:15:30+08:00",
-      "dateExact": true,
-      "dateSource": "detail",
-      "url": "https://m.weibo.cn/status/5372889444650589",
-      "official": false,
-      "verified": true,
-      "sourceUid": "5449334139",
-      "collectionMethod": "Weibo API",
-      "titleOriginal": "【投票：谁的造型超出了你的预期？】 星光集结，氛围感拉满！✨ 男明星阵容大赏来袭！从优雅绅士到暗夜王子，从复古电影男主到元气少年，艺人的“战袍”就已经杀疯了！🔥 @曾舜晞Joseph @何与 @侯明昊 @邓凯-Kai @张康乐_ @种地吧…",
-      "excerptOriginal": "【投票：谁的造型超出了你的预期？】 星光集结，氛围感拉满！✨ 男明星阵容大赏来袭！从优雅绅士到暗夜王子，从复古电影男主到元气少年，艺人的“战袍”就已经杀疯了！🔥 @曾舜晞Joseph @何与 @侯明昊 @邓凯-Kai @张康乐_ @种地吧鹭卓 @种地吧李耕耘 @王天辰 @张凌赫z @成毅 @李乃文 @时代少年团-刘耀文 网页链接",
-      "titleEnglish": "[Poll: Whose look exceeded your expectations?] The stars are gathering, and the atmosphere is at its peak! ✨ The male celebrity lineup extravaganza is here! From elegant gentlemen to princes of the night, from retro movie leading men to energetic young men, the celebrities' \"battle outfits\" have already stolen the show! 🔥 @Joseph Zeng @He Yu @Hou Minghao @Deng Kai-Kai @Zhang Kangle_ @Boys Planet…",
-      "excerptEnglish": "[Poll: Whose look exceeded your expectations?] The stars are gathering, and the atmosphere is electric! ✨ The male celebrity lineup extravaganza is here! From elegant gentlemen to princes of the night, from retro movie protagonists to energetic young men, the celebrities' \"battle outfits\" have already stolen the show! 🔥 @Joseph Zeng @He Yu @Hou Minghao @Deng Kai-Kai @Zhang Kangle_ @Farming Boys Lu Zhuo @Farming Boys Li Gengyun @Wang Tianchen @Zhang Linghe @Cheng Yi @Li Naiwen @TNT Boys-Liu Yaowen Web link"
-    },
-    {
-      "id": "30cf1bd854c9e5a3f776",
-      "platform": "X",
-      "source": "Hou Minghao X Updates",
-      "author": "@HMH_Record",
-      "title": "Hou Minghaos Award Acceptance Speech for winning the \"Popular Actors of the Year\" Award! 2026 iQIYI Scream Night. #HouMinghao #侯明昊 #후명호 #HouMinghaoIQ…",
-      "excerpt": "Hou Minghaos Award Acceptance Speech for winning the \"Popular Actors of the Year\" Award! 2026 iQIYI Scream Night. #HouMinghao #侯明昊 #후명호 #HouMinghaoIQIYIScreamNight2026",
-      "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/d8f7f11db77f802209e230bb.jpg"
-      ],
-      "category": "X Update",
-      "date": "2026-12-05T22:08:36+08:00",
-      "url": "https://x.com/HMH_Record/status/2129216372031054266",
-      "official": false,
-      "verified": true,
-      "collectionMethod": "Automatic",
-      "videos": [],
-      "dateExact": false
-    },
-    {
-      "id": "4b8596d0dadae7e8181e",
-      "platform": "Weibo",
-      "source": "Weibo @麦穗视频",
-      "title": "【投票：你会选哪首歌？】 用一首歌，把下班松弛感拉满。哪首BGM是你循环播放的“解压神器”？分享你的私藏歌单↓ #梓渝多首歌曲获光明日报选用# 《暮云启》 @云旗Yunqi 《My fondest》 @郝熠然 《何所惧》 @成毅 《第十幕…",
-      "excerpt": "【投票：你会选哪首歌？】 用一首歌，把下班松弛感拉满。哪首BGM是你循环播放的“解压神器”？分享你的私藏歌单↓ #梓渝多首歌曲获光明日报选用# 《暮云启》 @云旗Yunqi 《My fondest》 @郝熠然 《何所惧》 @成毅 《第十幕》 @Dear-迪丽热巴 《未来我来》 @王一博·YIBO 《浮生一白》 @陈丽君_点绛唇 《宇宙游乐场》 @我是梓渝_ 《月半明时》 @侯明昊 《你有没有看见一只小鹿》 @白鹿my 网页链接",
-      "images": [],
-      "videos": [],
-      "category": "Music",
-      "sourceCategory": "Verified Brand",
-      "date": "2026-12-05T22:03:30+08:00",
-      "dateExact": true,
-      "dateSource": "detail",
-      "url": "https://m.weibo.cn/status/5372886426060866",
-      "official": false,
-      "verified": true,
-      "sourceUid": "5449334139",
-      "collectionMethod": "Weibo API",
-      "titleOriginal": "【投票：你会选哪首歌？】 用一首歌，把下班松弛感拉满。哪首BGM是你循环播放的“解压神器”？分享你的私藏歌单↓ #梓渝多首歌曲获光明日报选用# 《暮云启》 @云旗Yunqi 《My fondest》 @郝熠然 《何所惧》 @成毅 《第十幕…",
-      "excerptOriginal": "【投票：你会选哪首歌？】 用一首歌，把下班松弛感拉满。哪首BGM是你循环播放的“解压神器”？分享你的私藏歌单↓ #梓渝多首歌曲获光明日报选用# 《暮云启》 @云旗Yunqi 《My fondest》 @郝熠然 《何所惧》 @成毅 《第十幕》 @Dear-迪丽热巴 《未来我来》 @王一博·YIBO 《浮生一白》 @陈丽君_点绛唇 《宇宙游乐场》 @我是梓渝_ 《月半明时》 @侯明昊 《你有没有看见一只小鹿》 @白鹿my 网页链接",
-      "titleEnglish": "[Poll: Which song would you choose?] Use a song to fully embrace the feeling of relaxation after work. Which BGM is your go-to \"stress-relief tool\" that you play on repeat? Share your private playlist ↓ Several of Ziyu's songs were selected by Guangming Daily. \"Dusk Cloud Rises\" @Yunqi \"My Fondest\" @Hao Yiran \"What Is There to Fear?\" @Cheng Yi \"Act Ten...\"",
-      "excerptEnglish": "[Poll: Which song would you choose?] Use a song to fully embrace the feeling of relaxation after work. Which BGM is your go-to \"stress-relief tool\" that you play on repeat? Share your private playlist ↓ Several of Ziyu's songs were selected by Guangming Daily \"Twilight\" @Yunqi \"My Fondest\" @Hao Yiran \"What Are You Afraid Of?\" @Cheng Yi \"Act Ten\" @Dear-Dilraba \"The Future Is Mine\" @Wang Yibo·YIBO \"A Lifetime of Purity\" @Chen Lijun_Dianjiangchun \"Cosmic Playground\" @I am Ziyu_ \"When the Moon Is Half Full\" @Hou Minghao \"Have You Seen a Little Deer?\" @Bai Lu my Web link"
-    },
-    {
-      "id": "57cb76f43f1e1dc8a97a",
-      "platform": "Weibo",
-      "source": "Weibo @智族",
-      "title": "#晚安Zzz# 夜间话题： #尖叫之夜内场# 被尖叫声掀翻的澳门，你最想为谁疯狂心动打call ？ @张凌赫z @时代少年团-刘耀文 @时代少年团-严浩翔 @时代少年团-张真源 @成毅 @杨紫 @白鹿my @黄景瑜 @张新成 @田曦薇 @…",
-      "excerpt": "#晚安Zzz# 夜间话题： #尖叫之夜内场# 被尖叫声掀翻的澳门，你最想为谁疯狂心动打call ？ @张凌赫z @时代少年团-刘耀文 @时代少年团-严浩翔 @时代少年团-张真源 @成毅 @杨紫 @白鹿my @黄景瑜 @张新成 @田曦薇 @-王楚然- @侯明昊 网页链接",
-      "images": [],
-      "videos": [],
-      "category": "Official",
-      "sourceCategory": "Verified Brand",
-      "date": "2026-12-05T22:00:54+08:00",
-      "dateExact": true,
-      "dateSource": "detail",
-      "url": "https://m.weibo.cn/status/5372885772014142",
-      "official": false,
-      "verified": true,
-      "sourceUid": "1667999147",
-      "collectionMethod": "Weibo API",
-      "titleOriginal": "#晚安Zzz# 夜间话题： #尖叫之夜内场# 被尖叫声掀翻的澳门，你最想为谁疯狂心动打call ？ @张凌赫z @时代少年团-刘耀文 @时代少年团-严浩翔 @时代少年团-张真源 @成毅 @杨紫 @白鹿my @黄景瑜 @张新成 @田曦薇 @…",
-      "excerptOriginal": "#晚安Zzz# 夜间话题： #尖叫之夜内场# 被尖叫声掀翻的澳门，你最想为谁疯狂心动打call ？ @张凌赫z @时代少年团-刘耀文 @时代少年团-严浩翔 @时代少年团-张真源 @成毅 @杨紫 @白鹿my @黄景瑜 @张新成 @田曦薇 @-王楚然- @侯明昊 网页链接",
-      "titleEnglish": "Good night, Zzz. Nighttime topic: Inside the Scream Night. In Macau, which was rocked by screams, who do you most want to cheer for wildly? @Zhang Linghe @TNT-Liu Yaowen @TNT-Yan Haoxiang @TNT-Zhang Zhenyuan @Cheng Yi @Yang Zi @Bai Lu @Huang Jingyu @Zhang Xincheng @Tian Xiwei @...",
-      "excerptEnglish": "Good night, Zzz. Nighttime topic: Inside the Scream Night. In Macau, which was rocked by screams, who do you most want to cheer for wildly? @Zhang Linghe @TNT-Liu Yaowen @TNT-Yan Haoxiang @TNT-Zhang Zhenyuan @Cheng Yi @Yang Zi @Bai Lu @Huang Jingyu @Zhang Xincheng @Tian Xiwei @-Wang Churran- @Hou Minghao Web link"
-    },
-    {
-      "id": "ed4af928da74dce49988",
-      "platform": "X",
-      "source": "Hou Minghao X Updates",
-      "author": "@ncybear",
-      "title": "Weibo trans not too far off. Look at how he always thanks Kiwis and promises to not let them down #HouMinghaoIQIYIScreamNight2026 #HouMinghao",
-      "excerpt": "Weibo trans not too far off. Look at how he always thanks Kiwis and promises to not let them down #HouMinghaoIQIYIScreamNight2026 #HouMinghao",
-      "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/57695e61711dbed2cce3881e.jpg"
-      ],
-      "category": "X Update",
-      "date": "2026-12-05T21:56:23+08:00",
-      "url": "https://x.com/ncybear/status/2129213298017259862",
-      "official": false,
-      "verified": true,
-      "collectionMethod": "Automatic",
-      "videos": [],
-      "dateExact": false
-    },
-    {
-      "id": "e42b3fad6d17816d0a50",
-      "platform": "X",
-      "source": "Hou Minghao X Updates",
-      "author": "@HouMinghaobase",
-      "title": "05.12.2026 | 2026 iQIYI Scream Night Macao Someone broke the table decoration on screen! But wait… WHERE ARE THE LITTLE KITTEN TOYS THEY USUALLY GIVE…",
-      "excerpt": "05.12.2026 | 2026 iQIYI Scream Night Macao Someone broke the table decoration on screen! But wait… WHERE ARE THE LITTLE KITTEN TOYS THEY USUALLY GIVE?! #侯明昊 #HouMinghao #IQIYIScreamNight2026 #HouMinghaoIQIYIScreamNight2026",
-      "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/6a677dfdef56f7e213ee9384.jpg"
-      ],
-      "category": "X Update",
-      "date": "2026-12-05T21:45:14+08:00",
-      "url": "https://x.com/HouMinghaobase/status/2129210491453276406",
       "official": false,
       "verified": true,
       "collectionMethod": "Automatic",
