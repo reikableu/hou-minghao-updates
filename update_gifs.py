@@ -58,6 +58,7 @@ TARGET_UIDS = [
     "7808870164",
     "8018666668",
     "4003537683",
+    "5358158294",
 ]
 
 # Login cookie, stored as a GitHub secret named WEIBO_COOKIE
