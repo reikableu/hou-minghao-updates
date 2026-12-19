@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T09:41:15.868953+08:00",
+  "updatedAt": "2026-12-19T12:39:58.041083+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -45,6 +45,21 @@
       "firstSeen": "2026-12-07T21:40:19.504102+08:00",
       "lastSeen": "2026-12-07T18:42:36+08:00",
       "lastMentionPostId": "5373560642340564",
+      "discoveredBy": "侯明昊活动"
+    },
+    {
+      "uid": "5894691419",
+      "name": "HOKA",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "2",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "戴珂鞋业（上海）有限公司",
+      "firstSeen": "2026-12-19T12:39:58.041083+08:00",
+      "lastSeen": "2026-12-19T12:00:00+08:00",
+      "lastMentionPostId": "5377807980170691",
       "discoveredBy": "侯明昊活动"
     },
     {
