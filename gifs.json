@@ -1,8 +1,21 @@
 {
-  "lastUpdated": "2026-12-22T02:39:57+08:00",
-  "status": "GIF update: 0 new, 21 failed, 300 total items",
+  "lastUpdated": "2026-12-22T04:08:48+08:00",
+  "status": "GIF update: 1 new, 20 failed, 300 total items",
   "total": 300,
   "items": [
+    {
+      "id": "wb_live_5299463694584271_5",
+      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5299463694584271_5_b8373fe38c1c.gif",
+      "remoteImage": "https://f.video.weibocdn.com/o0/Em0eGrwolx08xY9VN2L601041201LSHT0E010.mp4?label=mp4_720p&template=720x1280.24.0&ori=0&ps=1CwnkDw1GXwCQx&Expires=1797887016&ssig=1dVJ6RUdOu&KID=unistore,video",
+      "sourceUrl": "https://m.weibo.cn/status/5299463694584271",
+      "platform": "Weibo",
+      "source": "Weibo (@Simba0803_侯明昊)",
+      "title": "GIF by @Simba0803_侯明昊: #侯明昊属于我们的巡回演唱会# 🎤陪你唱到宇宙都断电 南京场巡演21首4k直拍 @侯明昊 ▶️Fire & 开场舞 & 火力全开 / 友情提示/ Simon/第",
+      "date": "2026-05-17T07:27:47+08:00",
+      "origin": "Weibo Media",
+      "imageHash": "b8373fe38c1c3ea49b62ee8de00e0af3f459f8dadaef8b3b2ec53ae564bd7273",
+      "collectedAt": "2026-12-22T04:02:41+08:00"
+    },
     {
       "id": "wb_live_5378665543893587_1",
       "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5378665543893587_1_40738315725a.gif",
@@ -3889,19 +3902,6 @@
       "origin": "Weibo Media",
       "imageHash": "204d5f81eadf3cf3a0bd0ee6c88659315c13a3afb4d52adb1d5f6b43dde43982",
       "collectedAt": "2026-11-06T21:26:43+08:00"
-    },
-    {
-      "id": "wb_live_5277395452172892_0",
-      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5277395452172892_0_992a2a2f568a.gif",
-      "remoteImage": "https://g.us.sinaimg.cn/o0/IppurHLnlx08BFPhEAZi010412001e4c0E010?Expires=1793974511&ssig=2lKsNDJGeG&KID=unistore,video",
-      "sourceUrl": "https://m.weibo.cn/status/5277395452172892",
-      "platform": "Weibo",
-      "source": "Weibo (@青青独恋520)",
-      "title": "GIF by @青青独恋520: #侯明昊# #侯明昊萧无衣# #侯明昊陆江来# 超喜欢看侯明昊路透，因为实在是太萌了，就是那种不经意做出的动作 特别是放空时，两个圆溜溜的大眼睛忽闪忽闪的，好萌",
-      "date": "",
-      "origin": "Weibo Media",
-      "imageHash": "992a2a2f568a1dbd8c0ba13584c588d10c06da00349a53b5e01dcf8f10a0ac21",
-      "collectedAt": "2026-11-06T21:26:40+08:00"
     }
   ]
 }
