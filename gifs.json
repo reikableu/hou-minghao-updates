@@ -1,8 +1,21 @@
 {
-  "lastUpdated": "2026-12-22T22:10:56+08:00",
-  "status": "GIF update: 5 new, 18 failed, 300 total items",
+  "lastUpdated": "2026-12-23T01:27:13+08:00",
+  "status": "GIF update: 1 new, 18 failed, 300 total items",
   "total": 300,
   "items": [
+    {
+      "id": "wb_live_5379061715305991_2",
+      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5379061715305991_2_349470800d1a.gif",
+      "remoteImage": "https://f.video.weibocdn.com/u0/0vFM2hxKgx08DlzoRGbu010412004YXm0E010.mp4?label=mp4_720p&template=720x1268.24.0&ori=0&ps=1CwnkDw1GXwCQx&Expires=1797963847&ssig=OBLcr3K05A&KID=unistore,video",
+      "sourceUrl": "https://m.weibo.cn/status/5379061715305991",
+      "platform": "Weibo",
+      "source": "Weibo (@-是个小甜豆-)",
+      "title": "GIF by @-是个小甜豆-: 我去，金乌大人好长的大尾巴",
+      "date": "2026-12-22T23:01:54+08:00",
+      "origin": "Weibo Media",
+      "imageHash": "349470800d1a665ca12193aa1b65c5357451377002f282170dde6e016b8e7ef8",
+      "collectedAt": "2026-12-23T01:22:50+08:00"
+    },
     {
       "id": "wb_live_5379030259339732_0",
       "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5379030259339732_0_c8dfdde3cf52.gif",
@@ -3889,19 +3902,6 @@
       "origin": "Weibo Media",
       "imageHash": "525ebe8c4da0ac944ee5a951a6bbcad76a166ed57e53bb37361df2e48706b4f7",
       "collectedAt": "2026-11-12T21:46:43+08:00"
-    },
-    {
-      "id": "wb_live_5364542955590045_3",
-      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5364542955590045_3_75e853ccc12c.gif",
-      "remoteImage": "https://g.us.sinaimg.cn/o0/7UJDWEKBlx08CjFoHhMs01041200173c0E010.mp4?label=gif_mp4&template=450x800.28.0&Expires=1794494678&ssig=bEylQzJkg0&KID=unistore,video",
-      "sourceUrl": "https://m.weibo.cn/status/5364542955590045",
-      "platform": "Weibo",
-      "source": "Weibo (@青青独恋520)",
-      "title": "GIF by @青青独恋520: 今天才知道铁蛋是模范男友啊，看来我得去考古了",
-      "date": "",
-      "origin": "Weibo Media",
-      "imageHash": "75e853ccc12c08d28664b846bc363529d1718e32a076a834463e8b2e29cf10e3",
-      "collectedAt": "2026-11-12T21:46:36+08:00"
     }
   ]
 }
