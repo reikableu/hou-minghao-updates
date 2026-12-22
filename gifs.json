@@ -1,8 +1,21 @@
 {
-  "lastUpdated": "2026-12-22T10:08:55+08:00",
-  "status": "GIF update: 3 new, 18 failed, 300 total items",
+  "lastUpdated": "2026-12-22T10:53:04+08:00",
+  "status": "GIF update: 1 new, 18 failed, 300 total items",
   "total": 300,
   "items": [
+    {
+      "id": "wb_live_5277395452172892_5",
+      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5277395452172892_5_a9d861cc09b3.gif",
+      "remoteImage": "https://g.us.sinaimg.cn/o0/YN4adlC3lx08BFPAUfMc010412000msG0E010.mp4?label=gif_mp4&template=540x540.28.0&Expires=1797911424&ssig=RELJFFE%2FQX&KID=unistore,video",
+      "sourceUrl": "https://m.weibo.cn/status/5277395452172892",
+      "platform": "Weibo",
+      "source": "Weibo (@青青独恋520)",
+      "title": "GIF by @青青独恋520: #侯明昊# #侯明昊萧无衣# #侯明昊陆江来# 超喜欢看侯明昊路透，因为实在是太萌了，就是那种不经意做出的动作 特别是放空时，两个圆溜溜的大眼睛忽闪忽闪的，好萌",
+      "date": "2026-03-17T09:56:28+08:00",
+      "origin": "Weibo Media",
+      "imageHash": "a9d861cc09b37a8a42ea9c76cee30ef7444eb3eb9b25957baa02da3e240934be",
+      "collectedAt": "2026-12-22T10:49:13+08:00"
+    },
     {
       "id": "wb_live_5277395452172892_1",
       "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5277395452172892_1_204d5f81eadf.gif",
@@ -3889,19 +3902,6 @@
       "origin": "Weibo Media",
       "imageHash": "cb6a2bbc73774673b240926334e6477a512fca0fed77959e62fb63b6a7e380e9",
       "collectedAt": "2026-11-08T19:00:41+08:00"
-    },
-    {
-      "id": "wb_live_5363027126781818_0",
-      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5363027126781818_0_455b3af1b088.gif",
-      "remoteImage": "https://g.us.sinaimg.cn/o0/jEepXadJlx08CcZKlSL60104120008ae0E010.mp4?label=gif_mp4&template=648x648.28.0&Expires=1794138163&ssig=uOp4nZYuEh&KID=unistore,video",
-      "sourceUrl": "https://m.weibo.cn/status/5363027126781818",
-      "platform": "Weibo",
-      "source": "Weibo (@青青独恋520)",
-      "title": "GIF by @青青独恋520: 江烁表情包还挺可爱的嘛",
-      "date": "",
-      "origin": "Weibo Media",
-      "imageHash": "455b3af1b088cb3a9e4e605a9b2b3022d38e96a36cad8886e0d20ede427b7a88",
-      "collectedAt": "2026-11-08T19:00:40+08:00"
     }
   ]
 }
