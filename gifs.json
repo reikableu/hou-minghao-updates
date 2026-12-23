@@ -1,8 +1,21 @@
 {
-  "lastUpdated": "2026-12-23T19:09:36+08:00",
-  "status": "GIF update: 5 new, 19 failed, 300 total items",
+  "lastUpdated": "2026-12-23T20:19:56+08:00",
+  "status": "GIF update: 1 new, 18 failed, 300 total items",
   "total": 300,
   "items": [
+    {
+      "id": "wb_live_5379347709952243_0",
+      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5379347709952243_0_730bd4265fff.gif",
+      "remoteImage": "https://video.weibo.com/media/play?livephoto=https%3A%2F%2Flivephoto.us.sinaimg.cn%2F001JnON9jx08DmPo7Oha0f0f0100jtNN0k01.mov",
+      "sourceUrl": "https://m.weibo.cn/status/5379347709952243",
+      "platform": "Weibo",
+      "source": "Weibo (@猫又撒娇)",
+      "title": "GIF by @猫又撒娇: 来了段手势舞",
+      "date": "2026-12-23T17:58:19+08:00",
+      "origin": "Weibo Media",
+      "imageHash": "730bd4265fffa60bba1ccffddc409386e79e18482714b8a7bd05b3bf42a0ed06",
+      "collectedAt": "2026-12-23T20:15:05+08:00"
+    },
     {
       "id": "wb_live_5379348284051179_0",
       "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5379348284051179_0_c107c411cdae.gif",
@@ -3889,19 +3902,6 @@
       "origin": "Weibo Media",
       "imageHash": "92c6fbe3737407376a48aa39f3c86ee79f3d8a492565f288548d007c1a2603de",
       "collectedAt": "2026-11-19T00:48:47+08:00"
-    },
-    {
-      "id": "wb_live_5366740328383864_0",
-      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5366740328383864_0_5584564e47ab.gif",
-      "remoteImage": "https://f.video.weibocdn.com/o0/ozC1NsZ8lx08Ctl1VdtC01041200neoE0E010.mp4?label=mp4_720p&template=960x720.25.0&ori=0&ps=1CwnkDw1GXwCQx&Expires=1795023919&ssig=af0Djiwv1V&KID=unistore,video",
-      "sourceUrl": "https://m.weibo.cn/status/5366740328383864",
-      "platform": "Weibo",
-      "source": "Weibo (@青青独恋520)",
-      "title": "GIF by @青青独恋520: #两京十五日1120开播# 十五日奔袭，两京千里险途！成毅饰演朱瞻基，身陷危机沿大运河火速归京。张黎执导、马伯庸原著改编，《两京十五日》11月20日CCTV-8",
-      "date": "",
-      "origin": "Weibo Media",
-      "imageHash": "5584564e47abfa3955713436a1fe54ccb1e69b0f5eb60fbec34012680228ce72",
-      "collectedAt": "2026-11-19T00:48:39+08:00"
     }
   ]
 }
