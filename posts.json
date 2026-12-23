@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-23T10:02:34+08:00",
+  "lastUpdated": "2026-12-23T13:02:46+08:00",
   "status": "Completed: 90 sources successful, 0 failed",
   "translationStatus": {
-    "translationsAdded": 4,
-    "postsTranslatedThisRun": 2,
+    "translationsAdded": 2,
+    "postsTranslatedThisRun": 1,
     "rateLimited": false,
     "providersUsed": {
       "Google": 0,
-      "MyMemory": 4
+      "MyMemory": 2
     }
   },
   "sourceStatus": [
@@ -15,541 +15,541 @@
       "source": "Weibo @侯明昊工作室",
       "status": "Success",
       "itemsFound": 11,
-      "checkedAt": "2026-12-23T09:40:49.330415+08:00"
+      "checkedAt": "2026-12-23T12:40:42.926529+08:00"
     },
     {
       "source": "Weibo @侯明昊",
       "status": "Success",
       "itemsFound": 9,
-      "checkedAt": "2026-12-23T09:40:52.406648+08:00"
+      "checkedAt": "2026-12-23T12:40:46.069067+08:00"
     },
     {
       "source": "Weibo @Monkey是猪不是侯",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:40:55.482482+08:00"
+      "checkedAt": "2026-12-23T12:40:49.246611+08:00"
     },
     {
       "source": "Weibo @旭东食品",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:40:58.396090+08:00"
+      "checkedAt": "2026-12-23T12:40:52.148228+08:00"
     },
     {
       "source": "Weibo @海信电视",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:41:00.754245+08:00"
+      "checkedAt": "2026-12-23T12:40:54.499297+08:00"
     },
     {
       "source": "Weibo @olayks立时",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:41:03.091669+08:00"
+      "checkedAt": "2026-12-23T12:40:56.835358+08:00"
     },
     {
       "source": "Weibo @美肤宝MEIFUBAO",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:41:05.433002+08:00"
+      "checkedAt": "2026-12-23T12:40:59.158046+08:00"
     },
     {
       "source": "Weibo @DearIrean独特艾琳",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:41:07.757073+08:00"
+      "checkedAt": "2026-12-23T12:41:01.502010+08:00"
     },
     {
       "source": "Weibo @好流Official",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:41:10.677842+08:00"
+      "checkedAt": "2026-12-23T12:41:04.399243+08:00"
     },
     {
       "source": "Weibo @HM中国",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:41:13.029231+08:00"
+      "checkedAt": "2026-12-23T12:41:06.753517+08:00"
     },
     {
       "source": "Weibo @珀芙研",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:41:17.777309+08:00"
+      "checkedAt": "2026-12-23T12:41:11.597276+08:00"
     },
     {
       "source": "Weibo @棉致MIANZHI",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:41:20.150092+08:00"
+      "checkedAt": "2026-12-23T12:41:14.000492+08:00"
     },
     {
       "source": "Weibo @千层雪Viennetta",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:41:23.057320+08:00"
+      "checkedAt": "2026-12-23T12:41:16.925983+08:00"
     },
     {
       "source": "Weibo @MAC魅可",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:41:25.972547+08:00"
+      "checkedAt": "2026-12-23T12:41:19.911739+08:00"
     },
     {
       "source": "Weibo @fino芬浓",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:41:29.063411+08:00"
+      "checkedAt": "2026-12-23T12:41:23.025015+08:00"
     },
     {
       "source": "Weibo @珍宝珠ChupaChups",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:41:31.397404+08:00"
+      "checkedAt": "2026-12-23T12:41:25.377991+08:00"
     },
     {
       "source": "Weibo @CASETiFY",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:41:33.712347+08:00"
+      "checkedAt": "2026-12-23T12:41:27.700411+08:00"
     },
     {
       "source": "Weibo @PLUG-INPET",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:41:36.617419+08:00"
+      "checkedAt": "2026-12-23T12:41:30.607911+08:00"
     },
     {
       "source": "Weibo @Immortalis",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2026-12-23T09:41:39.096601+08:00"
+      "checkedAt": "2026-12-23T12:41:32.948467+08:00"
     },
     {
       "source": "Weibo @Biorrier",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:41:43.836354+08:00"
+      "checkedAt": "2026-12-23T12:41:37.723713+08:00"
     },
     {
       "source": "Weibo @旭东百里挑一",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:41:47.239117+08:00"
+      "checkedAt": "2026-12-23T12:41:41.145350+08:00"
     },
     {
       "source": "Weibo @W中文版",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:41:50.158003+08:00"
+      "checkedAt": "2026-12-23T12:41:44.079750+08:00"
     },
     {
       "source": "Weibo @微博之夜",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:42:02.269523+08:00"
+      "checkedAt": "2026-12-23T12:41:56.364023+08:00"
     },
     {
       "source": "Weibo @微博音乐盛典",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:42:07.800690+08:00"
+      "checkedAt": "2026-12-23T12:42:02.806518+08:00"
     },
     {
       "source": "Weibo @新华网",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:42:12.533640+08:00"
+      "checkedAt": "2026-12-23T12:42:07.670348+08:00"
     },
     {
       "source": "Weibo @和颂传媒",
       "status": "Success",
       "itemsFound": 4,
-      "checkedAt": "2026-12-23T09:42:18.085608+08:00"
+      "checkedAt": "2026-12-23T12:42:14.804408+08:00"
     },
     {
       "source": "Weibo @Prada普拉达",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2026-12-23T09:42:33.541402+08:00"
+      "checkedAt": "2026-12-23T12:42:30.480357+08:00"
     },
     {
       "source": "Weibo @Buccellati布契拉提",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2026-12-23T09:42:55.516312+08:00"
+      "checkedAt": "2026-12-23T12:42:52.573192+08:00"
     },
     {
       "source": "Weibo @CASETiFY",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:43:10.045111+08:00"
+      "checkedAt": "2026-12-23T12:43:07.190060+08:00"
     },
     {
       "source": "Weibo @Chopard萧邦",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:43:23.604383+08:00"
+      "checkedAt": "2026-12-23T12:43:20.809987+08:00"
     },
     {
       "source": "Weibo @HOKA",
       "status": "Success",
       "itemsFound": 4,
-      "checkedAt": "2026-12-23T09:43:40.646854+08:00"
+      "checkedAt": "2026-12-23T12:43:39.688500+08:00"
     },
     {
       "source": "Weibo @PLUG-INPET",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:43:59.322483+08:00"
+      "checkedAt": "2026-12-23T12:43:58.478739+08:00"
     },
     {
       "source": "Weibo @VOGUE服饰与美容",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:44:12.864931+08:00"
+      "checkedAt": "2026-12-23T12:44:12.089853+08:00"
     },
     {
       "source": "Weibo @Z视介",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:44:34.073639+08:00"
+      "checkedAt": "2026-12-23T12:44:33.432112+08:00"
     },
     {
       "source": "Weibo @fino芬浓官方微博",
       "status": "Success",
       "itemsFound": 9,
-      "checkedAt": "2026-12-23T09:44:50.259764+08:00"
+      "checkedAt": "2026-12-23T12:44:50.783616+08:00"
     },
     {
       "source": "Weibo @itTIME国际精表",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:45:12.172751+08:00"
+      "checkedAt": "2026-12-23T12:45:12.850990+08:00"
     },
     {
       "source": "Weibo @olayks立时",
       "status": "Success",
       "itemsFound": 4,
-      "checkedAt": "2026-12-23T09:45:27.611529+08:00"
+      "checkedAt": "2026-12-23T12:45:28.303265+08:00"
     },
     {
       "source": "Weibo @三福百货",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2026-12-23T09:45:43.767973+08:00"
+      "checkedAt": "2026-12-23T12:45:44.609235+08:00"
     },
     {
       "source": "Weibo @东方卫视番茄台",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:46:00.017303+08:00"
+      "checkedAt": "2026-12-23T12:46:02.681336+08:00"
     },
     {
       "source": "Weibo @中国台州网",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:46:15.370297+08:00"
+      "checkedAt": "2026-12-23T12:46:19.060919+08:00"
     },
     {
       "source": "Weibo @中新文娱",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:46:37.373563+08:00"
+      "checkedAt": "2026-12-23T12:46:39.627561+08:00"
     },
     {
       "source": "Weibo @中网传播",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:46:59.027805+08:00"
+      "checkedAt": "2026-12-23T12:47:01.307282+08:00"
     },
     {
       "source": "Weibo @全球星榜-筑和",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:47:20.096297+08:00"
+      "checkedAt": "2026-12-23T12:47:24.322925+08:00"
     },
     {
       "source": "Weibo @北京文艺广播",
       "status": "Success",
-      "itemsFound": 2,
-      "checkedAt": "2026-12-23T09:47:36.438059+08:00"
+      "itemsFound": 1,
+      "checkedAt": "2026-12-23T12:47:41.534358+08:00"
     },
     {
       "source": "Weibo @北京日报",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:47:51.867057+08:00"
+      "checkedAt": "2026-12-23T12:47:57.080731+08:00"
     },
     {
       "source": "Weibo @北京时间",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:48:13.009716+08:00"
+      "checkedAt": "2026-12-23T12:48:19.369323+08:00"
     },
     {
       "source": "Weibo @北京晚报时尚",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:48:30.866807+08:00"
+      "checkedAt": "2026-12-23T12:48:39.865723+08:00"
     },
     {
       "source": "Weibo @北京青年报",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:48:52.698984+08:00"
+      "checkedAt": "2026-12-23T12:49:01.878340+08:00"
     },
     {
       "source": "Weibo @半岛晨报",
       "status": "Success",
-      "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:49:09.730150+08:00"
+      "itemsFound": 1,
+      "checkedAt": "2026-12-23T12:49:21.562121+08:00"
     },
     {
       "source": "Weibo @大象新闻",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:49:31.053514+08:00"
+      "checkedAt": "2026-12-23T12:49:42.122105+08:00"
     },
     {
       "source": "Weibo @央视网文娱",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:49:53.033978+08:00"
+      "checkedAt": "2026-12-23T12:50:06.115132+08:00"
     },
     {
       "source": "Weibo @娱情Lab",
       "status": "Success",
-      "itemsFound": 1,
-      "checkedAt": "2026-12-23T09:50:07.576141+08:00"
+      "itemsFound": 0,
+      "checkedAt": "2026-12-23T12:50:20.733040+08:00"
     },
     {
       "source": "Weibo @娱理",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:50:22.966280+08:00"
+      "checkedAt": "2026-12-23T12:50:37.099126+08:00"
     },
     {
       "source": "Weibo @安徽卫视",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:50:39.285377+08:00"
+      "checkedAt": "2026-12-23T12:50:55.408563+08:00"
     },
     {
       "source": "Weibo @安徽视讯",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:50:58.134128+08:00"
+      "checkedAt": "2026-12-23T12:51:10.864830+08:00"
     },
     {
       "source": "Weibo @岛ISLAND画报",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:51:18.467736+08:00"
+      "checkedAt": "2026-12-23T12:51:31.375971+08:00"
     },
     {
       "source": "Weibo @平顶山身边事",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2026-12-23T09:51:38.077565+08:00"
+      "checkedAt": "2026-12-23T12:51:51.037651+08:00"
     },
     {
       "source": "Weibo @广西日报",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:51:53.495784+08:00"
+      "checkedAt": "2026-12-23T12:52:06.538185+08:00"
     },
     {
       "source": "Weibo @微博综艺",
       "status": "Success",
-      "itemsFound": 1,
-      "checkedAt": "2026-12-23T09:52:13.125480+08:00"
+      "itemsFound": 0,
+      "checkedAt": "2026-12-23T12:52:26.249516+08:00"
     },
     {
       "source": "Weibo @戏骨",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:52:29.378015+08:00"
+      "checkedAt": "2026-12-23T12:52:42.636014+08:00"
     },
     {
       "source": "Weibo @掌上温岭",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:52:43.121589+08:00"
+      "checkedAt": "2026-12-23T12:52:56.429567+08:00"
     },
     {
       "source": "Weibo @搜狐娱乐",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:53:05.161994+08:00"
+      "checkedAt": "2026-12-23T12:53:16.188219+08:00"
     },
     {
       "source": "Weibo @新浪大文娱",
       "status": "Success",
-      "itemsFound": 1,
-      "checkedAt": "2026-12-23T09:53:21.325455+08:00"
+      "itemsFound": 0,
+      "checkedAt": "2026-12-23T12:53:32.477066+08:00"
     },
     {
       "source": "Weibo @新浪娱乐",
       "status": "Success",
-      "itemsFound": 1,
-      "checkedAt": "2026-12-23T09:53:37.540510+08:00"
+      "itemsFound": 0,
+      "checkedAt": "2026-12-23T12:53:52.125385+08:00"
     },
     {
       "source": "Weibo @新浪时尚",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:53:54.625189+08:00"
+      "checkedAt": "2026-12-23T12:54:09.190663+08:00"
     },
     {
       "source": "Weibo @新浪综艺",
       "status": "Success",
-      "itemsFound": 1,
-      "checkedAt": "2026-12-23T09:54:15.001420+08:00"
+      "itemsFound": 0,
+      "checkedAt": "2026-12-23T12:54:29.754598+08:00"
     },
     {
       "source": "Weibo @明星爱街拍",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:54:30.392260+08:00"
+      "checkedAt": "2026-12-23T12:54:46.987736+08:00"
     },
     {
       "source": "Weibo @智族",
       "status": "Success",
-      "itemsFound": 1,
-      "checkedAt": "2026-12-23T09:54:44.944200+08:00"
+      "itemsFound": 0,
+      "checkedAt": "2026-12-23T12:55:01.723736+08:00"
     },
     {
       "source": "Weibo @杭州日报",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:55:01.955337+08:00"
+      "checkedAt": "2026-12-23T12:55:19.771542+08:00"
     },
     {
       "source": "Weibo @欢网大数据",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:55:19.953358+08:00"
+      "checkedAt": "2026-12-23T12:55:40.235143+08:00"
     },
     {
       "source": "Weibo @歌曲派递员",
       "status": "Success",
       "itemsFound": 4,
-      "checkedAt": "2026-12-23T09:55:42.132340+08:00"
+      "checkedAt": "2026-12-23T12:56:02.472897+08:00"
     },
     {
       "source": "Weibo @江苏卫视跨年演唱会",
       "status": "Success",
-      "itemsFound": 3,
-      "checkedAt": "2026-12-23T09:55:55.850100+08:00"
+      "itemsFound": 1,
+      "checkedAt": "2026-12-23T12:56:16.316117+08:00"
     },
     {
       "source": "Weibo @江诗丹顿",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2026-12-23T09:56:10.433893+08:00"
+      "checkedAt": "2026-12-23T12:56:32.682021+08:00"
     },
     {
       "source": "Weibo @润百颜",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:56:29.053721+08:00"
+      "checkedAt": "2026-12-23T12:56:51.533414+08:00"
     },
     {
       "source": "Weibo @深圳卫视",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:56:50.207045+08:00"
+      "checkedAt": "2026-12-23T12:57:13.725001+08:00"
     },
     {
       "source": "Weibo @爱奇艺",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:57:09.820969+08:00"
+      "checkedAt": "2026-12-23T12:57:33.401226+08:00"
     },
     {
       "source": "Weibo @狐厂大拷问",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:57:25.203678+08:00"
+      "checkedAt": "2026-12-23T12:57:50.564619+08:00"
     },
     {
       "source": "Weibo @环球时报",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:57:38.873022+08:00"
+      "checkedAt": "2026-12-23T12:58:04.362351+08:00"
     },
     {
       "source": "Weibo @电视剧逍遥",
       "status": "Success",
       "itemsFound": 3,
-      "checkedAt": "2026-12-23T09:57:56.945195+08:00"
+      "checkedAt": "2026-12-23T12:58:24.891980+08:00"
     },
     {
       "source": "Weibo @社会化营销快讯",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:58:13.149189+08:00"
+      "checkedAt": "2026-12-23T12:58:41.213590+08:00"
     },
     {
       "source": "Weibo @美肤宝MEIFUBAO",
       "status": "Success",
       "itemsFound": 3,
-      "checkedAt": "2026-12-23T09:58:29.450650+08:00"
+      "checkedAt": "2026-12-23T12:58:57.509604+08:00"
     },
     {
       "source": "Weibo @腾讯娱乐",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:58:50.735325+08:00"
+      "checkedAt": "2026-12-23T12:59:19.021040+08:00"
     },
     {
       "source": "Weibo @荔枝新闻",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:59:13.680721+08:00"
+      "checkedAt": "2026-12-23T12:59:42.052211+08:00"
     },
     {
       "source": "Weibo @银河左岸-",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:59:33.309026+08:00"
+      "checkedAt": "2026-12-23T13:00:05.348969+08:00"
     },
     {
       "source": "Weibo @闪电新闻",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T09:59:49.676468+08:00"
+      "checkedAt": "2026-12-23T13:00:21.692573+08:00"
     },
     {
       "source": "Weibo @雀骨官微",
       "status": "Success",
       "itemsFound": 3,
-      "checkedAt": "2026-12-23T10:00:12.608901+08:00"
+      "checkedAt": "2026-12-23T13:00:42.187092+08:00"
     },
     {
       "source": "Weibo @青流娱乐",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2026-12-23T10:00:27.186988+08:00"
+      "checkedAt": "2026-12-23T13:00:56.825538+08:00"
     },
     {
       "source": "Weibo @风度mensuno",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-23T10:00:42.632671+08:00"
+      "checkedAt": "2026-12-23T13:01:14.810280+08:00"
     },
     {
       "source": "Weibo @麦穗视频",
       "status": "Success",
-      "itemsFound": 1,
-      "checkedAt": "2026-12-23T10:01:03.932964+08:00"
+      "itemsFound": 0,
+      "checkedAt": "2026-12-23T13:01:36.105246+08:00"
     },
     {
       "source": "Hou Minghao X List",
       "status": "Success",
       "itemsFound": 28,
-      "checkedAt": "2026-12-23T10:01:23.512903+08:00"
+      "checkedAt": "2026-12-23T13:01:56.530392+08:00"
     }
   ],
   "weiboUsernameCache": {
@@ -653,6 +653,29 @@
     "9150715932": "GQofficial"
   },
   "posts": [
+    {
+      "id": "cd99cc9db10015ed4c63",
+      "platform": "Weibo",
+      "source": "Weibo @半岛晨报",
+      "title": "#2026最热综艺人物TOP# 【 #新浪娱乐年度星光榜# 】2026最热综艺人物TOP30名单来袭！恭喜朱志鑫、邓为、柳周cp、刘萧旭、李昀锐、孟子义、星涵cp、杨超越、鹭卓、曾辉、侯明昊、曹骏 成为本赛段的TOP12 快来选出你最爱的…",
+      "excerpt": "#2026最热综艺人物TOP# 【 #新浪娱乐年度星光榜# 】2026最热综艺人物TOP30名单来袭！恭喜朱志鑫、邓为、柳周cp、刘萧旭、李昀锐、孟子义、星涵cp、杨超越、鹭卓、曾辉、侯明昊、曹骏 成为本赛段的TOP12 快来选出你最爱的2026综艺人物！ 朱志鑫 邓为 柳周cp 演员刘萧旭 李昀锐lin 孟子义 星涵cp_ 杨超越 鹭卓winner 曾辉 侯明昊 曹骏 网页链接",
+      "images": [],
+      "videos": [],
+      "category": "Official",
+      "sourceCategory": "Verified Brand",
+      "date": "2026-12-23T12:30:00+08:00",
+      "dateExact": true,
+      "dateSource": "detail",
+      "url": "https://m.weibo.cn/status/5379265081641148",
+      "official": false,
+      "verified": true,
+      "sourceUid": "1043320390",
+      "collectionMethod": "Weibo API",
+      "titleOriginal": "#2026最热综艺人物TOP# 【 #新浪娱乐年度星光榜# 】2026最热综艺人物TOP30名单来袭！恭喜朱志鑫、邓为、柳周cp、刘萧旭、李昀锐、孟子义、星涵cp、杨超越、鹭卓、曾辉、侯明昊、曹骏 成为本赛段的TOP12 快来选出你最爱的…",
+      "excerptOriginal": "#2026最热综艺人物TOP# 【 #新浪娱乐年度星光榜# 】2026最热综艺人物TOP30名单来袭！恭喜朱志鑫、邓为、柳周cp、刘萧旭、李昀锐、孟子义、星涵cp、杨超越、鹭卓、曾辉、侯明昊、曹骏 成为本赛段的TOP12 快来选出你最爱的2026综艺人物！ 朱志鑫 邓为 柳周cp 演员刘萧旭 李昀锐lin 孟子义 星涵cp_ 杨超越 鹭卓winner 曾辉 侯明昊 曹骏 网页链接",
+      "titleEnglish": "Top Most Popular Variety Show Personalities of 2026 [Sina Entertainment Annual Starlight Rankings] The list of the Top 30 Most Popular Variety Show Personalities of 2026 is here! Congratulations to Zhu Zhixin, Deng Wei, Liu Zhou couple, Liu Xiaoxu, Li Yunrui, Meng Ziyi, Xing Han couple, Yang Chaoyue, Lu Zhuo, Zeng Hui, Hou Minghao, and Cao Jun for becoming the TOP 12 of this round. Come and vote for your favorite...",
+      "excerptEnglish": "TOP 2026 Most Popular Variety Show Personalities 【Sina Entertainment Annual Starlight Rankings】 The list of the TOP 30 Most Popular Variety Show Personalities of 2026 is here! Congratulations to Zhu Zhixin, Deng Wei, Liu Zhou couple, Liu Xiaoxu, Li Yunrui, Meng Ziyi, Xing Han couple, Yang Chaoyue, Lu Zhuo, Zeng Hui, Hou Minghao, and Cao Jun for becoming the TOP 12 of this round. Come and vote for your favorite 2026 variety show personalities! Zhu Zhixin, Deng Wei, Liu Zhou couple, actor Liu Xiaoxu, Li Yunrui Lin, Meng Ziyi, Xing Han couple_, Yang Chaoyue, Lu Zhuo (Winner), Zeng Hui, Hou Minghao, Cao Jun. Web link"
+    },
     {
       "id": "aea9c3798521335333bc",
       "platform": "Weibo",
@@ -1481,8 +1504,7 @@
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/b14a6294e7da988ca4df9094.jpg",
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/3395d5acfb6188b1f303c0ca.jpg",
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/88286513a03d1c0e3087470e.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/ee0bfbba17c3dcc73620c33b.jpg",
-        "https://wx1.sinaimg.cn/mw2000/00237iRply1ik9tzgwjndj60mi0u040q02.jpg"
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/ee0bfbba17c3dcc73620c33b.jpg"
       ],
       "videos": [],
       "category": "Event",
@@ -1535,10 +1557,7 @@
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/cd21f68a86c842a229964d40.jpg",
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/cd2617d270e09c26f2991e6b.jpg",
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/20de9571c997b6658817e8ed.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/c098c1a1f8661bbb329414db.jpg",
-        "https://wx1.sinaimg.cn/mw2000/002iQiZuly1ik9ty9m76pj60k00u075k02.jpg",
-        "https://wx4.sinaimg.cn/mw2000/002iQiZuly1ik9ty9uugjj60k00u0gnc02.jpg",
-        "https://wx3.sinaimg.cn/mw2000/002iQiZuly1ik9tya4hwjj60k00u078602.jpg"
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/c098c1a1f8661bbb329414db.jpg"
       ],
       "videos": [],
       "category": "Music",
@@ -1793,8 +1812,7 @@
       "title": "#和颂传媒# 侯明昊 岁序焕新，奔赴璀璨新篇。12月31日与 @侯明昊 相约更好2027 #江苏卫视跨年# 演唱会，我们不见不散。",
       "excerpt": "#和颂传媒# 侯明昊 岁序焕新，奔赴璀璨新篇。12月31日与 @侯明昊 相约更好2027 #江苏卫视跨年# 演唱会，我们不见不散。",
       "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/49ea18339396705837609b1e.jpg",
-        "https://wx1.sinaimg.cn/mw2000/007EqN8rly1ik9kst7ttsj32nb4ry7wk.jpg"
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/49ea18339396705837609b1e.jpg"
       ],
       "videos": [],
       "category": "Event",
@@ -1819,8 +1837,7 @@
       "title": "#江苏卫视跨年第二波阵容官宣# 声载期盼，共启新章，12月31日19:30，锁定江苏卫视、ai荔枝全球直播，相约更好2027 #江苏卫视跨年# 演唱会！让梦想起飞，让更好发生！ #微博跨年狂欢节#",
       "excerpt": "#江苏卫视跨年第二波阵容官宣# 声载期盼，共启新章，12月31日19:30，锁定江苏卫视、ai荔枝全球直播，相约更好2027 #江苏卫视跨年# 演唱会！让梦想起飞，让更好发生！ #微博跨年狂欢节#",
       "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/f9fa43152fa90d99eb16033d.jpg",
-        "https://wx1.sinaimg.cn/mw2000/6d2b400bly1ik9kipcjsrj22nb4ry7wk.jpg"
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/f9fa43152fa90d99eb16033d.jpg"
       ],
       "videos": [],
       "category": "Event",
@@ -2253,8 +2270,7 @@
       "title": "#江苏卫视跨年第二波阵容官宣# 新岁有约，让期待随音符自由飞扬，共赴更好2027！ 欢迎 @任贤齐 @卡布叻_周深 @侯明昊 @姚晓棠 @徐明浩_The8 @希林娜依高 @盛梅歌者 @薛之谦 @RED_OFFICIAL_ 加盟更好2027…",
       "excerpt": "#江苏卫视跨年第二波阵容官宣# 新岁有约，让期待随音符自由飞扬，共赴更好2027！ 欢迎 @任贤齐 @卡布叻_周深 @侯明昊 @姚晓棠 @徐明浩_The8 @希林娜依高 @盛梅歌者 @薛之谦 @RED_OFFICIAL_ 加盟更好2027 #江苏卫视跨年# 演唱会！ 12月31日19:30，锁定江苏卫视、ai荔枝。 #起飞2027# 江苏卫视跨年演唱会的微博视频",
       "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/af9872eec4f30b17e2c44c22.jpg",
-        "https://wx1.sinaimg.cn/orj480/6c5dd218gy1ik8v59xircj20u01i6di5.jpg"
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/af9872eec4f30b17e2c44c22.jpg"
       ],
       "videos": [
         {
@@ -2389,8 +2405,7 @@
       "title": "#江苏卫视跨年第二波阵容官宣# #侯明昊官宣江苏卫视跨年# 岁末献礼，以多元魅力解锁新年惊喜！与 @侯明昊 相约更好2027 #江苏卫视跨年# 演唱会！12月31日19:30，锁定江苏卫视、ai荔枝全球直播，共度跨年夜！",
       "excerpt": "#江苏卫视跨年第二波阵容官宣# #侯明昊官宣江苏卫视跨年# 岁末献礼，以多元魅力解锁新年惊喜！与 @侯明昊 相约更好2027 #江苏卫视跨年# 演唱会！12月31日19:30，锁定江苏卫视、ai荔枝全球直播，共度跨年夜！",
       "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/c80b85b896b1ee356a0213db.jpg",
-        "https://wx3.sinaimg.cn/mw2000/006i3hfEly1ik8qorlg6zj32nb4ry7wk.jpg"
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/c80b85b896b1ee356a0213db.jpg"
       ],
       "videos": [],
       "category": "Event",
@@ -3358,8 +3373,7 @@
       "title": "𝗥𝗘𝗖𝗢𝗥𝗗｜ @侯明昊 随机掉落一组vlog 观察对象：Boss本人👀 建议围观，可能有意外收获！ 侯明昊工作室的微博视频",
       "excerpt": "侯明昊 𝗥𝗘𝗖𝗢𝗥𝗗｜ @侯明昊 随机掉落一组vlog 观察对象：Boss本人👀 建议围观，可能有意外收获！ 侯明昊工作室的微博视频",
       "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/4421b227a9b69e721d4f0417.jpg",
-        "https://wx1.sinaimg.cn/orj480/006i3hfEly1ik7fpgulelj30u01hcdjf.jpg"
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/4421b227a9b69e721d4f0417.jpg"
       ],
       "videos": [
         {
@@ -4053,8 +4067,7 @@
       "title": "𝗥𝗘𝗖𝗢𝗥𝗗｜ @侯明昊 “独白” 向内漫溯，与自我长久对望。 侯明昊工作室的微博视频",
       "excerpt": "侯明昊 𝗥𝗘𝗖𝗢𝗥𝗗｜ @侯明昊 “独白” 向内漫溯，与自我长久对望。 侯明昊工作室的微博视频",
       "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/91dc6ec213ea3025818ab8e1.jpg",
-        "https://wx3.sinaimg.cn/orj480/006i3hfEly1ik6fk277l6j31hc0u0t9o.jpg"
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/91dc6ec213ea3025818ab8e1.jpg"
       ],
       "videos": [
         {
@@ -4142,7 +4155,6 @@
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/458d09b15ccdd7945b7f06ee.jpg",
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/3ca56c1b2628712c88f55516.jpg",
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/366e52402bcd21e6889d767b.jpg",
-        "https://wx2.sinaimg.cn/mw2000/006i3hfEly1ik6f6eszx1j335s2dcx6q.jpg",
         "https://wx1.sinaimg.cn/mw2000/006i3hfEly1ik6f6frv18j32dc35s1ky.jpg",
         "https://wx2.sinaimg.cn/mw2000/006i3hfEly1ik6f6gmkpyj32dc35snpe.jpg",
         "https://wx3.sinaimg.cn/mw2000/006i3hfEly1ik6f6ckervj34mo668npo.jpg"
@@ -12758,27 +12770,6 @@
       "category": "X Update",
       "date": "2026-12-11T19:02:20+08:00",
       "url": "https://x.com/HouMinghaobase/status/2131343822047338810",
-      "official": false,
-      "verified": true,
-      "collectionMethod": "Automatic",
-      "videos": [],
-      "dateExact": false
-    },
-    {
-      "id": "ea7f57177d5581ce7e2e",
-      "platform": "X",
-      "source": "Hou Minghao X Updates",
-      "author": "@HMHdataHQ",
-      "title": "2026-12-11 19:00-19:40 will be on【JD】 https:// lives.jd.com/#/49826413?ori gin=3&appid=jdzb&id=49826413 … 19:40-20:00 will be on【DY】 https:// v.douyi…",
-      "excerpt": "2026-12-11 19:00-19:40 will be on【JD】 https:// lives.jd.com/#/49826413?ori gin=3&appid=jdzb&id=49826413 … 19:40-20:00 will be on【DY】 https:// v.douyin.com/66xo2JyW5X8/ #HouMinghao #侯明昊",
-      "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/4a62d0bef2f0874efaedaccc.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/8a8f61ea2b0478c46b14a563.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/cdff6381416ce3eba9a941a4.jpg"
-      ],
-      "category": "X Update",
-      "date": "2026-12-11T18:54:23+08:00",
-      "url": "https://x.com/HMHdataHQ/status/2131341822261964870",
       "official": false,
       "verified": true,
       "collectionMethod": "Automatic",
