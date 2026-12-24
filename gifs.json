@@ -1,8 +1,21 @@
 {
-  "lastUpdated": "2026-12-24T16:09:11+08:00",
-  "status": "GIF update: 4 new, 18 failed, 300 total items",
+  "lastUpdated": "2026-12-24T19:08:21+08:00",
+  "status": "GIF update: 1 new, 18 failed, 300 total items",
   "total": 300,
   "items": [
+    {
+      "id": "wb_live_5379646516627354_1",
+      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5379646516627354_1_b33c25148b66.gif",
+      "remoteImage": "https://f.video.weibocdn.com/o0/dmglq3Thlx08DomGH7vq010412006oui0E010.mp4?label=mp4_720p&template=720x1280.24.0&ori=0&ps=1CwnkDw1GXwCQx&Expires=1798113890&ssig=RQTdVnq1UN&KID=unistore,video",
+      "sourceUrl": "https://m.weibo.cn/status/5379646516627354",
+      "platform": "Weibo",
+      "source": "Weibo (@海蓝sealove)",
+      "title": "GIF by @海蓝sealove: 神临！ #侯明昊# #侯明昊金乌大人# #侯明昊百妖谱客串#",
+      "date": "2026-12-24T13:45:41+08:00",
+      "origin": "Weibo Media",
+      "imageHash": "b33c25148b66c438f441d26ef359f7d214f7700034138aec9b40c648d6548363",
+      "collectedAt": "2026-12-24T19:04:27+08:00"
+    },
     {
       "id": "wb_live_5379640527161100_0",
       "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5379640527161100_0_e7353b8f9c59.gif",
@@ -3889,19 +3902,6 @@
       "origin": "Weibo Media",
       "imageHash": "970d89d54e0d24ad0d4162c076df43fc8b16de57021ada5d5e3e3362babd3bc4",
       "collectedAt": "2026-11-28T06:50:03+08:00"
-    },
-    {
-      "id": "wb_live_5369994846142659_0",
-      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5369994846142659_0_4709f3ef834f.gif",
-      "remoteImage": "https://video.weibo.com/media/play?livephoto=https%3A%2F%2Flivephoto.us.sinaimg.cn%2F003Ssw01gx08CHEZctIj0f0f0100kpZk0k01.mov",
-      "sourceUrl": "https://m.weibo.cn/status/5369994846142659",
-      "platform": "Weibo",
-      "source": "Weibo (@-是个小甜豆-)",
-      "title": "GIF by @-是个小甜豆-: 他用了十年的时间，终于站上家乡的舞台圆了少年时的梦 #侯明昊属于我们的巡回演唱会# #侯明昊北京站新曲目# #侯明昊演唱会全程北京话#",
-      "date": "",
-      "origin": "Weibo Media",
-      "imageHash": "4709f3ef834fc12b05e07bd9eae5fe9fc311369ceea372bb2d56199a99298cc2",
-      "collectedAt": "2026-11-28T00:51:26+08:00"
     }
   ]
 }
