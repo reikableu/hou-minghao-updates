@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:15:33.400994+08:00",
+  "updatedAt": "2026-12-25T06:40:06.875088+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -661,6 +661,21 @@
       "lastSeen": "2026-11-18T16:00:00+08:00",
       "lastMentionPostId": "5366634354051444",
       "discoveredBy": "侯明昊颁奖"
+    },
+    {
+      "uid": "1720962692",
+      "name": "极目新闻",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "3",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "楚天都市报极目新闻官方微博",
+      "firstSeen": "2026-12-25T06:40:06.875088+08:00",
+      "lastSeen": "2026-12-24T13:40:55+08:00",
+      "lastMentionPostId": "5379645316795200",
+      "discoveredBy": "侯明昊活动"
     },
     {
       "uid": "5634177799",
