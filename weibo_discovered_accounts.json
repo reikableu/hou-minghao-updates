@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T09:40:20.594769+08:00",
+  "updatedAt": "2026-12-25T12:40:33.962827+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -496,6 +496,21 @@
       "lastSeen": "2026-12-04T22:18:02+08:00",
       "lastMentionPostId": "5372527700607356",
       "discoveredBy": "侯明昊澳门"
+    },
+    {
+      "uid": "1677969704",
+      "name": "微博之夜",
+      "classification": "Verified Event",
+      "category": "Verified Event",
+      "verified": true,
+      "verifiedType": "7",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "微博之夜官方账号",
+      "firstSeen": "2026-12-25T12:40:33.962827+08:00",
+      "lastSeen": "2026-12-25T11:00:32+08:00",
+      "lastMentionPostId": "5379967342608680",
+      "discoveredBy": "侯明昊微博之夜"
     },
     {
       "uid": "2110705772",
