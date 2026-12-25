@@ -1,8 +1,34 @@
 {
-  "lastUpdated": "2026-12-25T13:11:58+08:00",
-  "status": "GIF update: 35 new, 18 failed, 300 total items",
+  "lastUpdated": "2026-12-25T16:10:04+08:00",
+  "status": "GIF update: 2 new, 22 failed, 300 total items",
   "total": 300,
   "items": [
+    {
+      "id": "wb_live_5372519104120046_1",
+      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5372519104120046_1_2afb48744e91.gif",
+      "remoteImage": "https://f.video.weibocdn.com/u0/BraxGT1ggx08CSQkTOHm01041200hCTP0E010.mp4?label=mp4_720p&template=720x1080.24.0&ori=0&ps=1CwnkDw1GXwCQx&Expires=1798189558&ssig=t5%2B%2Bbu5FjT&KID=unistore,video",
+      "sourceUrl": "https://m.weibo.cn/status/5372519104120046",
+      "platform": "Weibo",
+      "source": "Weibo (@Be_with_侯明昊)",
+      "title": "GIF by @Be_with_侯明昊: 嘉年华的小王子👑 @侯明昊 . #侯明昊# . #侯明昊爱奇艺尖叫之夜#",
+      "date": "2026-12-04T21:43:54+08:00",
+      "origin": "Weibo Media",
+      "imageHash": "2afb48744e912ecdb8c641a12560f5403c37d48c0a266a59855f84c6e4f89c6e",
+      "collectedAt": "2026-12-25T16:05:29+08:00"
+    },
+    {
+      "id": "wb_live_5372519104120046_2",
+      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5372519104120046_2_2d67895c819d.gif",
+      "remoteImage": "https://f.video.weibocdn.com/u0/qL83pYI8gx08CSOFabdS01041200hwBk0E010.mp4?label=mp4_720p&template=720x1080.24.0&ori=0&ps=1CwnkDw1GXwCQx&Expires=1798189558&ssig=89zDdy81sk&KID=unistore,video",
+      "sourceUrl": "https://m.weibo.cn/status/5372519104120046",
+      "platform": "Weibo",
+      "source": "Weibo (@Be_with_侯明昊)",
+      "title": "GIF by @Be_with_侯明昊: 嘉年华的小王子👑 @侯明昊 . #侯明昊# . #侯明昊爱奇艺尖叫之夜#",
+      "date": "2026-12-04T21:43:54+08:00",
+      "origin": "Weibo Media",
+      "imageHash": "2d67895c819dcc990cebd486f318edb2b003e60ad3631542106ad0a9fbc156fb",
+      "collectedAt": "2026-12-25T16:05:29+08:00"
+    },
     {
       "id": "wb_live_5379993043734200_0",
       "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5379993043734200_0_432413fdb70c.gif",
@@ -3876,32 +3902,6 @@
       "origin": "Weibo Media",
       "imageHash": "bc41d2e7858d82b9cf3edfb0bbfd735f129598a0922ff2f1b9decb437a6d08d7",
       "collectedAt": "2026-12-05T16:01:18+08:00"
-    },
-    {
-      "id": "wb_live_5372775027967035_0",
-      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5372775027967035_0_13e09e5e3f1f.gif",
-      "remoteImage": "https://video.weibo.com/media/play?livephoto=https%3A%2F%2Flivephoto.us.sinaimg.cn%2F000nWh0pgx08CTTIFE9h0f0f010057qM0k01.mov",
-      "sourceUrl": "https://m.weibo.cn/status/5372775027967035",
-      "platform": "Weibo",
-      "source": "Weibo (@侯明昊)",
-      "title": "GIF by @侯明昊: 又一年 和尖叫见面 #2026爱奇艺尖叫之夜#",
-      "date": "",
-      "origin": "Weibo Media",
-      "imageHash": "13e09e5e3f1ff5dee64f50e796156cd868fe093b769e902ec24e32c190c1f0e8",
-      "collectedAt": "2026-12-05T16:01:15+08:00"
-    },
-    {
-      "id": "wb_live_5372749733430969_3",
-      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5372749733430969_3_f981561a9304.gif",
-      "remoteImage": "https://video.weibo.com/media/play?livephoto=https%3A%2F%2Flivephoto.us.sinaimg.cn%2F00444hoBgx08CThnIwli0f0f010062hB0k01.mov",
-      "sourceUrl": "https://m.weibo.cn/status/5372749733430969",
-      "platform": "Weibo",
-      "source": "Weibo (@侯明昊工作室)",
-      "title": "GIF by @侯明昊工作室: 侯明昊 🙀 #2026爱奇艺尖叫之夜# 𝗥𝗘𝗖𝗢𝗥𝗗｜ @侯明昊 「I Am What I Am」No.2 《虚影的临摹者》 独一份的内核无从复制。",
-      "date": "",
-      "origin": "Weibo Media",
-      "imageHash": "f981561a9304abd7d5e3b6911c08f79abac0d7a59ee56f5172b1b9b4ee20e652",
-      "collectedAt": "2026-12-05T16:01:12+08:00"
     }
   ]
 }
