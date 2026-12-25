@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-25T20:12:20+08:00",
+  "lastUpdated": "2026-12-25T22:03:36+08:00",
   "status": "Completed: 92 sources successful, 0 failed",
   "translationStatus": {
-    "translationsAdded": 0,
-    "postsTranslatedThisRun": 0,
+    "translationsAdded": 8,
+    "postsTranslatedThisRun": 4,
     "rateLimited": false,
     "providersUsed": {
       "Google": 0,
-      "MyMemory": 0
+      "MyMemory": 8
     }
   },
   "sourceStatus": [
@@ -15,553 +15,553 @@
       "source": "Weibo @侯明昊工作室",
       "status": "Success",
       "itemsFound": 11,
-      "checkedAt": "2026-12-25T19:49:27.367172+08:00"
+      "checkedAt": "2026-12-25T21:40:14.079665+08:00"
     },
     {
       "source": "Weibo @侯明昊",
       "status": "Success",
-      "itemsFound": 9,
-      "checkedAt": "2026-12-25T19:49:30.488090+08:00"
+      "itemsFound": 10,
+      "checkedAt": "2026-12-25T21:40:17.173823+08:00"
     },
     {
       "source": "Weibo @Monkey是猪不是侯",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:49:33.722749+08:00"
+      "checkedAt": "2026-12-25T21:40:20.553711+08:00"
     },
     {
       "source": "Weibo @旭东食品",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:49:36.657084+08:00"
+      "checkedAt": "2026-12-25T21:40:23.498992+08:00"
     },
     {
       "source": "Weibo @海信电视",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:49:38.983048+08:00"
+      "checkedAt": "2026-12-25T21:40:25.844356+08:00"
     },
     {
       "source": "Weibo @olayks立时",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:49:41.335235+08:00"
+      "checkedAt": "2026-12-25T21:40:28.205257+08:00"
     },
     {
       "source": "Weibo @美肤宝MEIFUBAO",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:49:43.658530+08:00"
+      "checkedAt": "2026-12-25T21:40:30.577167+08:00"
     },
     {
       "source": "Weibo @DearIrean独特艾琳",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:49:46.015540+08:00"
+      "checkedAt": "2026-12-25T21:40:32.920371+08:00"
     },
     {
       "source": "Weibo @好流Official",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:49:48.957077+08:00"
+      "checkedAt": "2026-12-25T21:40:35.885993+08:00"
     },
     {
       "source": "Weibo @HM中国",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:49:51.339981+08:00"
+      "checkedAt": "2026-12-25T21:40:38.269117+08:00"
     },
     {
       "source": "Weibo @珀芙研",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:49:56.161686+08:00"
+      "checkedAt": "2026-12-25T21:40:43.113682+08:00"
     },
     {
       "source": "Weibo @棉致MIANZHI",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:49:58.514314+08:00"
+      "checkedAt": "2026-12-25T21:40:45.498903+08:00"
     },
     {
       "source": "Weibo @千层雪Viennetta",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:50:01.453206+08:00"
+      "checkedAt": "2026-12-25T21:40:48.547707+08:00"
     },
     {
       "source": "Weibo @MAC魅可",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:50:04.418377+08:00"
+      "checkedAt": "2026-12-25T21:40:51.471764+08:00"
     },
     {
       "source": "Weibo @fino芬浓",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:50:07.487395+08:00"
+      "checkedAt": "2026-12-25T21:40:54.551809+08:00"
     },
     {
       "source": "Weibo @珍宝珠ChupaChups",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:50:09.853845+08:00"
+      "checkedAt": "2026-12-25T21:40:56.907530+08:00"
     },
     {
       "source": "Weibo @CASETiFY",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:50:12.230744+08:00"
+      "checkedAt": "2026-12-25T21:40:59.228379+08:00"
     },
     {
       "source": "Weibo @PLUG-INPET",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:50:15.184102+08:00"
+      "checkedAt": "2026-12-25T21:41:02.168169+08:00"
     },
     {
       "source": "Weibo @Immortalis",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2026-12-25T19:50:17.544631+08:00"
+      "checkedAt": "2026-12-25T21:41:04.539456+08:00"
     },
     {
       "source": "Weibo @Biorrier",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:50:22.366527+08:00"
+      "checkedAt": "2026-12-25T21:41:09.326785+08:00"
     },
     {
       "source": "Weibo @旭东百里挑一",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:50:26.677987+08:00"
+      "checkedAt": "2026-12-25T21:41:12.816919+08:00"
     },
     {
       "source": "Weibo @W中文版",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:50:29.632580+08:00"
+      "checkedAt": "2026-12-25T21:41:15.779467+08:00"
     },
     {
       "source": "Weibo @微博之夜",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:50:42.093379+08:00"
+      "checkedAt": "2026-12-25T21:41:28.232986+08:00"
     },
     {
       "source": "Weibo @微博音乐盛典",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:50:59.258762+08:00"
+      "checkedAt": "2026-12-25T21:41:46.079902+08:00"
     },
     {
       "source": "Weibo @新华网",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:51:04.081655+08:00"
+      "checkedAt": "2026-12-25T21:41:50.987805+08:00"
     },
     {
       "source": "Weibo @和颂传媒",
       "status": "Success",
       "itemsFound": 3,
-      "checkedAt": "2026-12-25T19:51:10.576267+08:00"
+      "checkedAt": "2026-12-25T21:41:57.466641+08:00"
     },
     {
       "source": "Weibo @Prada普拉达",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2026-12-25T19:51:25.408345+08:00"
+      "checkedAt": "2026-12-25T21:42:12.175614+08:00"
     },
     {
       "source": "Weibo @Buccellati布契拉提",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2026-12-25T19:51:47.023402+08:00"
+      "checkedAt": "2026-12-25T21:42:33.879559+08:00"
     },
     {
       "source": "Weibo @CASETiFY",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:52:01.791101+08:00"
+      "checkedAt": "2026-12-25T21:42:48.593902+08:00"
     },
     {
       "source": "Weibo @Chopard萧邦",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:52:15.526443+08:00"
+      "checkedAt": "2026-12-25T21:43:02.248444+08:00"
     },
     {
       "source": "Weibo @HOKA",
       "status": "Success",
       "itemsFound": 3,
-      "checkedAt": "2026-12-25T19:52:36.256839+08:00"
+      "checkedAt": "2026-12-25T21:43:23.101859+08:00"
     },
     {
       "source": "Weibo @PLUG-INPET",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:52:56.359190+08:00"
+      "checkedAt": "2026-12-25T21:43:42.837098+08:00"
     },
     {
       "source": "Weibo @VOGUE服饰与美容",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:53:10.066345+08:00"
+      "checkedAt": "2026-12-25T21:43:56.510486+08:00"
     },
     {
       "source": "Weibo @Z视介",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:53:34.208435+08:00"
+      "checkedAt": "2026-12-25T21:44:20.500887+08:00"
     },
     {
       "source": "Weibo @fino芬浓官方微博",
       "status": "Success",
       "itemsFound": 8,
-      "checkedAt": "2026-12-25T19:53:50.758678+08:00"
+      "checkedAt": "2026-12-25T21:44:36.887555+08:00"
     },
     {
       "source": "Weibo @itTIME国际精表",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2026-12-25T19:54:13.210615+08:00"
+      "checkedAt": "2026-12-25T21:44:59.089513+08:00"
     },
     {
       "source": "Weibo @olayks立时",
       "status": "Success",
       "itemsFound": 3,
-      "checkedAt": "2026-12-25T19:54:31.431952+08:00"
+      "checkedAt": "2026-12-25T21:45:17.233607+08:00"
     },
     {
       "source": "Weibo @三福百货",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:54:47.982620+08:00"
+      "checkedAt": "2026-12-25T21:45:33.573257+08:00"
     },
     {
       "source": "Weibo @东方卫视番茄台",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:55:05.349647+08:00"
+      "checkedAt": "2026-12-25T21:45:50.805428+08:00"
     },
     {
       "source": "Weibo @中国台州网",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:55:20.947969+08:00"
+      "checkedAt": "2026-12-25T21:46:07.206606+08:00"
     },
     {
       "source": "Weibo @中新文娱",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:55:42.768710+08:00"
+      "checkedAt": "2026-12-25T21:46:27.803900+08:00"
     },
     {
       "source": "Weibo @中网传播",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:56:03.804741+08:00"
+      "checkedAt": "2026-12-25T21:46:49.556565+08:00"
     },
     {
       "source": "Weibo @全球星榜-筑和",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:56:26.314845+08:00"
+      "checkedAt": "2026-12-25T21:47:12.087089+08:00"
     },
     {
       "source": "Weibo @北京文艺广播",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:56:44.543401+08:00"
+      "checkedAt": "2026-12-25T21:47:30.142562+08:00"
     },
     {
       "source": "Weibo @北京日报",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:57:00.410931+08:00"
+      "checkedAt": "2026-12-25T21:47:44.927435+08:00"
     },
     {
       "source": "Weibo @北京时间",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:57:21.165195+08:00"
+      "checkedAt": "2026-12-25T21:47:49.254405+08:00"
     },
     {
       "source": "Weibo @北京晚报时尚",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:57:39.342275+08:00"
+      "checkedAt": "2026-12-25T21:48:09.790680+08:00"
     },
     {
       "source": "Weibo @北京青年报",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:58:01.614726+08:00"
+      "checkedAt": "2026-12-25T21:48:31.927668+08:00"
     },
     {
       "source": "Weibo @半岛晨报",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:58:19.761105+08:00"
+      "checkedAt": "2026-12-25T21:48:48.331491+08:00"
     },
     {
       "source": "Weibo @大象新闻",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:58:38.994741+08:00"
+      "checkedAt": "2026-12-25T21:49:07.296906+08:00"
     },
     {
       "source": "Weibo @央视网文娱",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:59:03.228992+08:00"
+      "checkedAt": "2026-12-25T21:49:29.737830+08:00"
     },
     {
       "source": "Weibo @娱情Lab",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:59:17.961714+08:00"
+      "checkedAt": "2026-12-25T21:49:44.461868+08:00"
     },
     {
       "source": "Weibo @娱理",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:59:33.625752+08:00"
+      "checkedAt": "2026-12-25T21:49:59.990368+08:00"
     },
     {
       "source": "Weibo @安徽卫视",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T19:59:51.156466+08:00"
+      "checkedAt": "2026-12-25T21:50:17.329286+08:00"
     },
     {
       "source": "Weibo @安徽视讯",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T20:00:09.292455+08:00"
+      "checkedAt": "2026-12-25T21:50:36.417713+08:00"
     },
     {
       "source": "Weibo @岛ISLAND画报",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2026-12-25T20:00:30.194375+08:00"
+      "checkedAt": "2026-12-25T21:50:59.777037+08:00"
     },
     {
       "source": "Weibo @平顶山身边事",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T20:00:50.087192+08:00"
+      "checkedAt": "2026-12-25T21:51:19.621200+08:00"
     },
     {
       "source": "Weibo @广西日报",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T20:01:04.757233+08:00"
+      "checkedAt": "2026-12-25T21:51:34.333591+08:00"
     },
     {
       "source": "Weibo @微博综艺",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T20:01:26.316886+08:00"
+      "checkedAt": "2026-12-25T21:51:55.091534+08:00"
     },
     {
       "source": "Weibo @戏骨",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T20:01:43.672405+08:00"
+      "checkedAt": "2026-12-25T21:52:10.642145+08:00"
     },
     {
       "source": "Weibo @掌上温岭",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T20:01:57.587717+08:00"
+      "checkedAt": "2026-12-25T21:52:24.489590+08:00"
     },
     {
       "source": "Weibo @搜狐娱乐",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T20:02:21.616967+08:00"
+      "checkedAt": "2026-12-25T21:52:48.504076+08:00"
     },
     {
       "source": "Weibo @新浪大文娱",
       "status": "Success",
-      "itemsFound": 1,
-      "checkedAt": "2026-12-25T20:02:37.199720+08:00"
+      "itemsFound": 0,
+      "checkedAt": "2026-12-25T21:53:04.060157+08:00"
     },
     {
       "source": "Weibo @新浪娱乐",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T20:02:55.366135+08:00"
+      "checkedAt": "2026-12-25T21:53:22.281510+08:00"
     },
     {
       "source": "Weibo @新浪时尚",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2026-12-25T20:03:12.675046+08:00"
+      "checkedAt": "2026-12-25T21:53:39.558743+08:00"
     },
     {
       "source": "Weibo @新浪综艺",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2026-12-25T20:03:33.581956+08:00"
+      "checkedAt": "2026-12-25T21:54:00.058537+08:00"
     },
     {
       "source": "Weibo @明星爱街拍",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T20:03:47.527074+08:00"
+      "checkedAt": "2026-12-25T21:54:13.927041+08:00"
     },
     {
       "source": "Weibo @智族",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T20:04:01.473342+08:00"
+      "checkedAt": "2026-12-25T21:54:27.794189+08:00"
     },
     {
       "source": "Weibo @杭州日报",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T20:04:21.440584+08:00"
+      "checkedAt": "2026-12-25T21:54:47.546543+08:00"
     },
     {
       "source": "Weibo @极目新闻",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T20:04:40.638864+08:00"
+      "checkedAt": "2026-12-25T21:55:05.728656+08:00"
     },
     {
       "source": "Weibo @欢网大数据",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2026-12-25T20:04:59.762687+08:00"
+      "checkedAt": "2026-12-25T21:55:23.059108+08:00"
     },
     {
       "source": "Weibo @歌曲派递员",
       "status": "Success",
       "itemsFound": 4,
-      "checkedAt": "2026-12-25T20:05:23.238483+08:00"
+      "checkedAt": "2026-12-25T21:55:46.379691+08:00"
     },
     {
       "source": "Weibo @江苏卫视",
       "status": "Success",
-      "itemsFound": 1,
-      "checkedAt": "2026-12-25T20:05:37.179186+08:00"
+      "itemsFound": 0,
+      "checkedAt": "2026-12-25T21:56:00.173142+08:00"
     },
     {
       "source": "Weibo @江苏卫视跨年演唱会",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T20:05:52.848412+08:00"
+      "checkedAt": "2026-12-25T21:56:14.024716+08:00"
     },
     {
       "source": "Weibo @江诗丹顿",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2026-12-25T20:06:07.631182+08:00"
+      "checkedAt": "2026-12-25T21:56:28.726151+08:00"
     },
     {
       "source": "Weibo @润百颜",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T20:06:26.676382+08:00"
+      "checkedAt": "2026-12-25T21:56:47.782096+08:00"
     },
     {
       "source": "Weibo @深圳卫视",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T20:06:47.332713+08:00"
+      "checkedAt": "2026-12-25T21:57:08.314658+08:00"
     },
     {
       "source": "Weibo @爱奇艺",
       "status": "Success",
-      "itemsFound": 2,
-      "checkedAt": "2026-12-25T20:07:07.254850+08:00"
+      "itemsFound": 1,
+      "checkedAt": "2026-12-25T21:57:25.585521+08:00"
     },
     {
       "source": "Weibo @狐厂大拷问",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T20:07:25.465147+08:00"
+      "checkedAt": "2026-12-25T21:57:43.613299+08:00"
     },
     {
       "source": "Weibo @环球时报",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T20:07:41.889338+08:00"
+      "checkedAt": "2026-12-25T21:58:00.061192+08:00"
     },
     {
       "source": "Weibo @电视剧逍遥",
       "status": "Success",
       "itemsFound": 3,
-      "checkedAt": "2026-12-25T20:08:02.703813+08:00"
+      "checkedAt": "2026-12-25T21:58:21.479967+08:00"
     },
     {
       "source": "Weibo @社会化营销快讯",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T20:08:19.296385+08:00"
+      "checkedAt": "2026-12-25T21:58:37.883840+08:00"
     },
     {
       "source": "Weibo @美肤宝MEIFUBAO",
       "status": "Success",
       "itemsFound": 3,
-      "checkedAt": "2026-12-25T20:08:37.515385+08:00"
+      "checkedAt": "2026-12-25T21:58:56.245715+08:00"
     },
     {
       "source": "Weibo @腾讯娱乐",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T20:08:59.193934+08:00"
+      "checkedAt": "2026-12-25T21:59:17.794546+08:00"
     },
     {
       "source": "Weibo @荔枝新闻",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T20:09:20.923398+08:00"
+      "checkedAt": "2026-12-25T21:59:39.294016+08:00"
     },
     {
       "source": "Weibo @银河左岸-",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T20:09:43.494051+08:00"
+      "checkedAt": "2026-12-25T22:00:01.725585+08:00"
     },
     {
       "source": "Weibo @闪电新闻",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T20:10:03.408241+08:00"
+      "checkedAt": "2026-12-25T22:00:20.642115+08:00"
     },
     {
       "source": "Weibo @雀骨官微",
       "status": "Success",
       "itemsFound": 3,
-      "checkedAt": "2026-12-25T20:10:24.963152+08:00"
+      "checkedAt": "2026-12-25T22:00:42.243954+08:00"
     },
     {
       "source": "Weibo @青流娱乐",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T20:10:40.072064+08:00"
+      "checkedAt": "2026-12-25T22:00:56.956688+08:00"
     },
     {
       "source": "Weibo @风度mensuno",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T20:10:57.396430+08:00"
+      "checkedAt": "2026-12-25T22:01:14.221344+08:00"
     },
     {
       "source": "Weibo @麦穗视频",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2026-12-25T20:11:17.364339+08:00"
+      "checkedAt": "2026-12-25T22:01:34.030906+08:00"
     },
     {
       "source": "Hou Minghao X List",
       "status": "Success",
       "itemsFound": 27,
-      "checkedAt": "2026-12-25T20:11:36.431380+08:00"
+      "checkedAt": "2026-12-25T22:01:52.164589+08:00"
     }
   ],
   "weiboUsernameCache": {
@@ -667,6 +667,157 @@
   },
   "posts": [
     {
+      "id": "0aba0c0417a699b8ceb5",
+      "platform": "X",
+      "source": "Hou Minghao X Updates",
+      "author": "@neohou_feed",
+      "title": "Houminghao upcoming drama datawin ranking: 5 : #Immortalis #YangWujian 39% #HouMinghao #侯明昊",
+      "excerpt": "Houminghao upcoming drama datawin ranking: 5 : #Immortalis #YangWujian 39% #HouMinghao #侯明昊",
+      "images": [
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/d43236ee98167368d869d815.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/e635d9b0edaa8df122252f3b.jpg"
+      ],
+      "category": "X Update",
+      "date": "2026-12-25T21:44:24+08:00",
+      "url": "https://x.com/neohou_feed/status/2136458038433169770",
+      "official": false,
+      "verified": true,
+      "collectionMethod": "Automatic",
+      "videos": [],
+      "dateExact": false
+    },
+    {
+      "id": "fde3fad1eb59c05763c1",
+      "platform": "X",
+      "source": "Hou Minghao X Updates",
+      "author": "@HMH_Record",
+      "title": "\"\" 261225 | \"Hou Minghao\" Xiaohongshu Update #HouMinghao #侯明昊 #후명호",
+      "excerpt": "\"\" 261225 | \"Hou Minghao\" Xiaohongshu Update #HouMinghao #侯明昊 #후명호",
+      "images": [
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/62b7fb56bdae550cab8bdb2d.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/28d3e6ea56fa76b0740da9e5.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/289067f0c43c7d75e1e7dbf0.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/42c70cc9ee7b8713cd43e933.jpg"
+      ],
+      "category": "X Update",
+      "date": "2026-12-25T20:52:48+08:00",
+      "url": "https://x.com/HMH_Record/status/2136445050976682286",
+      "official": false,
+      "verified": true,
+      "collectionMethod": "Automatic",
+      "videos": [],
+      "dateExact": false
+    },
+    {
+      "id": "692718bcd24c2f54945a",
+      "platform": "X",
+      "source": "Hou Minghao X Updates",
+      "author": "@HouMinghaobase",
+      "title": "25.12.2026 | Xiaohou on Weibo: “What should I sing next episode? ” Dropping Crush of Music photos and teasing the next stage #HouMinghao #侯明昊 #CrushO…",
+      "excerpt": "25.12.2026 | Xiaohou on Weibo: “What should I sing next episode? ” Dropping Crush of Music photos and teasing the next stage #HouMinghao #侯明昊 #CrushOfMusicS3",
+      "images": [
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/831c5ed0cc6d3858b1d860ca.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/2b4a846090752cea2bad86f2.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/f4c14c9d3bc53100d7c14015.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/5e0161f2f717e622e9bd7ddf.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/b4d216f5a31dd4bd49f402d8.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/73d902ad173b4e7019eda019.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/92d19b46442462de16d29fb0.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/25e742b7f351aff2bb816ba9.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/31ee59a1871f636cc45c7a41.jpg"
+      ],
+      "category": "X Update",
+      "date": "2026-12-25T20:49:30+08:00",
+      "url": "https://x.com/HouMinghaobase/status/2136444223045919209",
+      "official": false,
+      "verified": true,
+      "collectionMethod": "Automatic",
+      "videos": [],
+      "dateExact": false
+    },
+    {
+      "id": "22036997f30b9bf6411e",
+      "platform": "X",
+      "source": "Hou Minghao X Updates",
+      "author": "@HMH_Record",
+      "title": "\"What to sing next week? \" 261225 | \"Hou Minghao\" Weibo Update #HouMinghao #侯明昊 #후명호",
+      "excerpt": "\"What to sing next week? \" 261225 | \"Hou Minghao\" Weibo Update #HouMinghao #侯明昊 #후명호",
+      "images": [
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/16f0f6538ec0c99e528d15b4.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/098b2ac25c0da5e5f6d1de70.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/972227c1fa25dd83f78762dd.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/cc71e6eda32c5d9a0831b5ab.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/79c344aa6afee3a8d823dc59.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/a9efff2b6457a3d5f7c3b69f.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/fe5063d5ca1ed9826e9d7d3c.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/2bd316e01d33221b6f15bec8.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/cd98ff954f662c7dada75592.jpg"
+      ],
+      "category": "X Update",
+      "date": "2026-12-25T20:46:59+08:00",
+      "url": "https://x.com/HMH_Record/status/2136443587323941055",
+      "official": false,
+      "verified": true,
+      "collectionMethod": "Automatic",
+      "videos": [],
+      "dateExact": false
+    },
+    {
+      "id": "2ccf2f62b71f886ad643",
+      "platform": "X",
+      "source": "Hou Minghao X Updates",
+      "author": "@HouMinghaobase",
+      "title": "25.12.2026 | Hou Minghao Xiaohongshu update A simple little Christmas tree from him today—Merry Christmas, Xiaohou! #HouMinghao #侯明昊 #Kiwis",
+      "excerpt": "25.12.2026 | Hou Minghao Xiaohongshu update A simple little Christmas tree from him today—Merry Christmas, Xiaohou! #HouMinghao #侯明昊 #Kiwis",
+      "images": [
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/49174145980499ed4db6b4e4.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/dda10cee975e36ef40133b8c.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/d62ae8de405f3b8a5972eca7.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/16886b2c5d3223cba007d32f.jpg"
+      ],
+      "category": "X Update",
+      "date": "2026-12-25T20:38:52+08:00",
+      "url": "https://x.com/HouMinghaobase/status/2136441547705188826",
+      "official": false,
+      "verified": true,
+      "collectionMethod": "Automatic",
+      "videos": [],
+      "dateExact": false
+    },
+    {
+      "id": "f06976c7be39d88069c3",
+      "platform": "Weibo",
+      "source": "Weibo @侯明昊",
+      "title": "下期唱什么🤔",
+      "excerpt": "下期唱什么🤔",
+      "images": [
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/1e06014b7f626ad480bb8d4d.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/ebcecab871e5001607afbf99.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/8bdeffad40ee7c302418f37c.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/a251e9432d57f49168821856.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/f65ea872f378b745d9cf27d2.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/3d5cfb25978850f53eb72b9b.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/4d3ad3e5854947ae2d8425a3.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/4a711db2ac19d2a8c3acc12f.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/3b2130f773656068f505509b.jpg"
+      ],
+      "videos": [],
+      "category": "Official",
+      "sourceCategory": "Official",
+      "date": "2026-12-25T20:09:34+08:00",
+      "dateExact": true,
+      "dateSource": "detail",
+      "url": "https://m.weibo.cn/status/5380105511111489",
+      "official": true,
+      "verified": true,
+      "sourceUid": "1831550987",
+      "collectionMethod": "Weibo API",
+      "titleOriginal": "下期唱什么🤔",
+      "excerptOriginal": "下期唱什么🤔",
+      "titleEnglish": "What will you sing next time? 🤔",
+      "excerptEnglish": "What will you sing next time? 🤔"
+    },
+    {
       "id": "f9d1a7ba97e660fe09ee",
       "platform": "Weibo",
       "source": "Weibo @爱奇艺",
@@ -695,7 +846,9 @@
       "sourceUid": "1731986465",
       "collectionMethod": "Weibo API",
       "titleOriginal": "#音乐缘计划# 第三季EP08开播， @薛之谦 @容祖儿 @卡布叻_周深 @摩登兄弟刘宇宁 @黄子弘凡_Lars @侯明昊 @文俊辉 @刘端端 @喻言_Yuyan @姚晓棠 全员齐聚舞台，用旋律传递心意，以歌声连接彼此，不同的音乐表达在此…",
-      "excerptOriginal": "#音乐缘计划# 第三季EP08开播， @薛之谦 @容祖儿 @卡布叻_周深 @摩登兄弟刘宇宁 @黄子弘凡_Lars @侯明昊 @文俊辉 @刘端端 @喻言_Yuyan @姚晓棠 全员齐聚舞台，用旋律传递心意，以歌声连接彼此，不同的音乐表达在此交汇，速来收听 #音乐缘计划3# 金曲现场。 第8期上： 第8期上：薛之谦黄子弘凡叫卖钵钵鸡 喻言舞姿变公式频频被cue 第8期中： 第8期中：周深高音突破天际！薛之谦喻言双人国风舞 第8期下： 第8期下：刘宇宁进阶版舞蹈来袭 容祖儿情歌天后发力了"
+      "excerptOriginal": "#音乐缘计划# 第三季EP08开播， @薛之谦 @容祖儿 @卡布叻_周深 @摩登兄弟刘宇宁 @黄子弘凡_Lars @侯明昊 @文俊辉 @刘端端 @喻言_Yuyan @姚晓棠 全员齐聚舞台，用旋律传递心意，以歌声连接彼此，不同的音乐表达在此交汇，速来收听 #音乐缘计划3# 金曲现场。 第8期上： 第8期上：薛之谦黄子弘凡叫卖钵钵鸡 喻言舞姿变公式频频被cue 第8期中： 第8期中：周深高音突破天际！薛之谦喻言双人国风舞 第8期下： 第8期下：刘宇宁进阶版舞蹈来袭 容祖儿情歌天后发力了",
+      "titleEnglish": "Season 3, Episode 8 of the Music Connection Project has premiered. @Joker Xue @Joey Yung @Kabula_Zhou Shen @Modern Brothers Liu Yuning @Huang Zihongfan_Lars @Hou Minghao @Wen Junhui @Liu Duanduan @Yu Yan_Yuyan @Yao Xiaotang All members gather on stage, conveying their feelings through melodies and connecting with each other through song. Different musical expressions come together here...",
+      "excerptEnglish": "Season 3, Episode 8 of \"Music Connections\" has premiered. @Joker Xue @Joey Yung @Kabula_ChowTszFung @Modern Brothers Liu Yuning @Huang Zihongfan_Lars @Hou Minghao @Wen Junhui @Liu Duanduan @Yu Yan_Yuyan @Yao Xiaotang are all gathered on stage, expressing their feelings through melodies and connecting with each other through song. Different musical styles converge here. Come and listen to the live performances of \"Music Connections 3.\" Episode 8, Part 1: Episode 8, Part 1: Joker Xue and Lars Huang hawk skewer hotpot. Yuyan's dance moves become formulaic and are frequently called out. Episode 8, Part 2: Episode 8, Part 2: Zhou Shen's high notes soar to the sky! Joker Xue and Yuyan perform a duet in traditional Chinese style. Episode 8, Part 2: Episode 8, Part 2: Liu Yuning's advanced dance makes an appearance. The queen of love songs, Joey Yung, shows her prowess."
     },
     {
       "id": "1d0673404694ffcc3f13",
@@ -726,7 +879,9 @@
       "sourceUid": "1575527140",
       "collectionMethod": "Weibo API",
       "titleOriginal": "#谁不想急头白脸听侯明昊清唱# #刘端端端子哥上线# @侯明昊 试唱《婚书烬》，被 @薛之谦 和 @姚晓棠 称赞好听且合适，姚晓棠顺势邀请 @刘端端 试唱，一声端子哥让 @黄子弘凡_Lars 举一反三出文子兄、黄子弟等称呼😂 #音乐缘计划…",
-      "excerptOriginal": "#谁不想急头白脸听侯明昊清唱# #刘端端端子哥上线# @侯明昊 试唱《婚书烬》，被 @薛之谦 和 @姚晓棠 称赞好听且合适，姚晓棠顺势邀请 @刘端端 试唱，一声端子哥让 @黄子弘凡_Lars 举一反三出文子兄、黄子弟等称呼😂 #音乐缘计划# 江苏卫视的微博视频"
+      "excerptOriginal": "#谁不想急头白脸听侯明昊清唱# #刘端端端子哥上线# @侯明昊 试唱《婚书烬》，被 @薛之谦 和 @姚晓棠 称赞好听且合适，姚晓棠顺势邀请 @刘端端 试唱，一声端子哥让 @黄子弘凡_Lars 举一反三出文子兄、黄子弟等称呼😂 #音乐缘计划# 江苏卫视的微博视频",
+      "titleEnglish": "Who wouldn't want to hear Hou Minghao sing a cappella? Liu Duanduan, \"Duanzi-ge\", is online. @Hou Minghao tried singing \"Marriage Certificate Ashes\" and was praised by @Joker Xue and @Yao Xiaotang for sounding good and fitting the song. Yao Xiaotang then invited @Liu Duanduan to try singing. One \"Duanzi-ge\" led @Huang Zihongfan_Lars to come up with names like \"Wenzi-xiong\" and \"Huangzidi\". 😂 #MusicDestinyProject…",
+      "excerptEnglish": "Who wouldn't want to hear Hou Minghao's a cappella? Liu Duanduan, \"Duanzi-ge\", is here. @Hou Minghao tried singing \"Marriage Certificate Ashes\", and @Joker Xue and @Yao Xiaotang praised it as sounding good and fitting. Yao Xiaotang then invited @Liu Duanduan to try singing. One \"Duanzi-ge\" led @Huang Zihongfan_Lars to come up with names like \"Wenzi-xiong\" and \"Huangzidi\". 😂 Music Connection Project Jiangsu TV Weibo Video"
     },
     {
       "id": "298eaf3ee28f579ef248",
@@ -756,11 +911,11 @@
       "dateExact": false
     },
     {
-      "id": "82e47d49ee1e303bb2fc",
+      "id": "f8275f8d1e3c95c777b6",
       "platform": "Weibo",
       "source": "Weibo @欢网大数据",
-      "title": "#江苏卫视跨年阵容期待值# 不管你是金曲党还是唱跳粉，都能在 #江苏卫视跨年# 都能找到自己的菜～ @TFBOYS-王俊凯 @摩登兄弟刘宇宁 @侯明昊 @卡布叻_周深 @薛之谦 @徐明浩_The8 @黄子弘凡_Lars @喻言_Yuyan…",
-      "excerpt": "#江苏卫视跨年阵容期待值# 不管你是金曲党还是唱跳粉，都能在 #江苏卫视跨年# 都能找到自己的菜～ @TFBOYS-王俊凯 @摩登兄弟刘宇宁 @侯明昊 @卡布叻_周深 @薛之谦 @徐明浩_The8 @黄子弘凡_Lars @喻言_Yuyan @单依纯 @张碧晨 @希林娜依高 @种地吧蒋敦豪 ... 你最期待谁的舞台？ #欢网大数据# 也将全程关注各台跨年晚会～✅ 秒级收视动态 ✅ 舞台高光战报一键获取，入口➡️ 网页链接 教程➡️ 网页链接 网页链接",
+      "title": "#江苏卫视跨年阵容期待值# 不管你是金曲党还是唱跳粉，都能在 #江苏卫视跨年# 都能找到自己的最爱～ @TFBOYS-王俊凯 @摩登兄弟刘宇宁 @侯明昊 @卡布叻_周深 @薛之谦 @徐明浩_The8 @黄子弘凡_Lars @喻言_Yuya…",
+      "excerpt": "#江苏卫视跨年阵容期待值# 不管你是金曲党还是唱跳粉，都能在 #江苏卫视跨年# 都能找到自己的最爱～ @TFBOYS-王俊凯 @摩登兄弟刘宇宁 @侯明昊 @卡布叻_周深 @薛之谦 @徐明浩_The8 @黄子弘凡_Lars @喻言_Yuyan @单依纯 @张碧晨 @希林娜依高 @种地吧蒋敦豪 ... 你最期待谁的舞台？ #欢网大数据# 也将全程关注各台跨年晚会～✅ 秒级收视动态 ✅ 舞台高光战报一键获取，入口➡️ 网页链接 教程➡️ 网页链接 网页链接",
       "images": [],
       "videos": [],
       "category": "Official",
@@ -773,8 +928,10 @@
       "verified": true,
       "sourceUid": "5634177799",
       "collectionMethod": "Weibo API",
-      "titleOriginal": "#江苏卫视跨年阵容期待值# 不管你是金曲党还是唱跳粉，都能在 #江苏卫视跨年# 都能找到自己的菜～ @TFBOYS-王俊凯 @摩登兄弟刘宇宁 @侯明昊 @卡布叻_周深 @薛之谦 @徐明浩_The8 @黄子弘凡_Lars @喻言_Yuyan…",
-      "excerptOriginal": "#江苏卫视跨年阵容期待值# 不管你是金曲党还是唱跳粉，都能在 #江苏卫视跨年# 都能找到自己的菜～ @TFBOYS-王俊凯 @摩登兄弟刘宇宁 @侯明昊 @卡布叻_周深 @薛之谦 @徐明浩_The8 @黄子弘凡_Lars @喻言_Yuyan @单依纯 @张碧晨 @希林娜依高 @种地吧蒋敦豪 ... 你最期待谁的舞台？ #欢网大数据# 也将全程关注各台跨年晚会～✅ 秒级收视动态 ✅ 舞台高光战报一键获取，入口➡️ 网页链接 教程➡️ 网页链接 网页链接"
+      "titleOriginal": "#江苏卫视跨年阵容期待值# 不管你是金曲党还是唱跳粉，都能在 #江苏卫视跨年# 都能找到自己的最爱～ @TFBOYS-王俊凯 @摩登兄弟刘宇宁 @侯明昊 @卡布叻_周深 @薛之谦 @徐明浩_The8 @黄子弘凡_Lars @喻言_Yuya…",
+      "excerptOriginal": "#江苏卫视跨年阵容期待值# 不管你是金曲党还是唱跳粉，都能在 #江苏卫视跨年# 都能找到自己的最爱～ @TFBOYS-王俊凯 @摩登兄弟刘宇宁 @侯明昊 @卡布叻_周深 @薛之谦 @徐明浩_The8 @黄子弘凡_Lars @喻言_Yuyan @单依纯 @张碧晨 @希林娜依高 @种地吧蒋敦豪 ... 你最期待谁的舞台？ #欢网大数据# 也将全程关注各台跨年晚会～✅ 秒级收视动态 ✅ 舞台高光战报一键获取，入口➡️ 网页链接 教程➡️ 网页链接 网页链接",
+      "titleEnglish": "The Jiangsu TV New Year's Eve Gala lineup is highly anticipated. Whether you're a fan of classic songs or singing and dancing, you'll find your favorites at the Jiangsu TV New Year's Eve Gala ~ @TFBOYS-Wang Junkai @Modern Brothers Liu Yuning @Hou Minghao @Kabula_Zhou Shen @Xue Zhiqian @Xu Minghao_The8 @Huang Zihongfan_Lars @Yu Yan_Yuya…",
+      "excerptEnglish": "Anticipation for the Jiangsu TV New Year's Eve Gala lineup. Whether you're a fan of classic songs or pop idols, you'll find your favorites at the Jiangsu TV New Year's Eve Gala～ @TFBOYS-Wang Junkai @Modern Brothers Liu Yuning @Hou Minghao @Kabula_Zhou Shen @Xue Zhiqian @Xu Minghao_The8 @Huang Zihongfan_Lars @Yu Yan_Yuyan @Dan Yichun @Zhang Bichen @Xilin Nayga @Farming Time Jiang Dunhao ... Whose performance are you most looking forward to? Huanwang Big Data will also be keeping a close eye on all the New Year's Eve galas throughout the event～✅ Real-time viewership updates ✅ Get highlights from the performances with just one click. Access➡️ Web link Tutorial➡️ Web link Web link"
     },
     {
       "id": "f32ce0d4d677e1bb854d",
@@ -878,7 +1035,8 @@
       "images": [
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/84f508ca6c0551523b1de9f1.jpg",
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/735a330c416e5ad6720bbd2c.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/1fc82c7ed166bf35a80a92d7.jpg"
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/1fc82c7ed166bf35a80a92d7.jpg",
+        "https://wx1.sinaimg.cn/mw2000/70e3a557gy1ikd9q6m0xsj21e0131k4z.jpg"
       ],
       "videos": [],
       "category": "Official",
@@ -905,7 +1063,9 @@
       "excerpt": "Top 10 Characters of 2026 on V-Chart #HouMinghao as Lu Jianglai — 10 Days — 9.06 #Glory #侯明昊",
       "images": [
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/4867112a1d0d14afd6f366a6.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/b0e93b960e1d3e7729b9a8df.jpg"
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/b0e93b960e1d3e7729b9a8df.jpg",
+        "https://pbs.twimg.com/media/HaX7mJHWIAAE7nt?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HaX7oBvXsAAuqSS?format=jpg&name=large"
       ],
       "category": "X Update",
       "date": "2026-12-25T17:15:13+08:00",
@@ -929,7 +1089,10 @@
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/3295a6c093fd05009f13ef26.jpg",
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/a0397c7956f72864b446d660.jpg",
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/657366a7965f6adeaabab6f3.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/98081e185f8d8303577ff385.jpg"
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/98081e185f8d8303577ff385.jpg",
+        "https://pbs.twimg.com/media/HaXslPIawAEcX7j?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HaXslPNawAAxlbj?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HaXslPRaQAAJ-T9?format=jpg&name=large"
       ],
       "category": "X Update",
       "date": "2026-12-25T16:09:24+08:00",
@@ -949,7 +1112,9 @@
       "excerpt": "Popular Dramas Recommended Through Platform Feeds, According to Huanwang Big Data The drama #KeytothePhoenixHeart ranks No. 1 on Weibo with 66%, and No. 2 on Xiaohongshu (XHS) with 36%. All this without any promotional campaigns or advertising! #HouMinghao #侯明昊",
       "images": [
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/0a4a7405975be636fe064c6c.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/037bfeebb485059e275a4142.jpg"
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/037bfeebb485059e275a4142.jpg",
+        "https://pbs.twimg.com/media/HaXqu6AXEAAHJSh?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HaXqwLuXQAEPY7Y?format=jpg&name=large"
       ],
       "category": "X Update",
       "date": "2026-12-25T16:01:56+08:00",
@@ -1000,7 +1165,8 @@
       "title": "#侯明昊被薛之谦冷笑话逗破功# 创作间隙欢乐拉满！ @薛之谦 慢悠悠输出冷笑话，杀伤力十足。 @侯明昊 还努力维持表情管理，没一会儿直接破功笑开。在认真打磨音乐的时刻，穿插这样松弛自然的小互动，轻松又好玩！ #音乐缘计划# #音乐缘计划3…",
       "excerpt": "#侯明昊被薛之谦冷笑话逗破功# 创作间隙欢乐拉满！ @薛之谦 慢悠悠输出冷笑话，杀伤力十足。 @侯明昊 还努力维持表情管理，没一会儿直接破功笑开。在认真打磨音乐的时刻，穿插这样松弛自然的小互动，轻松又好玩！ #音乐缘计划# #音乐缘计划3# 音乐缘计划的微博视频",
       "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/95f2050c50ec9985f141224d.jpg"
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/95f2050c50ec9985f141224d.jpg",
+        "https://wx3.sinaimg.cn/orj480/006t5sQuly1ikcewaab14j31hc0u0mz4.jpg"
       ],
       "videos": [
         {
@@ -1039,7 +1205,10 @@
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/8054bf374eeffe7e31fa0e68.jpg",
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/0cf4e265da3f6f3bfc6dfeb4.jpg",
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/80164c09dae3b7c0783a05f9.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/1c761b982f20abd585ff6a6b.jpg"
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/1c761b982f20abd585ff6a6b.jpg",
+        "https://pbs.twimg.com/media/HaXlmRUbgAAH2vs?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HaXlm93bsAAlZ1y?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HaXlnrtaMAA-hN7?format=jpg&name=large"
       ],
       "category": "X Update",
       "date": "2026-12-25T15:39:06+08:00",
@@ -1058,7 +1227,8 @@
       "title": "Watch Crush of Music Season 3 Episode 8 tonight on IQIYI - 20:00 CST Jiangsu TV - 21:00 CST 261225 | \"Crush of Music (音乐缘计划)\" Weibo Update #HouMingha…",
       "excerpt": "Watch Crush of Music Season 3 Episode 8 tonight on IQIYI - 20:00 CST Jiangsu TV - 21:00 CST 261225 | \"Crush of Music (音乐缘计划)\" Weibo Update #HouMinghao #侯明昊 #후명호",
       "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/b8d5634084680c24fb18ab34.jpg"
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/b8d5634084680c24fb18ab34.jpg",
+        "https://pbs.twimg.com/media/HaXkqxUbQAA5C-a?format=jpg&name=large"
       ],
       "category": "X Update",
       "date": "2026-12-25T15:34:53+08:00",
@@ -1109,7 +1279,10 @@
       "images": [
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/e8ad737a122c5837d11e393d.jpg",
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/d64a77ed929806b11617211a.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/7e54aa079188c24b4e195461.jpg"
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/7e54aa079188c24b4e195461.jpg",
+        "https://pbs.twimg.com/media/HaXizWrXAAEKttC?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HaXi1OKWAAAG1LC?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HaXi2NHWkAAOuXe?format=jpg&name=large"
       ],
       "category": "X Update",
       "date": "2026-12-25T15:26:54+08:00",
@@ -1128,7 +1301,8 @@
       "title": "A Kiwi captioned, “People who understand music cherish talent more” and shared this post from Zhihu: Q: “How should one evaluate Hou Minghao’s elimin…",
       "excerpt": "A Kiwi captioned, “People who understand music cherish talent more” and shared this post from Zhihu: Q: “How should one evaluate Hou Minghao’s elimination from ‘Singer 2026’ after he took on the highly challenging song, ‘Reset’?” 大米荔枝: “It’s been so long since ‘Singer 2026’",
       "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/ad1318672f24b639cc67b335.jpg"
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/ad1318672f24b639cc67b335.jpg",
+        "https://pbs.twimg.com/media/HaXecZebsAEIqOU?format=jpg&name=large"
       ],
       "category": "X Update",
       "date": "2026-12-25T15:07:36+08:00",
@@ -1220,7 +1394,8 @@
       "title": "How can you look this good just listening to the answer to a joke?",
       "excerpt": "How can you look this good just listening to the answer to a joke?",
       "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/29bb9d0200200613c75dd19c.jpg"
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/29bb9d0200200613c75dd19c.jpg",
+        "https://pbs.twimg.com/media/HaW95DraAAABffF?format=jpg&name=large"
       ],
       "category": "X Update",
       "date": "2026-12-25T12:45:23+08:00",
@@ -1472,7 +1647,8 @@
       "title": "IMMORTALIS | WEIBO MILESTONE Immortalis has officially surpassed 500,000 recommendations on Weibo ahead of broadcast! Cast your vote & support here:…",
       "excerpt": "IMMORTALIS | WEIBO MILESTONE Immortalis has officially surpassed 500,000 recommendations on Weibo ahead of broadcast! Cast your vote & support here: https:// t.cn/AXH3xJ26 #Immortalis #碧血蝉 #HouMinghao #YangWujian",
       "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/1aba4d42cd2681bc01b43887.jpg"
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/1aba4d42cd2681bc01b43887.jpg",
+        "https://pbs.twimg.com/media/HaUI6-UboAAqGo-?format=jpg&name=large"
       ],
       "category": "X Update",
       "date": "2026-12-24T23:34:44+08:00",
@@ -1957,7 +2133,10 @@
       "images": [
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/d63ee826bfe4b2b985c1f966.jpg",
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/2467e69e39d7095fd9cf21ef.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/e41b83c68beab895bed3220e.jpg"
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/e41b83c68beab895bed3220e.jpg",
+        "https://wx2.sinaimg.cn/mw2000/001VsnEFly1ikbtfmdy5yj635s2dcnpe02.jpg",
+        "https://wx2.sinaimg.cn/mw2000/001VsnEFly1ikbtfqszv1j65ch74m1l402.jpg",
+        "https://wx4.sinaimg.cn/mw2000/001VsnEFly1ikbtfl5f0gj61e01314br02.jpg"
       ],
       "videos": [],
       "category": "Official",
@@ -12812,166 +12991,6 @@
       "excerptOriginal": "#会宁地震孩子们齐刷刷敬礼消防员# 【暖心！会宁地震救援路上，孩子们齐刷刷敬礼消防员，消防鸣笛回礼】12月14日5时13分，甘肃省白银市会宁县发生5.8级地震。当日17时40分，消防救援车辆经过会宁县老君坡镇街道时，路边孩子们主动停下，向消防员敬礼致谢。消防员按喇叭回礼。（北京青年报记者 王雯雯 剪辑 王雯雯 校对 罗晶） #会宁5.8级地震已有62人遇难# #紧急拨付1.4亿元支持甘肃宁夏救灾# #侯明昊捐赠物资支援甘肃会宁# 北京青年报的微博视频",
       "titleEnglish": "Children in Huining salute firefighters in unison after the earthquake [Heartwarming!] On the way to the Huining earthquake rescue, the children all saluted the firefighters in unison, and the firefighters sounded their sirens in return. At 5:13 a.m. on December 14, a 5.8-magnitude earthquake struck Huining County, Baiyin City, Gansu Province. At 5:40 p.m. on the same day, when fire rescue vehicles passed through the streets of Laojunpo Town in Huining County, children on the roadside voluntarily stopped and saluted...",
       "excerptEnglish": "Children in Huining salute firefighters in unison after the earthquake [Heartwarming!] On the way to the Huining earthquake rescue, the children all saluted the firefighters in unison, and the firefighters sounded their sirens in return.】 At 5:13 a.m. on December 14, a 5.8-magnitude earthquake struck Huining County, Baiyin City, Gansu Province. At 5:40 p.m. on the same day, as fire and rescue vehicles passed through the streets of Laojunpo Town in Huining County, children standing by the roadside voluntarily stopped and saluted the firefighters to express their gratitude. The firefighters honked their horns in return. (Beijing Youth Daily reporter: Wang Wenwen; Edited by: Wang Wenwen; Proofread by: Luo Jing) 62 people have died in the 5.8-magnitude earthquake in Huining. An emergency allocation of 140 million yuan has been made to support disaster relief efforts in Gansu and Ningxia. Hou Minghao has donated supplies to support Huining, Gansu. Video from Beijing Youth Daily's Weibo account."
-    },
-    {
-      "id": "f4baf6ab8c31a5d51918",
-      "platform": "Weibo",
-      "source": "Weibo @安徽视讯",
-      "title": "#国剧盛典致敬词该怎么写# #侯明昊国剧盛典# 一句没说出口的喜欢，这次讲给他听✨ 为 @侯明昊 写下一句推介词，发在本条微博评论区。 哪句台词让你想起过他？哪个角色陪你走过某段日子？点赞第一的那一句致敬，有机会在《2026国剧盛典》的现…",
-      "excerpt": "#国剧盛典致敬词该怎么写# #侯明昊国剧盛典# 一句没说出口的喜欢，这次讲给他听✨ 为 @侯明昊 写下一句推介词，发在本条微博评论区。 哪句台词让你想起过他？哪个角色陪你走过某段日子？点赞第一的那一句致敬，有机会在《2026国剧盛典》的现场被朗读给他听。 ⏰12月15日15:00截止，让他听见你。 #国剧盛典想说给TA听# 侯明昊",
-      "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/e65a091043992d07090fc6ac.jpg"
-      ],
-      "videos": [],
-      "category": "Event",
-      "sourceCategory": "Verified Brand",
-      "date": "2026-12-14T18:24:23+08:00",
-      "dateExact": true,
-      "dateSource": "detail",
-      "url": "https://m.weibo.cn/status/5376092778267363",
-      "official": false,
-      "verified": true,
-      "sourceUid": "2535760180",
-      "collectionMethod": "Weibo API",
-      "titleOriginal": "#国剧盛典致敬词该怎么写# #侯明昊国剧盛典# 一句没说出口的喜欢，这次讲给他听✨ 为 @侯明昊 写下一句推介词，发在本条微博评论区。 哪句台词让你想起过他？哪个角色陪你走过某段日子？点赞第一的那一句致敬，有机会在《2026国剧盛典》的现…",
-      "excerptOriginal": "#国剧盛典致敬词该怎么写# #侯明昊国剧盛典# 一句没说出口的喜欢，这次讲给他听✨ 为 @侯明昊 写下一句推介词，发在本条微博评论区。 哪句台词让你想起过他？哪个角色陪你走过某段日子？点赞第一的那一句致敬，有机会在《2026国剧盛典》的现场被朗读给他听。 ⏰12月15日15:00截止，让他听见你。 #国剧盛典想说给TA听# 侯明昊",
-      "titleEnglish": "How should I write a tribute for the China TV Drama Awards? Hou Minghao at the China TV Drama Awards. A confession of love that was never spoken. This time, I'll tell him. ✨ Write a line of praise for @Hou Minghao and post it in the comments section of this Weibo post. Which line reminds you of him? Which character has been with you through a certain period of time? The tribute that receives the most likes will have the opportunity to be featured at the \"2026 China TV Drama Awards\"...",
-      "excerptEnglish": "How should the tribute speech for the China TV Drama Awards be written? Hou Minghao at the China TV Drama Awards. A confession of love that was never spoken. This time, I'll tell him. ✨ Write a line of praise for @Hou Minghao and post it in the comments section of this Weibo post. Which line reminds you of him? Which character has been with you through a certain period of time? The tribute with the most likes will have the chance to be read aloud to him at the 2026 China TV Drama Awards. ⏰ Deadline: December 15, 3:00 PM. Let him hear you. The China TV Drama Awards wants to say something to him – Hou Minghao"
-    },
-    {
-      "id": "c4fb0747501dc32659e1",
-      "platform": "Weibo",
-      "source": "Weibo @北京青年报",
-      "title": "【愿平安！甘肃、宁夏今晚有大到暴雪】 #甘肃地震亲历者称下了一天一夜雪# 据人民日报消息，14日夜间至15日是本轮大范围雨雪冰冻天气过程最强时段，甘肃东部和南部、宁夏东南部等地部分地区有大到暴雪，灾害防范形势复杂严峻。风雪夜，同心共渡，愿…",
-      "excerpt": "【愿平安！甘肃、宁夏今晚有大到暴雪】 #甘肃地震亲历者称下了一天一夜雪# 据人民日报消息，14日夜间至15日是本轮大范围雨雪冰冻天气过程最强时段，甘肃东部和南部、宁夏东南部等地部分地区有大到暴雪，灾害防范形势复杂严峻。风雪夜，同心共渡，愿所有人平安！ #紧急拨付1.4亿元支持甘肃宁夏救灾# #侯明昊捐赠物资支援甘肃会宁#",
-      "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/92c34e847d08a1387dd10f75.jpg"
-      ],
-      "videos": [],
-      "category": "Official",
-      "sourceCategory": "Verified Brand",
-      "date": "2026-12-14T18:22:15+08:00",
-      "dateExact": true,
-      "dateSource": "detail",
-      "url": "https://m.weibo.cn/status/5376092237990788",
-      "official": false,
-      "verified": true,
-      "sourceUid": "1749990115",
-      "collectionMethod": "Weibo API",
-      "titleOriginal": "【愿平安！甘肃、宁夏今晚有大到暴雪】 #甘肃地震亲历者称下了一天一夜雪# 据人民日报消息，14日夜间至15日是本轮大范围雨雪冰冻天气过程最强时段，甘肃东部和南部、宁夏东南部等地部分地区有大到暴雪，灾害防范形势复杂严峻。风雪夜，同心共渡，愿…",
-      "excerptOriginal": "【愿平安！甘肃、宁夏今晚有大到暴雪】 #甘肃地震亲历者称下了一天一夜雪# 据人民日报消息，14日夜间至15日是本轮大范围雨雪冰冻天气过程最强时段，甘肃东部和南部、宁夏东南部等地部分地区有大到暴雪，灾害防范形势复杂严峻。风雪夜，同心共渡，愿所有人平安！ #紧急拨付1.4亿元支持甘肃宁夏救灾# #侯明昊捐赠物资支援甘肃会宁#",
-      "titleEnglish": "[Wishing everyone safety! Heavy to blizzard conditions are expected in Gansu and Ningxia tonight. An eyewitness to the Gansu earthquake reported that it snowed for a full day and night. According to People's Daily, the period from the night of the 14th to the 15th will see the most intense phase of this widespread rain, snow, and freezing weather event. Parts of eastern and southern Gansu, as well as southeastern Ningxia, are expected to experience heavy to blizzard conditions, presenting a complex and severe challenge for disaster prevention efforts. On this windy and snowy night, let us stand together and hope...",
-      "excerptEnglish": "[Wishing everyone safety! Heavy to blizzard conditions are expected in Gansu and Ningxia tonight. An eyewitness to the Gansu earthquake reported that it snowed for a full day and night. According to the People's Daily, the period from the night of the 14th to the 15th will see the peak of this widespread episode of rain, snow, and icy weather. Parts of eastern and southern Gansu, as well as southeastern Ningxia, are expected to experience heavy to blizzard conditions, making disaster prevention efforts particularly challenging and critical. On this windy and snowy night, let us stand together. May everyone stay safe! 140 million yuan urgently allocated to support disaster relief efforts in Gansu and Ningxia. Hou Minghao donates supplies to support Huining, Gansu."
-    },
-    {
-      "id": "dd0a92728305729e3cd7",
-      "platform": "Weibo",
-      "source": "Weibo @青流娱乐",
-      "title": "【 #侯明昊捐赠物资支援甘肃会宁# 】截至14日17时20分许，会宁5.8级地震已致62人遇难，其中甘肃60人、宁夏2人。 据 @黄晓明明天爱心基金 最新消息， @侯明昊 携手黄晓明明天爱心基金为会宁捐赠善款物资。愿平安！ 侯明昊 #会宁…",
-      "excerpt": "【 #侯明昊捐赠物资支援甘肃会宁# 】截至14日17时20分许，会宁5.8级地震已致62人遇难，其中甘肃60人、宁夏2人。 据 @黄晓明明天爱心基金 最新消息， @侯明昊 携手黄晓明明天爱心基金为会宁捐赠善款物资。愿平安！ 侯明昊 #会宁5.8级地震已有62人遇难# 北京青年报的微博视频",
-      "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/a9a46a1183479a35c13b2ba9.jpg",
-        "https://wx4.sinaimg.cn/orj480/001UqMn1ly1ik0g9uaqm3j60u0140q6k02.jpg"
-      ],
-      "videos": [
-        {
-          "id": "3786ed04248c6834bcceaf82",
-          "kind": "video",
-          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/a9a46a1183479a35c13b2ba9.jpg",
-          "duration": 7.57,
-          "url": "https://cdn.jsdelivr.net/gh/reikableu/hou-minghao-updates@main/media/3786ed04248c6834bcceaf82.mp4"
-        }
-      ],
-      "category": "Video",
-      "sourceCategory": "Verified Brand",
-      "date": "2026-12-14T18:20:08+08:00",
-      "dateExact": true,
-      "dateSource": "detail",
-      "url": "https://m.weibo.cn/status/5376091703477985",
-      "official": false,
-      "verified": true,
-      "sourceUid": "6192935507",
-      "collectionMethod": "Weibo API",
-      "titleOriginal": "【 #侯明昊捐赠物资支援甘肃会宁# 】截至14日17时20分许，会宁5.8级地震已致62人遇难，其中甘肃60人、宁夏2人。 据 @黄晓明明天爱心基金 最新消息， @侯明昊 携手黄晓明明天爱心基金为会宁捐赠善款物资。愿平安！ 侯明昊 #会宁…",
-      "excerptOriginal": "【 #侯明昊捐赠物资支援甘肃会宁# 】截至14日17时20分许，会宁5.8级地震已致62人遇难，其中甘肃60人、宁夏2人。 据 @黄晓明明天爱心基金 最新消息， @侯明昊 携手黄晓明明天爱心基金为会宁捐赠善款物资。愿平安！ 侯明昊 #会宁5.8级地震已有62人遇难# 北京青年报的微博视频",
-      "titleEnglish": "[Hou Minghao Donates Supplies to Support Huining, Gansu] As of approximately 5:20 p.m. on the 14th, the 5.8-magnitude earthquake in Huining has resulted in 62 fatalities, including 60 in Gansu and 2 in Ningxia. According to the latest news from @Huang Xiaoming's Tomorrow Charity Fund, @Hou Minghao has partnered with Huang Xiaoming's Tomorrow Charity Fund to donate funds and supplies to Huining. Wishing everyone safety! Hou Minghao #Huining…",
-      "excerptEnglish": "[Hou Minghao Donates Supplies to Support Huining, Gansu] As of approximately 5:20 p.m. on the 14th, the 5.8-magnitude earthquake in Huining has resulted in 62 fatalities, including 60 in Gansu and 2 in Ningxia. According to the latest news from @Huang Xiaoming's Tomorrow Charity Fund, @Hou Minghao has partnered with Huang Xiaoming's Tomorrow Charity Fund to donate funds and supplies to Huining. Wishing everyone safety! Hou Minghao The 5.8-magnitude earthquake in Huining has claimed 62 lives. Beijing Youth Daily's Weibo video"
-    },
-    {
-      "id": "d337853534d5302462b1",
-      "platform": "X",
-      "source": "Hou Minghao X Updates",
-      "author": "@HMH_Record",
-      "title": "Xiao Wuyi Received \"The Most Endearingly Contrasting General in Nanye\" Honor from The Big Eye Cup on Weibo! 261214 | \"Key To The Phoenix Heart (雀骨官微)…",
-      "excerpt": "Xiao Wuyi Received \"The Most Endearingly Contrasting General in Nanye\" Honor from The Big Eye Cup on Weibo! 261214 | \"Key To The Phoenix Heart (雀骨官微)\" Weibo Update #HouMinghao #侯明昊 #후명호 #KeytothePhoenixHeart #XiaoWuyi",
-      "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/d4cb68c6a945080e1bcdd036.jpg",
-        "https://pbs.twimg.com/media/HZfbkJJbkAAEVEt?format=jpg&name=large"
-      ],
-      "category": "X Update",
-      "date": "2026-12-14T17:56:20+08:00",
-      "url": "https://x.com/HMH_Record/status/2132414375784812766",
-      "official": false,
-      "verified": true,
-      "collectionMethod": "Automatic",
-      "videos": [],
-      "dateExact": false
-    },
-    {
-      "id": "f4bfc3855e5f19238629",
-      "platform": "Weibo",
-      "source": "Weibo @掌上温岭",
-      "title": "【 #侯明昊捐赠物资支援甘肃会宁# 】12月14日5时13分，甘肃会宁县发生5.8级地震。截至目前，会宁5.8级地震已致甘肃59人遇难、116人受伤，现场搜救基本结束；宁夏2人遇难、5人受伤。 据 @黄晓明明天爱心基金 最新消息， @侯明…",
-      "excerpt": "侯明昊 【 #侯明昊捐赠物资支援甘肃会宁# 】12月14日5时13分，甘肃会宁县发生5.8级地震。截至目前，会宁5.8级地震已致甘肃59人遇难、116人受伤，现场搜救基本结束；宁夏2人遇难、5人受伤。 据 @黄晓明明天爱心基金 最新消息， @侯明昊 携手黄晓明明天爱心基金为会宁捐赠善款物资。愿平安！ #会宁5.8级地震61遇难121伤# #甘肃地震妈妈叫醒孩子躲进卫生间# 掌上温岭的微博视频",
-      "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/70cabdb5b56b6f52b2cd7f2b.jpg"
-      ],
-      "videos": [
-        {
-          "id": "d83a168fc4f6565eaa8d65a0",
-          "kind": "video",
-          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/70cabdb5b56b6f52b2cd7f2b.jpg",
-          "duration": 12.208,
-          "url": "https://cdn.jsdelivr.net/gh/reikableu/hou-minghao-updates@main/media/d83a168fc4f6565eaa8d65a0.mp4"
-        }
-      ],
-      "category": "Video",
-      "sourceCategory": "Verified Brand",
-      "date": "2026-12-14T17:43:33+08:00",
-      "dateExact": true,
-      "dateSource": "detail",
-      "url": "https://m.weibo.cn/status/5376082496984042",
-      "official": false,
-      "verified": true,
-      "sourceUid": "1497418417",
-      "collectionMethod": "Weibo API",
-      "titleOriginal": "【 #侯明昊捐赠物资支援甘肃会宁# 】12月14日5时13分，甘肃会宁县发生5.8级地震。截至目前，会宁5.8级地震已致甘肃59人遇难、116人受伤，现场搜救基本结束；宁夏2人遇难、5人受伤。 据 @黄晓明明天爱心基金 最新消息， @侯明…",
-      "excerptOriginal": "侯明昊 【 #侯明昊捐赠物资支援甘肃会宁# 】12月14日5时13分，甘肃会宁县发生5.8级地震。截至目前，会宁5.8级地震已致甘肃59人遇难、116人受伤，现场搜救基本结束；宁夏2人遇难、5人受伤。 据 @黄晓明明天爱心基金 最新消息， @侯明昊 携手黄晓明明天爱心基金为会宁捐赠善款物资。愿平安！ #会宁5.8级地震61遇难121伤# #甘肃地震妈妈叫醒孩子躲进卫生间# 掌上温岭的微博视频",
-      "titleEnglish": "[Hou Minghao Donates Supplies to Support Huining, Gansu] At 5:13 a.m. on December 14, a 5.8-magnitude earthquake struck Huining County, Gansu. As of now, the 5.8-magnitude earthquake in Huining has resulted in 59 fatalities and 116 injuries in Gansu, with on-site search and rescue operations essentially concluded. In Ningxia, 2 people have died and 5 have been injured. According to the latest news from @Huang Xiaoming's Tomorrow Charity Fund, @Hou Ming...",
-      "excerptEnglish": "Hou Minghao [Hou Minghao Donates Supplies to Support Huining, Gansu] At 5:13 a.m. on December 14, a 5.8-magnitude earthquake struck Huining County, Gansu. As of now, the 5.8-magnitude earthquake in Huining has resulted in 59 fatalities and 116 injuries in Gansu, with on-site search and rescue operations essentially concluded. In Ningxia, 2 people have died and 5 have been injured. According to the latest news from @Huang Xiaoming Tomorrow Charity Fund, @Hou Minghao, in collaboration with the Huang Xiaoming Tomorrow Charity Fund, has donated funds and supplies to Huining. Wishing everyone safety! The 5.8-magnitude earthquake in Huining has resulted in 61 fatalities and 121 injuries. During the Gansu earthquake, a mother woke up her children and guided them to take shelter in the bathroom. Video from Zhangshang Wenling's Weibo account."
-    },
-    {
-      "id": "0652ce233d007c7fd011",
-      "platform": "Weibo",
-      "source": "Weibo @中新文娱",
-      "title": "【 #我最喜欢的古装战神男主# 】《唐朝诡事录》系列中的卢凌风 @杨旭文 ，《雀骨》里的萧无衣 @侯明昊 ，《白日提灯》里的段胥 @陈飞宇Arthur ，《佳偶天成》里的陆千乔 @任嘉伦Allen ，《一念关山》里的宁远舟 @摩登兄弟刘宇…",
-      "excerpt": "【 #我最喜欢的古装战神男主# 】《唐朝诡事录》系列中的卢凌风 @杨旭文 ，《雀骨》里的萧无衣 @侯明昊 ，《白日提灯》里的段胥 @陈飞宇Arthur ，《佳偶天成》里的陆千乔 @任嘉伦Allen ，《一念关山》里的宁远舟 @摩登兄弟刘宇宁 ，《星汉灿烂》里的凌不疑 @吴磊LEO ,《七时吉祥》里的初空 @丁禹兮 ，《长月烬明》里的冥夜 @罗云熙Leo ，《九重紫》里的宋墨 @小林是李昀锐 ……提起古装剧里的“战神”男主，你第一时间想到的是谁？ 网页链接",
-      "images": [],
-      "videos": [],
-      "category": "Official",
-      "sourceCategory": "Verified Brand",
-      "date": "2026-12-14T17:30:00+08:00",
-      "dateExact": true,
-      "dateSource": "detail",
-      "url": "https://m.weibo.cn/status/5376079087799180",
-      "official": false,
-      "verified": true,
-      "sourceUid": "7728745629",
-      "collectionMethod": "Weibo API",
-      "titleOriginal": "【 #我最喜欢的古装战神男主# 】《唐朝诡事录》系列中的卢凌风 @杨旭文 ，《雀骨》里的萧无衣 @侯明昊 ，《白日提灯》里的段胥 @陈飞宇Arthur ，《佳偶天成》里的陆千乔 @任嘉伦Allen ，《一念关山》里的宁远舟 @摩登兄弟刘宇…",
-      "excerptOriginal": "【 #我最喜欢的古装战神男主# 】《唐朝诡事录》系列中的卢凌风 @杨旭文 ，《雀骨》里的萧无衣 @侯明昊 ，《白日提灯》里的段胥 @陈飞宇Arthur ，《佳偶天成》里的陆千乔 @任嘉伦Allen ，《一念关山》里的宁远舟 @摩登兄弟刘宇宁 ，《星汉灿烂》里的凌不疑 @吴磊LEO ,《七时吉祥》里的初空 @丁禹兮 ，《长月烬明》里的冥夜 @罗云熙Leo ，《九重紫》里的宋墨 @小林是李昀锐 ……提起古装剧里的“战神”男主，你第一时间想到的是谁？ 网页链接",
-      "titleEnglish": "【My Favorite Male Leads in Period Drama Wuxia】Lu Lingfeng from the \"Strange Tales of Tang Dynasty\" series @Yang Xuwen, Xiao Wuyi from \"Sparrow Bone\" @Hou Minghao, Duan Xu from \"Lantern by Day\" @Chen Feiyu Arthur, Lu Qianqiao from \"A Perfect Match\" @Ren Jialun Allen, Ning Yuanzhou from \"A Love So Beautiful\" @Modern Brothers Liu Yu...",
-      "excerptEnglish": "【My Favorite Period Drama \"God of War\" Male Leads】 Lu Lingfeng from the \"Mysterious Tales of the Tang Dynasty\" series @Yang Xuwen, Xiao Wuyi from \"The Sparrow Bone\" @Hou Minghao, Duan Xu from \"Lantern in the Daytime\" @Chen Feiyu Arthur, Lu Qianqiao from \"A Perfect Match\" @Ren Jialun Allen, Ning Yuanzhou from \"A Fool and His Wife\" @Modern Brothers Liu Yuning, Ling Buyi from \"Love Like the Galaxy\" @Wu Lei LEO, Chu Kong from \"Seven Kisses\" @Ding Yuxi, Mingye from \"The Long Ballad\" @Luo Yunxi Leo, Song Mo from \"The Nine Layers of Purple\" @Xiaolin Shi Liyunrui... When it comes to \"God of War\" male leads in period dramas, who is the first person that comes to mind? Web link"
     }
   ]
 }
