@@ -1,8 +1,21 @@
 {
-  "lastUpdated": "2026-12-27T22:12:04+08:00",
-  "status": "GIF update: 0 new, 19 failed, 300 total items",
+  "lastUpdated": "2026-12-28T00:06:58+08:00",
+  "status": "GIF update: 1 new, 18 failed, 300 total items",
   "total": 300,
   "items": [
+    {
+      "id": "wb_live_5380839032753416_0",
+      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5380839032753416_0_8ce6638c28df.gif",
+      "remoteImage": "https://video.weibo.com/media/play?livephoto=https%3A%2F%2Flivephoto.us.sinaimg.cn%2F002c8t6Vjx08DtomFBvW0f0f0101Tpxs0k02.mov",
+      "sourceUrl": "https://m.weibo.cn/status/5380839032753416",
+      "platform": "Weibo",
+      "source": "Weibo (@猫又撒娇)",
+      "title": "GIF by @猫又撒娇: 看不得美人垂泪",
+      "date": "2026-12-27T20:44:19+08:00",
+      "origin": "Weibo Media",
+      "imageHash": "8ce6638c28df64c99eb49485faa2f451cb68b1477690b04726be45f2422bdb7c",
+      "collectedAt": "2026-12-28T00:04:01+08:00"
+    },
     {
       "id": "wb_live_5380712515241811_0",
       "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5380712515241811_0_3857876f4979.gif",
@@ -3889,19 +3902,6 @@
       "origin": "Weibo Media",
       "imageHash": "9417ec2ce9e306d4578cc5ca2d9d89386e3c331b02d1b06687087bee9f267bc0",
       "collectedAt": "2026-12-21T19:04:40+08:00"
-    },
-    {
-      "id": "wb_live_5378590444095296_0",
-      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5378590444095296_0_952ca98fc3d2.gif",
-      "remoteImage": "https://g.us.sinaimg.cn/o0/qTdPrrcplx08DjuLfM80010412000kz60E010.mp4?label=gif_mp4&template=720x720.28.0&Expires=1797843888&ssig=VujHkBHdKZ&KID=unistore,video",
-      "sourceUrl": "https://m.weibo.cn/status/5378590444095296",
-      "platform": "Weibo",
-      "source": "Weibo (@阿梅坨芙)",
-      "title": "GIF by @阿梅坨芙: 好久不见",
-      "date": "2026-12-21T15:49:14+08:00",
-      "origin": "Weibo Media",
-      "imageHash": "952ca98fc3d2cb0180e398e05a850564ef85251d344f4e8de3c776eb9420acc9",
-      "collectedAt": "2026-12-21T16:03:14+08:00"
     }
   ]
 }
