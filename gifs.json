@@ -1,8 +1,21 @@
 {
-  "lastUpdated": "2026-12-27T08:30:43+08:00",
-  "status": "GIF update: 0 new, 18 failed, 300 total items",
+  "lastUpdated": "2026-12-27T10:08:11+08:00",
+  "status": "GIF update: 1 new, 18 failed, 300 total items",
   "total": 300,
   "items": [
+    {
+      "id": "wb_live_5380663562994199_0",
+      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5380663562994199_0_db8042911eef.gif",
+      "remoteImage": "https://g.us.sinaimg.cn/o0/AZSupnPGlx08u4N1qvHa010412000ViC0E010.mp4?label=gif_mp4&template=720x720.28.0&Expires=1798340786&ssig=ez8IGgkzb7&KID=unistore,video",
+      "sourceUrl": "https://m.weibo.cn/status/5380663562994199",
+      "platform": "Weibo",
+      "source": "Weibo (@阿梅坨芙)",
+      "title": "GIF by @阿梅坨芙: 转载了 @阿梅坨芙 的微博图片 diudiudidiu",
+      "date": "2026-12-27T09:07:04+08:00",
+      "origin": "Weibo Media",
+      "imageHash": "db8042911eefff9774dcd0c1977e002e9ae7628928d9715773578c76241c68cd",
+      "collectedAt": "2026-12-27T10:04:53+08:00"
+    },
     {
       "id": "wb_live_5380530904499659_0",
       "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5380530904499659_0_5e645ea03071.gif",
@@ -3889,19 +3902,6 @@
       "origin": "Weibo Media",
       "imageHash": "08730581f312293ac52d58306be28943a1a8f3ae7e646740cc68667adcefb290",
       "collectedAt": "2026-12-21T16:03:14+08:00"
-    },
-    {
-      "id": "wb_live_5378537500708327_2",
-      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5378537500708327_2_d0dc087af72a.gif",
-      "remoteImage": "https://video.weibo.com/media/play?livephoto=https%3A%2F%2Flivephoto.us.sinaimg.cn%2F000xZLi5jx08DjgjdWq40f0f0101WykZ0k02.mov",
-      "sourceUrl": "https://m.weibo.cn/status/5378537500708327",
-      "platform": "Weibo",
-      "source": "Weibo (@猫又撒娇)",
-      "title": "GIF by @猫又撒娇: 猫的行为大赏",
-      "date": "2026-12-21T12:18:51+08:00",
-      "origin": "Weibo Media",
-      "imageHash": "d0dc087af72a6d5e4a487b334e6d6ad5f8b28752ee396e3804a1e9c5d444a100",
-      "collectedAt": "2026-12-21T14:40:15+08:00"
     }
   ]
 }
