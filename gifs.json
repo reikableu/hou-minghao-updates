@@ -1,8 +1,34 @@
 {
-  "lastUpdated": "2026-12-27T10:08:11+08:00",
-  "status": "GIF update: 1 new, 18 failed, 300 total items",
+  "lastUpdated": "2026-12-27T13:09:56+08:00",
+  "status": "GIF update: 2 new, 18 failed, 300 total items",
   "total": 300,
   "items": [
+    {
+      "id": "wb_live_5380712515241811_0",
+      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5380712515241811_0_3857876f4979.gif",
+      "remoteImage": "https://video.weibo.com/media/play?livephoto=https%3A%2F%2Flivephoto.us.sinaimg.cn%2F001ACICbjx08DsPPiU7S0f0f01002tSD0k01.mov",
+      "sourceUrl": "https://m.weibo.cn/status/5380712515241811",
+      "platform": "Weibo",
+      "source": "Weibo (@阿梅坨芙)",
+      "title": "GIF by @阿梅坨芙: 喜羊羊 装小狼",
+      "date": "2026-12-27T12:21:35+08:00",
+      "origin": "Weibo Media",
+      "imageHash": "3857876f497998482a21f422272ce4bf016a89ab3f96a7d492f0ba2872ec3c13",
+      "collectedAt": "2026-12-27T13:05:53+08:00"
+    },
+    {
+      "id": "wb_live_5380712515241811_1",
+      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5380712515241811_1_010285a3f577.gif",
+      "remoteImage": "https://video.weibo.com/media/play?livephoto=https%3A%2F%2Flivephoto.us.sinaimg.cn%2F000l03MZjx08DsPPbhVe0f0f01002sRc0k01.mov",
+      "sourceUrl": "https://m.weibo.cn/status/5380712515241811",
+      "platform": "Weibo",
+      "source": "Weibo (@阿梅坨芙)",
+      "title": "GIF by @阿梅坨芙: 喜羊羊 装小狼",
+      "date": "2026-12-27T12:21:35+08:00",
+      "origin": "Weibo Media",
+      "imageHash": "010285a3f5775405df453fecebf016f763d1baa6cd55db69288239fe966d51a0",
+      "collectedAt": "2026-12-27T13:05:53+08:00"
+    },
     {
       "id": "wb_live_5380663562994199_0",
       "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5380663562994199_0_db8042911eef.gif",
@@ -3875,32 +3901,6 @@
       "date": "2026-12-21T15:49:14+08:00",
       "origin": "Weibo Media",
       "imageHash": "952ca98fc3d2cb0180e398e05a850564ef85251d344f4e8de3c776eb9420acc9",
-      "collectedAt": "2026-12-21T16:03:14+08:00"
-    },
-    {
-      "id": "wb_live_5378590444095296_1",
-      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5378590444095296_1_688738c5270c.gif",
-      "remoteImage": "https://g.us.sinaimg.cn/o0/lmTaBaxQlx08DjuLgYN2010412000ju20E010.mp4?label=gif_mp4&template=720x720.28.0&Expires=1797843888&ssig=ykm2Rzr%2FbT&KID=unistore,video",
-      "sourceUrl": "https://m.weibo.cn/status/5378590444095296",
-      "platform": "Weibo",
-      "source": "Weibo (@阿梅坨芙)",
-      "title": "GIF by @阿梅坨芙: 好久不见",
-      "date": "2026-12-21T15:49:14+08:00",
-      "origin": "Weibo Media",
-      "imageHash": "688738c5270ca3c29a8128141532996974e62695a365d9516cfa9d84253c35f3",
-      "collectedAt": "2026-12-21T16:03:14+08:00"
-    },
-    {
-      "id": "wb_live_5378537500708327_7",
-      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5378537500708327_7_08730581f312.gif",
-      "remoteImage": "https://video.weibo.com/media/play?livephoto=https%3A%2F%2Flivephoto.us.sinaimg.cn%2F003Ifeiyjx08DjgiXL6L0f0f0101MIof0k02.mov",
-      "sourceUrl": "https://m.weibo.cn/status/5378537500708327",
-      "platform": "Weibo",
-      "source": "Weibo (@猫又撒娇)",
-      "title": "GIF by @猫又撒娇: 猫的行为大赏",
-      "date": "2026-12-21T12:18:51+08:00",
-      "origin": "Weibo Media",
-      "imageHash": "08730581f312293ac52d58306be28943a1a8f3ae7e646740cc68667adcefb290",
       "collectedAt": "2026-12-21T16:03:14+08:00"
     }
   ]
