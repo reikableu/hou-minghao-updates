@@ -1,8 +1,47 @@
 {
-  "lastUpdated": "2026-12-28T19:10:25+08:00",
-  "status": "GIF update: 1 new, 18 failed, 300 total items",
+  "lastUpdated": "2026-12-28T22:08:28+08:00",
+  "status": "GIF update: 3 new, 18 failed, 300 total items",
   "total": 300,
   "items": [
+    {
+      "id": "wb_live_5381187029438307_0",
+      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5381187029438307_0_35e96ebd703f.gif",
+      "remoteImage": "https://video.weibo.com/media/play?livephoto=https%3A%2F%2Flivephoto.us.sinaimg.cn%2F0033zxTUjx08DuVjYkPd0f0f01003i430k01.mov",
+      "sourceUrl": "https://m.weibo.cn/status/5381187029438307",
+      "platform": "Weibo",
+      "source": "Weibo (@阿梅坨芙)",
+      "title": "GIF by @阿梅坨芙: 三尺红台～",
+      "date": "2026-12-28T19:47:08+08:00",
+      "origin": "Weibo Media",
+      "imageHash": "35e96ebd703f3be5f2be955c4b3f30c126cf37b70715da6de9809a904c92c895",
+      "collectedAt": "2026-12-28T22:05:15+08:00"
+    },
+    {
+      "id": "wb_live_5381187029438307_1",
+      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5381187029438307_1_ff0a3c8cbc18.gif",
+      "remoteImage": "https://video.weibo.com/media/play?livephoto=https%3A%2F%2Flivephoto.us.sinaimg.cn%2F002UsqDYjx08DuVk3Yv60f0f01006hAT0k01.mov",
+      "sourceUrl": "https://m.weibo.cn/status/5381187029438307",
+      "platform": "Weibo",
+      "source": "Weibo (@阿梅坨芙)",
+      "title": "GIF by @阿梅坨芙: 三尺红台～",
+      "date": "2026-12-28T19:47:08+08:00",
+      "origin": "Weibo Media",
+      "imageHash": "ff0a3c8cbc18cbd7f824cb2f66c4298cb9347a50d35865da95b8cdb9721463cf",
+      "collectedAt": "2026-12-28T22:05:15+08:00"
+    },
+    {
+      "id": "wb_live_5381187029438307_2",
+      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5381187029438307_2_d2dfd901d916.gif",
+      "remoteImage": "https://g.us.sinaimg.cn/o0/MCXzfufslx08DuVkJOYU010412000dKa0E010.mp4?label=gif_mp4&template=1080x1080.28.0&Expires=1798470408&ssig=7mb4XXKZz1&KID=unistore,video",
+      "sourceUrl": "https://m.weibo.cn/status/5381187029438307",
+      "platform": "Weibo",
+      "source": "Weibo (@阿梅坨芙)",
+      "title": "GIF by @阿梅坨芙: 三尺红台～",
+      "date": "2026-12-28T19:47:08+08:00",
+      "origin": "Weibo Media",
+      "imageHash": "d2dfd901d91610f31d9dc82d5d37a37505620721ffe2dd829a540760fff55b0b",
+      "collectedAt": "2026-12-28T22:05:15+08:00"
+    },
     {
       "id": "wb_live_5381175717923448_0",
       "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5381175717923448_0_389e93aca55f.gif",
@@ -3862,45 +3901,6 @@
       "date": "2026-12-21T20:47:39+08:00",
       "origin": "Weibo Media",
       "imageHash": "5791f1b3c2752af94e0cd5ca374b58edbf1f138304f0ea72a5c6e776d9b15d7a",
-      "collectedAt": "2026-12-21T22:04:16+08:00"
-    },
-    {
-      "id": "wb_live_5378665543893587_6",
-      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5378665543893587_6_54b765e67203.gif",
-      "remoteImage": "https://video.weibo.com/media/play?livephoto=https%3A%2F%2Flivephoto.us.sinaimg.cn%2F003jtPbxjx08DjiCa0yA0f0f0100pP2W0k01.mov",
-      "sourceUrl": "https://m.weibo.cn/status/5378665543893587",
-      "platform": "Weibo",
-      "source": "Weibo (@猫又撒娇)",
-      "title": "GIF by @猫又撒娇: 特别美萌的一只小猫呀",
-      "date": "2026-12-21T20:47:39+08:00",
-      "origin": "Weibo Media",
-      "imageHash": "54b765e67203fc8362dbdca696dcd6bc4f7b5aa695550a738af1355d9961cb7c",
-      "collectedAt": "2026-12-21T22:04:16+08:00"
-    },
-    {
-      "id": "wb_live_5378665543893587_7",
-      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5378665543893587_7_726dbb7ca8e8.gif",
-      "remoteImage": "https://video.weibo.com/media/play?livephoto=https%3A%2F%2Flivephoto.us.sinaimg.cn%2F003xN3Bgjx08DjPe8vPO0f0f0100ZGM60k01.mov",
-      "sourceUrl": "https://m.weibo.cn/status/5378665543893587",
-      "platform": "Weibo",
-      "source": "Weibo (@猫又撒娇)",
-      "title": "GIF by @猫又撒娇: 特别美萌的一只小猫呀",
-      "date": "2026-12-21T20:47:39+08:00",
-      "origin": "Weibo Media",
-      "imageHash": "726dbb7ca8e8b8df36672d4c153d2db0310afedc136642939547b78db38098d1",
-      "collectedAt": "2026-12-21T22:04:16+08:00"
-    },
-    {
-      "id": "wb_live_5378665543893587_8",
-      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5378665543893587_8_d8610c61adea.gif",
-      "remoteImage": "https://video.weibo.com/media/play?livephoto=https%3A%2F%2Flivephoto.us.sinaimg.cn%2F004eX54cjx08DjPdVYkw0f0f0100EaNT0k01.mov",
-      "sourceUrl": "https://m.weibo.cn/status/5378665543893587",
-      "platform": "Weibo",
-      "source": "Weibo (@猫又撒娇)",
-      "title": "GIF by @猫又撒娇: 特别美萌的一只小猫呀",
-      "date": "2026-12-21T20:47:39+08:00",
-      "origin": "Weibo Media",
-      "imageHash": "d8610c61adea487cecc2e1a978de03e8091679815ac0a7914ebc9e5469e30a70",
       "collectedAt": "2026-12-21T22:04:16+08:00"
     }
   ]
