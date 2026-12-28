@@ -1,8 +1,21 @@
 {
-  "lastUpdated": "2026-12-28T15:52:16+08:00",
-  "status": "GIF update: 0 new, 18 failed, 300 total items",
+  "lastUpdated": "2026-12-28T19:10:25+08:00",
+  "status": "GIF update: 1 new, 18 failed, 300 total items",
   "total": 300,
   "items": [
+    {
+      "id": "wb_live_5381175717923448_0",
+      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5381175717923448_0_389e93aca55f.gif",
+      "remoteImage": "https://video.weibo.com/media/play?livephoto=https%3A%2F%2Flivephoto.us.sinaimg.cn%2F001YFnvwjx08DuSf6miX0f0f01012Sn40k01.mov",
+      "sourceUrl": "https://m.weibo.cn/status/5381175717923448",
+      "platform": "Weibo",
+      "source": "Weibo (@猫又撒娇)",
+      "title": "GIF by @猫又撒娇: 猪包",
+      "date": "2026-12-28T19:02:11+08:00",
+      "origin": "Weibo Media",
+      "imageHash": "389e93aca55fc1149ff0e04960927ca25c1e1a4b63712df2bb5c43f36bdc9326",
+      "collectedAt": "2026-12-28T19:06:20+08:00"
+    },
     {
       "id": "wb_live_5381071363377123_0",
       "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5381071363377123_0_40b73fffc7b4.gif",
@@ -3888,19 +3901,6 @@
       "date": "2026-12-21T20:47:39+08:00",
       "origin": "Weibo Media",
       "imageHash": "d8610c61adea487cecc2e1a978de03e8091679815ac0a7914ebc9e5469e30a70",
-      "collectedAt": "2026-12-21T22:04:16+08:00"
-    },
-    {
-      "id": "wb_live_5378651177880608_0",
-      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5378651177880608_0_6debff34304d.gif",
-      "remoteImage": "https://video.weibo.com/media/play?livephoto=https%3A%2F%2Flivephoto.us.sinaimg.cn%2F001QlfcYjx08DjLkCuJy0f0f0100iBVo0k01.mov",
-      "sourceUrl": "https://m.weibo.cn/status/5378651177880608",
-      "platform": "Weibo",
-      "source": "Weibo (@猫又撒娇)",
-      "title": "GIF by @猫又撒娇: 就是不知道有没有人懂一下，这个就很像“摸摸毛吓不着”",
-      "date": "2026-12-21T19:50:34+08:00",
-      "origin": "Weibo Media",
-      "imageHash": "6debff34304d43bf1f71cc74b7ea387c335c2fbf6bda2e994af96ed6a3a9dc26",
       "collectedAt": "2026-12-21T22:04:16+08:00"
     }
   ]
