@@ -1,8 +1,21 @@
 {
-  "lastUpdated": "2026-12-29T13:11:10+08:00",
-  "status": "GIF update: 3 new, 19 failed, 300 total items",
+  "lastUpdated": "2026-12-29T16:10:29+08:00",
+  "status": "GIF update: 1 new, 18 failed, 300 total items",
   "total": 300,
   "items": [
+    {
+      "id": "wb_live_5381450390048367_0",
+      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5381450390048367_0_370b0562acd9.gif",
+      "remoteImage": "https://video.weibo.com/media/play?livephoto=https%3A%2F%2Flivephoto.us.sinaimg.cn%2F002mqSfgjx08Dw5bId2v0f0f0100gmsK0k01.mov",
+      "sourceUrl": "https://m.weibo.cn/status/5381450390048367",
+      "platform": "Weibo",
+      "source": "Weibo (@猫又撒娇)",
+      "title": "GIF by @猫又撒娇: 掌管糖葫芦的神",
+      "date": "2026-12-29T13:13:38+08:00",
+      "origin": "Weibo Media",
+      "imageHash": "370b0562acd9651dd3a97969d00d9845974172f404fab2a12262bafa742fc002",
+      "collectedAt": "2026-12-29T16:07:13+08:00"
+    },
     {
       "id": "wb_live_5381448057227589_0",
       "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5381448057227589_0_305a345003a9.gif",
@@ -3888,19 +3901,6 @@
       "date": "2026-12-21T20:47:39+08:00",
       "origin": "Weibo Media",
       "imageHash": "40738315725a57133f15a558d6f83f37acbaed071de0f78852fabeedcd6518b4",
-      "collectedAt": "2026-12-22T01:02:47+08:00"
-    },
-    {
-      "id": "wb_live_5378665543893587_2",
-      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5378665543893587_2_59fc3e2da915.gif",
-      "remoteImage": "https://video.weibo.com/media/play?livephoto=https%3A%2F%2Flivephoto.us.sinaimg.cn%2F000myiRpjx08DjPdA23K0f0f0100Ff460k01.mov",
-      "sourceUrl": "https://m.weibo.cn/status/5378665543893587",
-      "platform": "Weibo",
-      "source": "Weibo (@猫又撒娇)",
-      "title": "GIF by @猫又撒娇: 特别美萌的一只小猫呀",
-      "date": "2026-12-21T20:47:39+08:00",
-      "origin": "Weibo Media",
-      "imageHash": "59fc3e2da91527dab3288f2ca944ed9f5751a81903cf4e348ba3412a2d84afd9",
       "collectedAt": "2026-12-22T01:02:47+08:00"
     }
   ]
