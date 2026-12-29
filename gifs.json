@@ -1,8 +1,21 @@
 {
-  "lastUpdated": "2026-12-29T19:10:31+08:00",
-  "status": "GIF update: 0 new, 18 failed, 300 total items",
+  "lastUpdated": "2026-12-29T21:38:22+08:00",
+  "status": "GIF update: 1 new, 26 failed, 300 total items",
   "total": 300,
   "items": [
+    {
+      "id": "wb_live_5381556459538944_1",
+      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5381556459538944_1_8d13c9db957f.gif",
+      "remoteImage": "https://video.weibo.com/media/play?livephoto=https%3A%2F%2Flivephoto.us.sinaimg.cn%2F002kmkxOjx08Dwy0MoET0f0f0101y29f0k02.mov",
+      "sourceUrl": "https://m.weibo.cn/status/5381556459538944",
+      "platform": "Weibo",
+      "source": "Weibo (@猫又撒娇)",
+      "title": "GIF by @猫又撒娇: 陆江来的记忆拼图🧩 一周年快乐 · #侯明昊# · #侯明昊陆江来#",
+      "date": "2026-12-29T20:15:07+08:00",
+      "origin": "Weibo Media",
+      "imageHash": "8d13c9db957ffb61f4538647bf4d938e102d56aa14ad72d46411671e14a645c9",
+      "collectedAt": "2026-12-29T21:28:54+08:00"
+    },
     {
       "id": "wb_live_5381450390048367_0",
       "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5381450390048367_0_370b0562acd9.gif",
@@ -3889,19 +3902,6 @@
       "origin": "Weibo Media",
       "imageHash": "b8373fe38c1c3ea49b62ee8de00e0af3f459f8dadaef8b3b2ec53ae564bd7273",
       "collectedAt": "2026-12-22T04:02:41+08:00"
-    },
-    {
-      "id": "wb_live_5378665543893587_1",
-      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5378665543893587_1_40738315725a.gif",
-      "remoteImage": "https://video.weibo.com/media/play?livephoto=https%3A%2F%2Flivephoto.us.sinaimg.cn%2F000myStDjx08DjPdo2760f0f010111Mf0k01.mov",
-      "sourceUrl": "https://m.weibo.cn/status/5378665543893587",
-      "platform": "Weibo",
-      "source": "Weibo (@猫又撒娇)",
-      "title": "GIF by @猫又撒娇: 特别美萌的一只小猫呀",
-      "date": "2026-12-21T20:47:39+08:00",
-      "origin": "Weibo Media",
-      "imageHash": "40738315725a57133f15a558d6f83f37acbaed071de0f78852fabeedcd6518b4",
-      "collectedAt": "2026-12-22T01:02:47+08:00"
     }
   ]
 }
