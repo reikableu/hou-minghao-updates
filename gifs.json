@@ -1,8 +1,34 @@
 {
-  "lastUpdated": "2026-12-29T07:09:22+08:00",
-  "status": "GIF update: 0 new, 19 failed, 300 total items",
+  "lastUpdated": "2026-12-29T10:08:26+08:00",
+  "status": "GIF update: 2 new, 19 failed, 300 total items",
   "total": 300,
   "items": [
+    {
+      "id": "wb_live_5381403103726180_0",
+      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5381403103726180_0_b1fb5fc527da.gif",
+      "remoteImage": "https://video.weibo.com/media/play?livephoto=https%3A%2F%2Flivephoto.us.sinaimg.cn%2F000KJm0ojx08DvShW59B0f0f0100t4rF0k01.mov",
+      "sourceUrl": "https://m.weibo.cn/status/5381403103726180",
+      "platform": "Weibo",
+      "source": "Weibo (@猫又撒娇)",
+      "title": "GIF by @猫又撒娇: 杨无间咋这萌",
+      "date": "2026-12-29T10:05:44+08:00",
+      "origin": "Weibo Media",
+      "imageHash": "b1fb5fc527dafec1c8286c68d5fbd868c1b9870470b0031447c9c705b19b4654",
+      "collectedAt": "2026-12-29T10:05:14+08:00"
+    },
+    {
+      "id": "wb_live_5381403103726180_1",
+      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5381403103726180_1_28636c2d8051.gif",
+      "remoteImage": "https://video.weibo.com/media/play?livephoto=https%3A%2F%2Flivephoto.us.sinaimg.cn%2F002k1Xz5jx08DvShPjeT0f0f0100g3Zk0k01.mov",
+      "sourceUrl": "https://m.weibo.cn/status/5381403103726180",
+      "platform": "Weibo",
+      "source": "Weibo (@猫又撒娇)",
+      "title": "GIF by @猫又撒娇: 杨无间咋这萌",
+      "date": "2026-12-29T10:05:44+08:00",
+      "origin": "Weibo Media",
+      "imageHash": "28636c2d80513bfc427dc6fcf90509abf0ed6e03fa0d4f4423c30b7860af48d6",
+      "collectedAt": "2026-12-29T10:05:14+08:00"
+    },
     {
       "id": "wb_live_5381254266489629_0",
       "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5381254266489629_0_1e022f703bbb.gif",
@@ -3875,32 +3901,6 @@
       "date": "2026-12-21T20:58:39+08:00",
       "origin": "Weibo Media",
       "imageHash": "4989c816d5f301b234b2cba3a32781f057ada5a8c9ad9b9224a54d3e72e5e456",
-      "collectedAt": "2026-12-21T22:04:16+08:00"
-    },
-    {
-      "id": "wb_live_5378668315803921_8",
-      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5378668315803921_8_cf5e267d284e.gif",
-      "remoteImage": "https://video.weibo.com/media/play?livephoto=https%3A%2F%2Flivephoto.us.sinaimg.cn%2F000NY2rMjx08DjPZSKRx0f0f01008Kb10k01.mov",
-      "sourceUrl": "https://m.weibo.cn/status/5378668315803921",
-      "platform": "Weibo",
-      "source": "Weibo (@阿梅坨芙)",
-      "title": "GIF by @阿梅坨芙: 不陪咪玩的都是坏蛋🦹 #侯明昊# #侯明昊杨无间#",
-      "date": "2026-12-21T20:58:39+08:00",
-      "origin": "Weibo Media",
-      "imageHash": "cf5e267d284e4533a7a831247e0050c145704e1f35b773693e1a3517a76201e6",
-      "collectedAt": "2026-12-21T22:04:16+08:00"
-    },
-    {
-      "id": "wb_live_5378665543893587_0",
-      "image": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/gifs_media/wb_live_5378665543893587_0_96c71aa22f25.gif",
-      "remoteImage": "https://video.weibo.com/media/play?livephoto=https%3A%2F%2Flivephoto.us.sinaimg.cn%2F002g1Mw1jx08DjiBUFUc0f0f0100eio20k01.mov",
-      "sourceUrl": "https://m.weibo.cn/status/5378665543893587",
-      "platform": "Weibo",
-      "source": "Weibo (@猫又撒娇)",
-      "title": "GIF by @猫又撒娇: 特别美萌的一只小猫呀",
-      "date": "2026-12-21T20:47:39+08:00",
-      "origin": "Weibo Media",
-      "imageHash": "96c71aa22f25dd2157c2941e3a75b3f979c93d5e1f10d7a627c692be30199dbe",
       "collectedAt": "2026-12-21T22:04:16+08:00"
     }
   ]
