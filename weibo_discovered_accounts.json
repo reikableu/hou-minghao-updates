@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:40:13.687485+08:00",
+  "updatedAt": "2026-12-30T15:15:29.585007+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -273,6 +273,21 @@
       "discoveredBy": "侯明昊尖叫之夜"
     },
     {
+      "uid": "2687812521",
+      "name": "全娱乐",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "3",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "全娱乐官方微博",
+      "firstSeen": "2026-12-30T15:15:29.585007+08:00",
+      "lastSeen": "2026-12-30T12:11:10+08:00",
+      "lastMentionPostId": "5381797055826863",
+      "discoveredBy": "侯明昊澳门"
+    },
+    {
       "uid": "5829993057",
       "name": "全球星榜-筑和",
       "classification": "Verified Brand",
@@ -405,6 +420,21 @@
       "firstSeen": "2026-11-17T12:52:24.699166+08:00",
       "lastSeen": "2026-11-16T15:49:11+08:00",
       "lastMentionPostId": "5365906857265797",
+      "discoveredBy": "侯明昊活动"
+    },
+    {
+      "uid": "2656274875",
+      "name": "央视新闻",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "3",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "中央广播电视总台央视新闻官方账号",
+      "firstSeen": "2026-12-30T15:15:29.585007+08:00",
+      "lastSeen": "2026-12-30T13:11:22+08:00",
+      "lastMentionPostId": "5381812206440386",
       "discoveredBy": "侯明昊活动"
     },
     {
