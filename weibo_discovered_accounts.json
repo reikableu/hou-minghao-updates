@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:41:10.709309+08:00",
+  "updatedAt": "2026-12-31T12:40:47.645763+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -105,6 +105,21 @@
       "firstSeen": "2026-12-29T18:41:45.012477+08:00",
       "lastSeen": "2026-12-29T18:00:00+08:00",
       "lastMentionPostId": "5381522460508356",
+      "discoveredBy": "侯明昊活动"
+    },
+    {
+      "uid": "6508257634",
+      "name": "QQ音乐巅峰榜",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "3",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "QQ 音乐巅峰榜官方微博",
+      "firstSeen": "2026-12-31T12:40:47.645763+08:00",
+      "lastSeen": "2026-12-31T12:04:00+08:00",
+      "lastMentionPostId": "5382157641193578",
       "discoveredBy": "侯明昊活动"
     },
     {
@@ -271,6 +286,21 @@
       "lastSeen": "2026-12-08T00:31:26+08:00",
       "lastMentionPostId": "5373648430957956",
       "discoveredBy": "侯明昊尖叫之夜"
+    },
+    {
+      "uid": "2534059880",
+      "name": "中青网文娱",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "3",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "中国青年网文娱官方微博",
+      "firstSeen": "2026-12-31T12:40:47.645763+08:00",
+      "lastSeen": "2026-12-31T12:10:47+08:00",
+      "lastMentionPostId": "5382159348794895",
+      "discoveredBy": "侯明昊活动"
     },
     {
       "uid": "2687812521",
@@ -991,6 +1021,21 @@
       "lastSeen": "2026-12-09T14:00:28+08:00",
       "lastMentionPostId": "5374214416893858",
       "discoveredBy": "侯明昊活动"
+    },
+    {
+      "uid": "1921176353",
+      "name": "银河度假",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "2",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "《澳门银河》官方微博",
+      "firstSeen": "2026-12-31T12:40:47.645763+08:00",
+      "lastSeen": "2026-12-31T10:51:25+08:00",
+      "lastMentionPostId": "5382139375261015",
+      "discoveredBy": "侯明昊澳门"
     },
     {
       "uid": "1893761531",
