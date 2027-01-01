@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2027-01-01T19:06:48+08:00",
+  "lastUpdated": "2027-01-01T21:48:46+08:00",
   "status": "Completed: 99 sources successful, 0 failed",
   "translationStatus": {
-    "translationsAdded": 18,
-    "postsTranslatedThisRun": 9,
+    "translationsAdded": 20,
+    "postsTranslatedThisRun": 10,
     "rateLimited": false,
     "providersUsed": {
       "Google": 0,
-      "MyMemory": 18
+      "MyMemory": 20
     }
   },
   "sourceStatus": [
@@ -15,595 +15,595 @@
       "source": "Weibo @侯明昊工作室",
       "status": "Success",
       "itemsFound": 11,
-      "checkedAt": "2027-01-01T18:41:12.300679+08:00"
+      "checkedAt": "2027-01-01T21:22:42.653202+08:00"
     },
     {
       "source": "Weibo @侯明昊",
       "status": "Success",
       "itemsFound": 10,
-      "checkedAt": "2027-01-01T18:41:18.518726+08:00"
+      "checkedAt": "2027-01-01T21:22:45.744775+08:00"
     },
     {
       "source": "Weibo @Monkey是猪不是侯",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:41:21.724223+08:00"
+      "checkedAt": "2027-01-01T21:22:48.856399+08:00"
     },
     {
       "source": "Weibo @旭东食品",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:41:24.630626+08:00"
+      "checkedAt": "2027-01-01T21:22:51.746510+08:00"
     },
     {
       "source": "Weibo @海信电视",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:41:26.955289+08:00"
+      "checkedAt": "2027-01-01T21:22:54.036496+08:00"
     },
     {
       "source": "Weibo @olayks立时",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:41:29.247139+08:00"
+      "checkedAt": "2027-01-01T21:22:56.342276+08:00"
     },
     {
       "source": "Weibo @美肤宝MEIFUBAO",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:41:31.568009+08:00"
+      "checkedAt": "2027-01-01T21:22:58.651577+08:00"
     },
     {
       "source": "Weibo @DearIrean独特艾琳",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:41:33.872656+08:00"
+      "checkedAt": "2027-01-01T21:23:00.982466+08:00"
     },
     {
       "source": "Weibo @好流Official",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:41:36.766206+08:00"
+      "checkedAt": "2027-01-01T21:23:03.897598+08:00"
     },
     {
       "source": "Weibo @HM中国",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:41:39.123432+08:00"
+      "checkedAt": "2027-01-01T21:23:06.208978+08:00"
     },
     {
       "source": "Weibo @珀芙研",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:41:43.032281+08:00"
+      "checkedAt": "2027-01-01T21:23:10.114688+08:00"
     },
     {
       "source": "Weibo @棉致MIANZHI",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:41:45.379182+08:00"
+      "checkedAt": "2027-01-01T21:23:12.506261+08:00"
     },
     {
       "source": "Weibo @千层雪Viennetta",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:41:48.288923+08:00"
+      "checkedAt": "2027-01-01T21:23:15.410715+08:00"
     },
     {
       "source": "Weibo @MAC魅可",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:41:51.234906+08:00"
+      "checkedAt": "2027-01-01T21:23:18.315894+08:00"
     },
     {
       "source": "Weibo @fino芬浓",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:41:54.311143+08:00"
+      "checkedAt": "2027-01-01T21:23:21.373410+08:00"
     },
     {
       "source": "Weibo @珍宝珠ChupaChups",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:41:56.650823+08:00"
+      "checkedAt": "2027-01-01T21:23:23.752381+08:00"
     },
     {
       "source": "Weibo @CASETiFY",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:41:58.955269+08:00"
+      "checkedAt": "2027-01-01T21:23:26.057246+08:00"
     },
     {
       "source": "Weibo @PLUG-INPET",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:42:01.883617+08:00"
+      "checkedAt": "2027-01-01T21:23:28.948070+08:00"
     },
     {
       "source": "Weibo @Immortalis",
       "status": "Success",
       "itemsFound": 6,
-      "checkedAt": "2027-01-01T18:42:04.285439+08:00"
+      "checkedAt": "2027-01-01T21:23:31.377343+08:00"
     },
     {
       "source": "Weibo @Biorrier",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:42:09.080165+08:00"
+      "checkedAt": "2027-01-01T21:23:36.157500+08:00"
     },
     {
       "source": "Weibo @旭东百里挑一",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:42:12.243939+08:00"
+      "checkedAt": "2027-01-01T21:23:39.540258+08:00"
     },
     {
       "source": "Weibo @W中文版",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:42:15.146475+08:00"
+      "checkedAt": "2027-01-01T21:23:42.427176+08:00"
     },
     {
       "source": "Weibo @微博之夜",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:42:26.567066+08:00"
+      "checkedAt": "2027-01-01T21:23:53.641674+08:00"
     },
     {
       "source": "Weibo @微博音乐盛典",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:42:45.779477+08:00"
+      "checkedAt": "2027-01-01T21:24:10.621817+08:00"
     },
     {
       "source": "Weibo @新华网",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:42:49.778623+08:00"
+      "checkedAt": "2027-01-01T21:24:14.526595+08:00"
     },
     {
       "source": "Weibo @和颂传媒",
       "status": "Success",
       "itemsFound": 2,
-      "checkedAt": "2027-01-01T18:42:56.135640+08:00"
+      "checkedAt": "2027-01-01T21:24:18.348580+08:00"
     },
     {
       "source": "Weibo @Prada普拉达",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:43:09.797522+08:00"
+      "checkedAt": "2027-01-01T21:24:31.903193+08:00"
     },
     {
       "source": "Weibo @Buccellati布契拉提",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:43:29.164151+08:00"
+      "checkedAt": "2027-01-01T21:24:51.314549+08:00"
     },
     {
       "source": "Weibo @CASETiFY",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:43:43.663425+08:00"
+      "checkedAt": "2027-01-01T21:25:05.753350+08:00"
     },
     {
       "source": "Weibo @Chopard萧邦",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:43:57.179210+08:00"
+      "checkedAt": "2027-01-01T21:25:19.194312+08:00"
     },
     {
       "source": "Weibo @HOKA",
       "status": "Success",
       "itemsFound": 2,
-      "checkedAt": "2027-01-01T18:44:14.972395+08:00"
+      "checkedAt": "2027-01-01T21:25:36.888727+08:00"
     },
     {
       "source": "Weibo @PLUG-INPET",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:44:36.215346+08:00"
+      "checkedAt": "2027-01-01T21:25:57.792821+08:00"
     },
     {
       "source": "Weibo @QQ音乐",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:44:49.663935+08:00"
+      "checkedAt": "2027-01-01T21:26:11.225646+08:00"
     },
     {
       "source": "Weibo @QQ音乐巅峰榜",
       "status": "Success",
       "itemsFound": 2,
-      "checkedAt": "2027-01-01T18:45:09.911997+08:00"
+      "checkedAt": "2027-01-01T21:26:32.189409+08:00"
     },
     {
       "source": "Weibo @VOGUE服饰与美容",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:45:29.460244+08:00"
+      "checkedAt": "2027-01-01T21:26:51.447567+08:00"
     },
     {
       "source": "Weibo @Z视介",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:45:48.961733+08:00"
+      "checkedAt": "2027-01-01T21:27:10.708622+08:00"
     },
     {
       "source": "Weibo @fino芬浓官方微博",
       "status": "Success",
       "itemsFound": 5,
-      "checkedAt": "2027-01-01T18:46:05.918172+08:00"
+      "checkedAt": "2027-01-01T21:27:27.679011+08:00"
     },
     {
       "source": "Weibo @itTIME国际精表",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:46:27.769191+08:00"
+      "checkedAt": "2027-01-01T21:27:49.255179+08:00"
     },
     {
       "source": "Weibo @olayks立时",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:46:43.067418+08:00"
+      "checkedAt": "2027-01-01T21:28:04.520933+08:00"
     },
     {
       "source": "Weibo @三福百货",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:46:57.570448+08:00"
+      "checkedAt": "2027-01-01T21:28:18.947024+08:00"
     },
     {
       "source": "Weibo @东方卫视番茄台",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:47:15.381019+08:00"
+      "checkedAt": "2027-01-01T21:28:36.753796+08:00"
     },
     {
       "source": "Weibo @中国台州网",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2027-01-01T18:47:29.904446+08:00"
+      "checkedAt": "2027-01-01T21:28:51.208285+08:00"
     },
     {
       "source": "Weibo @中国日报",
       "status": "Success",
-      "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:47:49.397975+08:00"
+      "itemsFound": 1,
+      "checkedAt": "2027-01-01T21:29:10.705432+08:00"
     },
     {
       "source": "Weibo @中新文娱",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:48:07.067347+08:00"
+      "checkedAt": "2027-01-01T21:29:26.802979+08:00"
     },
     {
       "source": "Weibo @中网传播",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:48:22.923301+08:00"
+      "checkedAt": "2027-01-01T21:29:42.519325+08:00"
     },
     {
       "source": "Weibo @中青网文娱",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:48:40.701227+08:00"
+      "checkedAt": "2027-01-01T21:30:00.243090+08:00"
     },
     {
       "source": "Weibo @全娱乐",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:48:54.304330+08:00"
+      "checkedAt": "2027-01-01T21:30:14.661222+08:00"
     },
     {
       "source": "Weibo @全球星榜-筑和",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:49:07.962506+08:00"
+      "checkedAt": "2027-01-01T21:30:28.491329+08:00"
     },
     {
       "source": "Weibo @北京文艺广播",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2027-01-01T18:49:27.429266+08:00"
+      "checkedAt": "2027-01-01T21:30:47.909816+08:00"
     },
     {
       "source": "Weibo @北京日报",
       "status": "Success",
-      "itemsFound": 1,
-      "checkedAt": "2027-01-01T18:49:45.220321+08:00"
+      "itemsFound": 0,
+      "checkedAt": "2027-01-01T21:31:06.648003+08:00"
     },
     {
       "source": "Weibo @北京时间",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:50:07.147862+08:00"
+      "checkedAt": "2027-01-01T21:31:28.460588+08:00"
     },
     {
       "source": "Weibo @北京晚报时尚",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:50:23.296819+08:00"
+      "checkedAt": "2027-01-01T21:31:48.000660+08:00"
     },
     {
       "source": "Weibo @北京青年报",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:50:44.964263+08:00"
+      "checkedAt": "2027-01-01T21:32:09.661973+08:00"
     },
     {
       "source": "Weibo @半岛晨报",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:51:01.925316+08:00"
+      "checkedAt": "2027-01-01T21:32:25.787198+08:00"
     },
     {
       "source": "Weibo @大象新闻",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:51:22.400038+08:00"
+      "checkedAt": "2027-01-01T21:32:45.218527+08:00"
     },
     {
       "source": "Weibo @央视新闻",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:51:43.482290+08:00"
+      "checkedAt": "2027-01-01T21:33:07.045212+08:00"
     },
     {
       "source": "Weibo @央视网文娱",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:51:58.829463+08:00"
+      "checkedAt": "2027-01-01T21:33:23.299335+08:00"
     },
     {
       "source": "Weibo @娱情Lab",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:52:17.459206+08:00"
+      "checkedAt": "2027-01-01T21:33:41.958782+08:00"
     },
     {
       "source": "Weibo @娱理",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:52:32.828332+08:00"
+      "checkedAt": "2027-01-01T21:33:57.263073+08:00"
     },
     {
       "source": "Weibo @安徽卫视",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:52:49.209588+08:00"
+      "checkedAt": "2027-01-01T21:34:13.631296+08:00"
     },
     {
       "source": "Weibo @安徽视讯",
       "status": "Success",
-      "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:53:04.514458+08:00"
+      "itemsFound": 1,
+      "checkedAt": "2027-01-01T21:34:27.252647+08:00"
     },
     {
       "source": "Weibo @岛ISLAND画报",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:53:24.830147+08:00"
+      "checkedAt": "2027-01-01T21:34:46.739300+08:00"
     },
     {
       "source": "Weibo @平顶山身边事",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:53:45.289005+08:00"
+      "checkedAt": "2027-01-01T21:35:07.029600+08:00"
     },
     {
       "source": "Weibo @广西日报",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:54:00.588870+08:00"
+      "checkedAt": "2027-01-01T21:35:22.260111+08:00"
     },
     {
       "source": "Weibo @微博综艺",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:54:20.796172+08:00"
+      "checkedAt": "2027-01-01T21:35:40.110105+08:00"
     },
     {
       "source": "Weibo @戏骨",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:54:36.990109+08:00"
+      "checkedAt": "2027-01-01T21:35:54.527450+08:00"
     },
     {
       "source": "Weibo @掌上温岭",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:54:50.734312+08:00"
+      "checkedAt": "2027-01-01T21:36:08.112595+08:00"
     },
     {
       "source": "Weibo @搜狐娱乐",
       "status": "Success",
-      "itemsFound": 1,
-      "checkedAt": "2027-01-01T18:55:14.231302+08:00"
+      "itemsFound": 0,
+      "checkedAt": "2027-01-01T21:36:25.822384+08:00"
     },
     {
       "source": "Weibo @新浪大文娱",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:55:31.123736+08:00"
+      "checkedAt": "2027-01-01T21:36:41.094198+08:00"
     },
     {
       "source": "Weibo @新浪娱乐",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:55:45.544959+08:00"
+      "checkedAt": "2027-01-01T21:36:55.484559+08:00"
     },
     {
       "source": "Weibo @新浪时尚",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:56:00.797988+08:00"
+      "checkedAt": "2027-01-01T21:37:10.734952+08:00"
     },
     {
       "source": "Weibo @新浪综艺",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:56:18.627614+08:00"
+      "checkedAt": "2027-01-01T21:37:28.435074+08:00"
     },
     {
       "source": "Weibo @明星爱街拍",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:56:33.154720+08:00"
+      "checkedAt": "2027-01-01T21:37:43.749020+08:00"
     },
     {
       "source": "Weibo @智族",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:56:46.760381+08:00"
+      "checkedAt": "2027-01-01T21:37:57.391524+08:00"
     },
     {
       "source": "Weibo @杭州日报",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:57:04.428217+08:00"
+      "checkedAt": "2027-01-01T21:38:15.158704+08:00"
     },
     {
       "source": "Weibo @极目新闻",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:57:24.642869+08:00"
+      "checkedAt": "2027-01-01T21:38:31.207600+08:00"
     },
     {
       "source": "Weibo @欢网大数据",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:57:43.384016+08:00"
+      "checkedAt": "2027-01-01T21:38:50.738243+08:00"
     },
     {
       "source": "Weibo @歌曲派递员",
       "status": "Success",
       "itemsFound": 3,
-      "checkedAt": "2027-01-01T18:58:04.460005+08:00"
+      "checkedAt": "2027-01-01T21:39:11.789257+08:00"
     },
     {
       "source": "Weibo @江苏卫视",
       "status": "Success",
-      "itemsFound": 1,
-      "checkedAt": "2027-01-01T18:58:18.959591+08:00"
+      "itemsFound": 3,
+      "checkedAt": "2027-01-01T21:39:26.196367+08:00"
     },
     {
       "source": "Weibo @江苏卫视跨年演唱会",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:58:32.596743+08:00"
+      "checkedAt": "2027-01-01T21:39:39.832264+08:00"
     },
     {
       "source": "Weibo @江诗丹顿",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2027-01-01T18:58:46.206632+08:00"
+      "checkedAt": "2027-01-01T21:39:53.420270+08:00"
     },
     {
       "source": "Weibo @润百颜",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:59:04.857176+08:00"
+      "checkedAt": "2027-01-01T21:40:12.166430+08:00"
     },
     {
       "source": "Weibo @深圳卫视",
       "status": "Success",
-      "itemsFound": 1,
-      "checkedAt": "2027-01-01T18:59:24.239349+08:00"
+      "itemsFound": 0,
+      "checkedAt": "2027-01-01T21:40:31.529396+08:00"
     },
     {
       "source": "Weibo @爱奇艺",
       "status": "Success",
-      "itemsFound": 1,
-      "checkedAt": "2027-01-01T18:59:42.869899+08:00"
+      "itemsFound": 3,
+      "checkedAt": "2027-01-01T21:40:47.618185+08:00"
     },
     {
       "source": "Weibo @狐厂大拷问",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T18:59:59.724693+08:00"
+      "checkedAt": "2027-01-01T21:41:05.411533+08:00"
     },
     {
       "source": "Weibo @环球时报",
       "status": "Success",
-      "itemsFound": 0,
-      "checkedAt": "2027-01-01T19:00:14.204641+08:00"
+      "itemsFound": 1,
+      "checkedAt": "2027-01-01T21:41:19.892018+08:00"
     },
     {
       "source": "Weibo @电视剧逍遥",
       "status": "Success",
       "itemsFound": 3,
-      "checkedAt": "2027-01-01T19:00:31.177175+08:00"
+      "checkedAt": "2027-01-01T21:41:38.341693+08:00"
     },
     {
       "source": "Weibo @社会化营销快讯",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T19:00:47.336478+08:00"
+      "checkedAt": "2027-01-01T21:41:54.448311+08:00"
     },
     {
       "source": "Weibo @美肤宝MEIFUBAO",
       "status": "Success",
       "itemsFound": 3,
-      "checkedAt": "2027-01-01T19:01:07.623587+08:00"
+      "checkedAt": "2027-01-01T21:42:14.641964+08:00"
     },
     {
       "source": "Weibo @腾讯娱乐",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T19:01:28.756254+08:00"
+      "checkedAt": "2027-01-01T21:42:35.701504+08:00"
     },
     {
       "source": "Weibo @荔枝新闻",
       "status": "Success",
-      "itemsFound": 0,
-      "checkedAt": "2027-01-01T19:01:43.979018+08:00"
+      "itemsFound": 1,
+      "checkedAt": "2027-01-01T21:42:49.250620+08:00"
     },
     {
       "source": "Weibo @银河左岸-",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T19:02:00.889559+08:00"
+      "checkedAt": "2027-01-01T21:43:11.065580+08:00"
     },
     {
       "source": "Weibo @银河度假",
       "status": "Success",
       "itemsFound": 1,
-      "checkedAt": "2027-01-01T19:02:17.281418+08:00"
+      "checkedAt": "2027-01-01T21:43:27.161165+08:00"
     },
     {
       "source": "Weibo @闪电新闻",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T19:02:38.411276+08:00"
+      "checkedAt": "2027-01-01T21:43:48.277366+08:00"
     },
     {
       "source": "Weibo @雀骨官微",
       "status": "Success",
       "itemsFound": 3,
-      "checkedAt": "2027-01-01T19:02:57.791054+08:00"
+      "checkedAt": "2027-01-01T21:44:07.634762+08:00"
     },
     {
       "source": "Weibo @青流娱乐",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T19:03:12.275483+08:00"
+      "checkedAt": "2027-01-01T21:44:22.044044+08:00"
     },
     {
       "source": "Weibo @风度mensuno",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T19:03:29.207899+08:00"
+      "checkedAt": "2027-01-01T21:44:38.927605+08:00"
     },
     {
       "source": "Weibo @麦穗视频",
       "status": "Success",
       "itemsFound": 0,
-      "checkedAt": "2027-01-01T19:03:50.152168+08:00"
+      "checkedAt": "2027-01-01T21:44:59.860229+08:00"
     },
     {
       "source": "Hou Minghao X List",
       "status": "Success",
       "itemsFound": 29,
-      "checkedAt": "2027-01-01T19:04:04.586778+08:00"
+      "checkedAt": "2027-01-01T21:45:15.188046+08:00"
     }
   ],
   "weiboUsernameCache": {
@@ -715,6 +715,797 @@
     "9150715932": "GQofficial"
   },
   "posts": [
+    {
+      "id": "0405f345c1c27dda8af3",
+      "platform": "Weibo",
+      "source": "Weibo @环球时报",
+      "title": "【 #侯明昊歌曲悬舞台# 】 @侯明昊 在 #音乐缘计划# 第三季舞台唱响《悬》，用歌声勾勒一段关系中若即若离的距离感，心动是真实的，答案却迟迟未揭晓。 侯明昊 @新华社 环球时报的微博视频",
+      "excerpt": "【 #侯明昊歌曲悬舞台# 】 @侯明昊 在 #音乐缘计划# 第三季舞台唱响《悬》，用歌声勾勒一段关系中若即若离的距离感，心动是真实的，答案却迟迟未揭晓。 侯明昊 @新华社 环球时报的微博视频",
+      "images": [
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/17995456630df8b6e97276a7.jpg"
+      ],
+      "videos": [
+        {
+          "id": "a7974c3ee71e581b7cf02904",
+          "kind": "video",
+          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/17995456630df8b6e97276a7.jpg",
+          "duration": 217.431,
+          "url": "https://cdn.jsdelivr.net/gh/reikableu/hou-minghao-updates@main/media/a7974c3ee71e581b7cf02904.mp4"
+        }
+      ],
+      "category": "Music",
+      "sourceCategory": "Verified Brand",
+      "date": "2027-01-01T21:33:25+08:00",
+      "dateExact": true,
+      "dateSource": "detail",
+      "url": "https://m.weibo.cn/status/5382663327977453",
+      "official": false,
+      "verified": true,
+      "sourceUid": "1974576991",
+      "collectionMethod": "Weibo API",
+      "titleOriginal": "【 #侯明昊歌曲悬舞台# 】 @侯明昊 在 #音乐缘计划# 第三季舞台唱响《悬》，用歌声勾勒一段关系中若即若离的距离感，心动是真实的，答案却迟迟未揭晓。 侯明昊 @新华社 环球时报的微博视频",
+      "excerptOriginal": "【 #侯明昊歌曲悬舞台# 】 @侯明昊 在 #音乐缘计划# 第三季舞台唱响《悬》，用歌声勾勒一段关系中若即若离的距离感，心动是真实的，答案却迟迟未揭晓。 侯明昊 @新华社 环球时报的微博视频",
+      "titleEnglish": "【Stage for Hou Minghao's song \"Suspended\"】 @Hou Minghao performed \"Suspended\" on the stage of Season 3 of the Music Destiny Project. Through his vocals, he portrayed the ambiguous distance in a relationship. The attraction is genuine, but the answer remains elusive. Hou Minghao @Xinhua News Agency Global Times Weibo video",
+      "excerptEnglish": "【Stage for Hou Minghao's Song \"Suspended\"】 @Hou Minghao performed \"Suspended\" on the stage of Season 3 of the Music Connection Project. Through his vocals, he portrayed the bittersweet sense of distance in a relationship. The attraction is genuine, but the answer remains elusive. Hou Minghao @Xinhua News Agency Global Times Weibo video"
+    },
+    {
+      "id": "4f9b6e2ae60464881f54",
+      "platform": "Weibo",
+      "source": "Weibo @江苏卫视",
+      "title": "#侯明昊悬一开口就痛到了# #侯明昊唱的悬是舍不得又放不下# @侯明昊 《悬》直拍版解锁！极具共情力的演唱层层唱进心底，每一句都藏着爱意未定、取舍两难的情绪。 #音乐缘计划3直拍# 音乐缘计划的微博视频",
+      "excerpt": "#侯明昊悬一开口就痛到了# #侯明昊唱的悬是舍不得又放不下# @侯明昊 《悬》直拍版解锁！极具共情力的演唱层层唱进心底，每一句都藏着爱意未定、取舍两难的情绪。 #音乐缘计划3直拍# 音乐缘计划的微博视频",
+      "images": [
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/9d8d9198d649a1da2c2cd3cf.jpg"
+      ],
+      "videos": [
+        {
+          "id": "817e01a477d5484dbb61dfd7",
+          "kind": "video",
+          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/9d8d9198d649a1da2c2cd3cf.jpg",
+          "duration": 30.6,
+          "url": "https://cdn.jsdelivr.net/gh/reikableu/hou-minghao-updates@main/media/817e01a477d5484dbb61dfd7.mp4"
+        }
+      ],
+      "category": "Music",
+      "sourceCategory": "Verified Brand",
+      "date": "2027-01-01T21:15:19+08:00",
+      "dateExact": true,
+      "dateSource": "detail",
+      "url": "https://m.weibo.cn/status/5382658773486450",
+      "official": false,
+      "verified": true,
+      "sourceUid": "1575527140",
+      "collectionMethod": "Weibo API",
+      "titleOriginal": "#侯明昊悬一开口就痛到了# #侯明昊唱的悬是舍不得又放不下# @侯明昊 《悬》直拍版解锁！极具共情力的演唱层层唱进心底，每一句都藏着爱意未定、取舍两难的情绪。 #音乐缘计划3直拍# 音乐缘计划的微博视频",
+      "excerptOriginal": "#侯明昊悬一开口就痛到了# #侯明昊唱的悬是舍不得又放不下# @侯明昊 《悬》直拍版解锁！极具共情力的演唱层层唱进心底，每一句都藏着爱意未定、取舍两难的情绪。 #音乐缘计划3直拍# 音乐缘计划的微博视频",
+      "titleEnglish": "Hou Minghao's \"Suspended\" is painful from the very first note. Hou Minghao's \"Suspended\" expresses the feeling of not wanting to let go but being unable to hold on. @Hou Minghao \"Suspended\" fan cam version unlocked! The highly empathetic performance penetrates deep into the heart, with each line concealing feelings of uncertain love and the dilemma of choice. Music Destiny Project 3 Fancam Music Destiny Project Weibo Video",
+      "excerptEnglish": "Hou Minghao's \"Suspended\" is painful from the very first note. The \"Suspended\" sung by Hou Minghao expresses feelings of reluctance and inability to let go. @Hou Minghao \"Suspended\" fan cam version unlocked! The highly empathetic performance penetrates deep into the heart, with each line concealing emotions of unresolved love and the dilemma of choice. Music Connection Project 3 Fancam Music Connection Project Weibo Video"
+    },
+    {
+      "id": "81ae66fa7e693c640704",
+      "platform": "X",
+      "source": "Hou Minghao X Updates",
+      "author": "@fallhmhzz",
+      "title": "When Wang Jingliang said he was cold, Hu Minghao immediately took off his coat and put it on him... Wang Jingliang said he really wasn’t used to peop…",
+      "excerpt": "When Wang Jingliang said he was cold, Hu Minghao immediately took off his coat and put it on him... Wang Jingliang said he really wasn’t used to people taking off their clothes for him like that, but Hu Minghao said he was used to this kind of thing... I’m seriously going to",
+      "images": [],
+      "category": "X Update",
+      "date": "2027-01-01T21:13:50+08:00",
+      "url": "https://x.com/fallhmhzz/status/2138987062237999515",
+      "official": false,
+      "verified": true,
+      "collectionMethod": "Automatic",
+      "videos": [],
+      "dateExact": false
+    },
+    {
+      "id": "f75a06703c9c587d30ca",
+      "platform": "X",
+      "source": "Hou Minghao X Updates",
+      "author": "@HouMinghaobase",
+      "title": "[EN/KR Subs] Crush of Music 3 | Hou Minghao Cut (Dec 31, 2026) #侯明昊 #후명호 https:// youtu.be/u4acfFuHA8A?si =1YPStJkF5Kll06N5 … via @YouTube",
+      "excerpt": "[EN/KR Subs] Crush of Music 3 | Hou Minghao Cut (Dec 31, 2026) #侯明昊 #후명호 https:// youtu.be/u4acfFuHA8A?si =1YPStJkF5Kll06N5 … via @YouTube",
+      "images": [],
+      "category": "X Update",
+      "date": "2027-01-01T21:12:12+08:00",
+      "url": "https://x.com/HouMinghaobase/status/2138986650789445802",
+      "official": false,
+      "verified": true,
+      "collectionMethod": "Automatic",
+      "videos": [],
+      "dateExact": false
+    },
+    {
+      "id": "daf8614942b77a4bed0a",
+      "platform": "Weibo",
+      "source": "Weibo @安徽视讯",
+      "title": "【音乐人称文俊辉侯明昊合唱绝了】（编辑：小葛）近日，《音乐缘计划》第三季音乐人鑫瀚（赵东阳）分享歌曲《我已经习惯了》与文俊辉、侯明昊合作的感受。鑫瀚表示，文俊辉在海内外人气很高，侯明昊同样热度很高，二人赛道多元，兼顾歌唱与影视表演，自己十…",
+      "excerpt": "【音乐人称文俊辉侯明昊合唱绝了】（编辑：小葛）近日，《音乐缘计划》第三季音乐人鑫瀚（赵东阳）分享歌曲《我已经习惯了》与文俊辉、侯明昊合作的感受。鑫瀚表示，文俊辉在海内外人气很高，侯明昊同样热度很高，二人赛道多元，兼顾歌唱与影视表演，自己十分期待二人的舞台呈现。完整看完舞台表演以及和声编排之后，最终效果大大超出鑫瀚的预料。他表示，文俊辉与侯明昊两人音色辨识度高、各有特色，合作得非常完美。更让鑫瀚印象深刻的是，文俊辉没有将歌曲局限于男女之间的情爱，而是放大情感维度，结合出道路上经历的挫折与磨难进行演绎。 荔枝新闻的微博视频 #2027新年贺词# #Gucci母公司一年扔15.7万个包和鞋# #新年贺词首次提到短剧# #张一山方声明#…",
+      "images": [
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/65638cf2a048b324e7012c02.jpg"
+      ],
+      "videos": [
+        {
+          "id": "0d05a0d869d6c5372ec9d363",
+          "kind": "video",
+          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/65638cf2a048b324e7012c02.jpg",
+          "duration": 63.993,
+          "url": "https://cdn.jsdelivr.net/gh/reikableu/hou-minghao-updates@main/media/0d05a0d869d6c5372ec9d363.mp4"
+        }
+      ],
+      "category": "Music",
+      "sourceCategory": "Verified Brand",
+      "date": "2027-01-01T21:07:39+08:00",
+      "dateExact": true,
+      "dateSource": "detail",
+      "url": "https://m.weibo.cn/status/5382656841746560",
+      "official": false,
+      "verified": true,
+      "sourceUid": "2535760180",
+      "collectionMethod": "Weibo API",
+      "titleOriginal": "【音乐人称文俊辉侯明昊合唱绝了】（编辑：小葛）近日，《音乐缘计划》第三季音乐人鑫瀚（赵东阳）分享歌曲《我已经习惯了》与文俊辉、侯明昊合作的感受。鑫瀚表示，文俊辉在海内外人气很高，侯明昊同样热度很高，二人赛道多元，兼顾歌唱与影视表演，自己十…",
+      "excerptOriginal": "【音乐人称文俊辉侯明昊合唱绝了】（编辑：小葛）近日，《音乐缘计划》第三季音乐人鑫瀚（赵东阳）分享歌曲《我已经习惯了》与文俊辉、侯明昊合作的感受。鑫瀚表示，文俊辉在海内外人气很高，侯明昊同样热度很高，二人赛道多元，兼顾歌唱与影视表演，自己十分期待二人的舞台呈现。完整看完舞台表演以及和声编排之后，最终效果大大超出鑫瀚的预料。他表示，文俊辉与侯明昊两人音色辨识度高、各有特色，合作得非常完美。更让鑫瀚印象深刻的是，文俊辉没有将歌曲局限于男女之间的情爱，而是放大情感维度，结合出道路上经历的挫折与磨难进行演绎。 荔枝新闻的微博视频 #2027新年贺词# #Gucci母公司一年扔15.7万个包和鞋# #新年贺词首次提到短剧# #张一山方声明#…",
+      "titleEnglish": "[Musicians say that Junhui Wen and Minghao Hou's duet is amazing] (Editor: Xiao Ge) Recently, Xinhan (Dongyang Zhao), a musician from Season 3 of \"Music Connection,\" shared his feelings about collaborating with Junhui Wen and Minghao Hou on the song \"I'm Used to It.\" Xinhan stated that both Wen Junhui and Hou Minghao enjoy high popularity both domestically and internationally. They pursue diverse careers, balancing singing with acting in film and television. He himself...",
+      "excerptEnglish": "[Musicians say that Junhui Wen and Minghao Hou's duet is amazing] (Editor: Xiao Ge) Recently, Xinhan (Dongyang Zhao), a musician from Season 3 of \"Music Connection,\" shared his feelings about collaborating with Junhui Wen and Minghao Hou on the song \"I'm Used to It.\" Xinhan stated that both Junhui Wen and Minghao Hou enjoy high popularity both domestically and internationally. They pursue diverse career paths, excelling in both singing and acting in film and television. He expressed great anticipation for their stage performance together. After watching the entire stage performance and the arrangement of the harmonies, the final result far exceeded Xinhan's expectations. He stated that both Junhui Wen and Minghao Hou have highly distinctive and unique vocal tones, and they collaborated perfectly. What impressed Xinhan even more was that Junhui Wen did not limit the song to romantic love between a man and a woman, but instead expanded the emotional dimension and performed it by incorporating the setbacks and hardships experienced along the way. Litchi News Weibo video: 2027 New Year's Message. Gucci's parent company discards 157,000 bags and shoes annually. The New Year's Message mentions short dramas for the first time. Statement from Zhang Yishan's team..."
+    },
+    {
+      "id": "63bbf18de1a71acf3af6",
+      "platform": "Weibo",
+      "source": "Weibo @荔枝新闻",
+      "title": "【 #音乐人称文俊辉侯明昊合唱绝了# #文俊辉侯明昊合唱各具辨识度# 】近日，《音乐缘计划》第三季音乐人鑫瀚（赵东阳）分享歌曲《我已经习惯了》与文俊辉、侯明昊合作的感受。鑫瀚表示，文俊辉在海内外人气很高，侯明昊同样热度很高，二人赛道多元，…",
+      "excerpt": "【 #音乐人称文俊辉侯明昊合唱绝了# #文俊辉侯明昊合唱各具辨识度# 】近日，《音乐缘计划》第三季音乐人鑫瀚（赵东阳）分享歌曲《我已经习惯了》与文俊辉、侯明昊合作的感受。鑫瀚表示，文俊辉在海内外人气很高，侯明昊同样热度很高，二人赛道多元，兼顾歌唱与影视表演，自己十分期待二人的舞台呈现。完整看完舞台表演以及和声编排之后，最终效果大大超出鑫瀚的预料。他表示，文俊辉与侯明昊两人音色辨识度高、各有特色，合作得非常完美。更让鑫瀚印象深刻的是，文俊辉没有将歌曲局限于男女之间的情爱，而是放大情感维度，结合出道路上经历的挫折与磨难进行演绎。 JUN文俊辉 荔枝新闻的微博视频",
+      "images": [
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/65638cf2a048b324e7012c02.jpg"
+      ],
+      "videos": [
+        {
+          "id": "0d05a0d869d6c5372ec9d363",
+          "kind": "video",
+          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/65638cf2a048b324e7012c02.jpg",
+          "duration": 63.993,
+          "url": "https://cdn.jsdelivr.net/gh/reikableu/hou-minghao-updates@main/media/0d05a0d869d6c5372ec9d363.mp4"
+        }
+      ],
+      "category": "Music",
+      "sourceCategory": "Verified Brand",
+      "date": "2027-01-01T20:59:54+08:00",
+      "dateExact": true,
+      "dateSource": "detail",
+      "url": "https://m.weibo.cn/status/5382654895849780",
+      "official": false,
+      "verified": true,
+      "sourceUid": "1796087453",
+      "collectionMethod": "Weibo API",
+      "titleOriginal": "【 #音乐人称文俊辉侯明昊合唱绝了# #文俊辉侯明昊合唱各具辨识度# 】近日，《音乐缘计划》第三季音乐人鑫瀚（赵东阳）分享歌曲《我已经习惯了》与文俊辉、侯明昊合作的感受。鑫瀚表示，文俊辉在海内外人气很高，侯明昊同样热度很高，二人赛道多元，…",
+      "excerptOriginal": "【 #音乐人称文俊辉侯明昊合唱绝了# #文俊辉侯明昊合唱各具辨识度# 】近日，《音乐缘计划》第三季音乐人鑫瀚（赵东阳）分享歌曲《我已经习惯了》与文俊辉、侯明昊合作的感受。鑫瀚表示，文俊辉在海内外人气很高，侯明昊同样热度很高，二人赛道多元，兼顾歌唱与影视表演，自己十分期待二人的舞台呈现。完整看完舞台表演以及和声编排之后，最终效果大大超出鑫瀚的预料。他表示，文俊辉与侯明昊两人音色辨识度高、各有特色，合作得非常完美。更让鑫瀚印象深刻的是，文俊辉没有将歌曲局限于男女之间的情爱，而是放大情感维度，结合出道路上经历的挫折与磨难进行演绎。 JUN文俊辉 荔枝新闻的微博视频",
+      "titleEnglish": "[Musicians say that the duet by Junhui Wen and Minghao Hou is amazing. The duet by Junhui Wen and Minghao Hou each have their own distinctive qualities.] Recently, Xinhan (Dongyang Zhao), a musician from Season 3 of \"Music Connection,\" shared his feelings about collaborating with Junhui Wen and Minghao Hou on the song \"I'm Used to It.\" Xinhan stated that Junhui Wen is very popular both domestically and internationally, and Minghao Hou is equally popular. Both have diverse career paths...",
+      "excerptEnglish": "[Musicians say that the duet between Junhui Wen and Minghao Hou is incredible. Junhui Wen and Minghao Hou each have their own distinctive vocal styles in their duet.] Recently, Xinhan (Dongyang Zhao), a musician from Season 3 of \"Music Connection,\" shared his feelings about collaborating with Junhui Wen and Minghao Hou on the song \"I'm Used to It.\" Xinhan stated that both Junhui Wen and Minghao Hou are highly popular both domestically and internationally. They both have diverse careers, excelling in singing as well as film and television performances. He expressed great anticipation for their stage performance together. After watching the entire stage performance and the vocal arrangement, the final result far exceeded Xinhan's expectations. He said that both Jun and Howard have highly distinctive voices, each with their own unique characteristics, and they collaborated perfectly. What impressed Xinhan even more was that Jun did not limit the song to romantic love between a man and a woman, but instead expanded the emotional dimension and performed it by incorporating the setbacks and hardships experienced along the way. JUN Junhui Weibo video from Lizhi News"
+    },
+    {
+      "id": "6c92030ca98aa938da2a",
+      "platform": "Weibo",
+      "source": "Weibo @江苏卫视",
+      "title": "#侯明昊文俊辉和声适配度拉满# #文俊辉侯明昊我已经习惯了超绝叙事感# @侯明昊 《我已经习惯了》直拍版解锁！以细腻而饱含情感的演绎铺展内心情绪，缓缓道出藏在伪装之下的思念与不舍。 #音乐缘计划3直拍# 音乐缘计划的微博视频",
+      "excerpt": "#侯明昊文俊辉和声适配度拉满# #文俊辉侯明昊我已经习惯了超绝叙事感# @侯明昊 《我已经习惯了》直拍版解锁！以细腻而饱含情感的演绎铺展内心情绪，缓缓道出藏在伪装之下的思念与不舍。 #音乐缘计划3直拍# 音乐缘计划的微博视频",
+      "images": [
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/db138fe4e9d02cb16fa7b775.jpg"
+      ],
+      "videos": [
+        {
+          "id": "9738c72b267c410ef5ca8dac",
+          "kind": "video",
+          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/db138fe4e9d02cb16fa7b775.jpg",
+          "duration": 54.233,
+          "url": "https://cdn.jsdelivr.net/gh/reikableu/hou-minghao-updates@main/media/9738c72b267c410ef5ca8dac.mp4"
+        }
+      ],
+      "category": "Music",
+      "sourceCategory": "Verified Brand",
+      "date": "2027-01-01T20:58:17+08:00",
+      "dateExact": true,
+      "dateSource": "detail",
+      "url": "https://m.weibo.cn/status/5382654486906799",
+      "official": false,
+      "verified": true,
+      "sourceUid": "1575527140",
+      "collectionMethod": "Weibo API",
+      "titleOriginal": "#侯明昊文俊辉和声适配度拉满# #文俊辉侯明昊我已经习惯了超绝叙事感# @侯明昊 《我已经习惯了》直拍版解锁！以细腻而饱含情感的演绎铺展内心情绪，缓缓道出藏在伪装之下的思念与不舍。 #音乐缘计划3直拍# 音乐缘计划的微博视频",
+      "excerptOriginal": "#侯明昊文俊辉和声适配度拉满# #文俊辉侯明昊我已经习惯了超绝叙事感# @侯明昊 《我已经习惯了》直拍版解锁！以细腻而饱含情感的演绎铺展内心情绪，缓缓道出藏在伪装之下的思念与不舍。 #音乐缘计划3直拍# 音乐缘计划的微博视频",
+      "titleEnglish": "The vocal harmony between Minghao Hou and Junhui Wen is perfectly matched. Junhui Wen and Minghao Hou's \"I'm Used to It\" delivers an exceptional narrative feel. @Minghao Hou \"I'm Used to It\" fan cam version unlocked! Through a delicate and emotionally charged performance, they unfold their inner feelings, slowly revealing the longing and reluctance hidden beneath the facade. Music Destiny Project 3 Fancam Music Destiny Project Weibo Video",
+      "excerptEnglish": "The vocal harmony between Minghao Hou and Junhui Wen is perfectly matched. Junhui Wen and Minghao Hou's \"I'm Used to It\" delivers an exceptional narrative feel. @Minghao Hou \"I'm Used to It\" fan cam version unlocked! Through a delicate and emotionally charged performance, their inner feelings are revealed, slowly expressing the longing and reluctance hidden beneath the facade. Music Connection Project 3 Fancam Music Connection Project's Weibo Video"
+    },
+    {
+      "id": "f490770be4dea212d7a4",
+      "platform": "Weibo",
+      "source": "Weibo @江苏卫视",
+      "title": "#侯明昊文俊辉和声适配度拉满# #文俊辉侯明昊我已经习惯了超绝叙事感# @文俊辉 《我已经习惯了》直拍版解锁！极具辨识度的声线将暗涌的情绪层层铺开，在克制而真挚的演绎中，道出告别后的眷恋与成长。 #音乐缘计划3直拍# 音乐缘计划的微博视频",
+      "excerpt": "#侯明昊文俊辉和声适配度拉满# #文俊辉侯明昊我已经习惯了超绝叙事感# @文俊辉 《我已经习惯了》直拍版解锁！极具辨识度的声线将暗涌的情绪层层铺开，在克制而真挚的演绎中，道出告别后的眷恋与成长。 #音乐缘计划3直拍# 音乐缘计划的微博视频",
+      "images": [
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/4635e87bc79e9c6f8bc89d87.jpg"
+      ],
+      "videos": [
+        {
+          "id": "dd2a8f4ee132baa30f0c9091",
+          "kind": "video",
+          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/4635e87bc79e9c6f8bc89d87.jpg",
+          "duration": 38.033,
+          "url": "https://cdn.jsdelivr.net/gh/reikableu/hou-minghao-updates@main/media/dd2a8f4ee132baa30f0c9091.mp4"
+        }
+      ],
+      "category": "Music",
+      "sourceCategory": "Verified Brand",
+      "date": "2027-01-01T20:57:59+08:00",
+      "dateExact": true,
+      "dateSource": "detail",
+      "url": "https://m.weibo.cn/status/5382654410100139",
+      "official": false,
+      "verified": true,
+      "sourceUid": "1575527140",
+      "collectionMethod": "Weibo API",
+      "titleOriginal": "#侯明昊文俊辉和声适配度拉满# #文俊辉侯明昊我已经习惯了超绝叙事感# @文俊辉 《我已经习惯了》直拍版解锁！极具辨识度的声线将暗涌的情绪层层铺开，在克制而真挚的演绎中，道出告别后的眷恋与成长。 #音乐缘计划3直拍# 音乐缘计划的微博视频",
+      "excerptOriginal": "#侯明昊文俊辉和声适配度拉满# #文俊辉侯明昊我已经习惯了超绝叙事感# @文俊辉 《我已经习惯了》直拍版解锁！极具辨识度的声线将暗涌的情绪层层铺开，在克制而真挚的演绎中，道出告别后的眷恋与成长。 #音乐缘计划3直拍# 音乐缘计划的微博视频",
+      "titleEnglish": "The vocal harmony between Minghao Hou and Junhui Wen is perfectly matched. Junhui Wen and Minghao Hou's \"I'm Used to It\" delivers an exceptional narrative feel. @Junhui Wen \"I'm Used to It\" fan cam version unlocked! The highly distinctive vocals layer on the underlying emotions, expressing the longing and growth after saying goodbye through a restrained yet sincere performance. Music Connection Project 3 Fancam Music Connection Project Weibo Video",
+      "excerptEnglish": "The vocal harmony between Minghao Hou and Junhui Wen is perfectly matched. Junhui Wen and Minghao Hou's \"I'm Used to It\" delivers an exceptional narrative feel. @Junhui Wen \"I'm Used to It\" fan cam version unlocked! The highly distinctive vocals layer on the underlying emotions, expressing the longing and growth after saying goodbye in a restrained yet sincere performance. Music Connection Project 3 Fancam Music Connection Project Weibo Video"
+    },
+    {
+      "id": "ca5246a9afa9dd507068",
+      "platform": "X",
+      "source": "Hou Minghao X Updates",
+      "author": "@HMH_Record",
+      "title": "\"Some emotions do not require an answer; the very state of being \"Suspended\"—left hanging—has a meaning of its own.\" 270101 | \"Hou Minghao\" Weibo Upd…",
+      "excerpt": "\"Some emotions do not require an answer; the very state of being \"Suspended\"—left hanging—has a meaning of its own.\" 270101 | \"Hou Minghao\" Weibo Update #HouMinghao #侯明昊 #후명호",
+      "images": [
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/805639c6f6178a5d5fe475f6.jpg"
+      ],
+      "category": "X Update",
+      "date": "2027-01-01T20:56:07+08:00",
+      "url": "https://x.com/HMH_Record/status/2138982603034362157",
+      "official": false,
+      "verified": true,
+      "collectionMethod": "Automatic",
+      "videos": [],
+      "dateExact": false
+    },
+    {
+      "id": "4664e26ea87b06539783",
+      "platform": "Weibo",
+      "source": "Weibo @爱奇艺",
+      "title": "#侯明昊悬一开口就痛到了# #侯明昊唱的悬是舍不得又放不下# @侯明昊 《悬》舞台送达！细腻且极具感染力的演唱，道出感情里的微妙心绪，唱出在一段悬而未决的亲密关系中，理智与心动交织、在清醒与沉沦之间反复摇摆的复杂情绪。 #音乐缘计划# 纯…",
+      "excerpt": "#侯明昊悬一开口就痛到了# #侯明昊唱的悬是舍不得又放不下# @侯明昊 《悬》舞台送达！细腻且极具感染力的演唱，道出感情里的微妙心绪，唱出在一段悬而未决的亲密关系中，理智与心动交织、在清醒与沉沦之间反复摇摆的复杂情绪。 #音乐缘计划# 纯享：侯明昊《悬》诉说从悬而未决到逐渐释然的心路历程",
+      "images": [
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/cb9e72e7ed3d800ac7697b03.jpg"
+      ],
+      "videos": [
+        {
+          "id": "5fb39a70f8da5a29e6f45b0c",
+          "kind": "video",
+          "remote": "https://cache.m.iqiyi.com/tmts/4564022865233400/5c3c2bd20ed29e387f0cf7cff575ae99/?type=m3u8&qdv=1&t=1798807716878&src=02029022240000000000&vf=1490eaa762b3828e39217e8932b62b81",
+          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/cb9e72e7ed3d800ac7697b03.jpg",
+          "duration": 0.0
+        }
+      ],
+      "category": "Music",
+      "sourceCategory": "Verified Brand",
+      "date": "2027-01-01T20:50:03+08:00",
+      "dateExact": true,
+      "dateSource": "detail",
+      "url": "https://m.weibo.cn/status/5382652414923050",
+      "official": false,
+      "verified": true,
+      "sourceUid": "1731986465",
+      "collectionMethod": "Weibo API",
+      "titleOriginal": "#侯明昊悬一开口就痛到了# #侯明昊唱的悬是舍不得又放不下# @侯明昊 《悬》舞台送达！细腻且极具感染力的演唱，道出感情里的微妙心绪，唱出在一段悬而未决的亲密关系中，理智与心动交织、在清醒与沉沦之间反复摇摆的复杂情绪。 #音乐缘计划# 纯…",
+      "excerptOriginal": "#侯明昊悬一开口就痛到了# #侯明昊唱的悬是舍不得又放不下# @侯明昊 《悬》舞台送达！细腻且极具感染力的演唱，道出感情里的微妙心绪，唱出在一段悬而未决的亲密关系中，理智与心动交织、在清醒与沉沦之间反复摇摆的复杂情绪。 #音乐缘计划# 纯享：侯明昊《悬》诉说从悬而未决到逐渐释然的心路历程",
+      "titleEnglish": "As soon as Minghao Hou started singing \"Suspended,\" it was heartbreaking. The \"Suspended\" that Minghao Hou sings is about being unable to let go and not being able to move on. @Minghao Hou \"Suspended\" stage performance is here! A delicate and deeply moving performance that expresses the subtle nuances of emotion, conveying the complex feelings of an unresolved intimate relationship, where reason and passion intertwine, and one repeatedly sways between clarity and indulgence. Music Destiny Project Pure...",
+      "excerptEnglish": "As soon as Hou Minghao started singing \"Suspended,\" it was heartbreaking. The \"Suspended\" that Hou Minghao sings is about being unable to let go and not being able to move on. @Hou Minghao \"Suspended\" stage performance is here! A delicate and deeply moving performance that expresses the subtle nuances of emotion, conveying the complex feelings of reason and affection intertwined in an unresolved intimate relationship, oscillating between clarity and entanglement. Music Destiny Project – Pure Enjoyment: Hou Minghao's \"Suspended\" narrates the emotional journey from being in limbo to gradually finding relief."
+    },
+    {
+      "id": "0bc46926b2b6578bc4c8",
+      "platform": "Weibo",
+      "source": "Weibo @爱奇艺",
+      "title": "#侯明昊文俊辉和声适配度拉满# #文俊辉侯明昊我已经习惯了超绝叙事感# 爆灯歌手 @文俊辉 和 @侯明昊 合唱的《我已经习惯了》舞台送达！黑白造型相映，双人声线相融，细腻演绎与默契和声交织出层次丰富的情感共鸣，“我已经习惯了”背后或许并非…",
+      "excerpt": "#侯明昊文俊辉和声适配度拉满# #文俊辉侯明昊我已经习惯了超绝叙事感# 爆灯歌手 @文俊辉 和 @侯明昊 合唱的《我已经习惯了》舞台送达！黑白造型相映，双人声线相融，细腻演绎与默契和声交织出层次丰富的情感共鸣，“我已经习惯了”背后或许并非真的释然，正如文俊辉所言：它更像是一种自我安慰，人生必定是有自己的遗憾在的。 #音乐缘计划# 纯享：文俊辉&侯明昊《我已经习惯了》双声交织诉说情感纠缠",
+      "images": [
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/f3a1a842575cef10a75e0a77.jpg"
+      ],
+      "videos": [
+        {
+          "id": "fa44233111ac093201d1d770",
+          "kind": "video",
+          "remote": "https://cache.m.iqiyi.com/tmts/6182793545933900/4a66fcdead42bec3817484ee2473cc77/?type=m3u8&qdv=1&t=1798807091366&src=02029022240000000000&vf=3de30b8d46f08b480934e92ce1795fdc",
+          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/f3a1a842575cef10a75e0a77.jpg",
+          "duration": 0.0
+        }
+      ],
+      "category": "Music",
+      "sourceCategory": "Verified Brand",
+      "date": "2027-01-01T20:38:11+08:00",
+      "dateExact": true,
+      "dateSource": "detail",
+      "url": "https://m.weibo.cn/status/5382649428315061",
+      "official": false,
+      "verified": true,
+      "sourceUid": "1731986465",
+      "collectionMethod": "Weibo API",
+      "titleOriginal": "#侯明昊文俊辉和声适配度拉满# #文俊辉侯明昊我已经习惯了超绝叙事感# 爆灯歌手 @文俊辉 和 @侯明昊 合唱的《我已经习惯了》舞台送达！黑白造型相映，双人声线相融，细腻演绎与默契和声交织出层次丰富的情感共鸣，“我已经习惯了”背后或许并非…",
+      "excerptOriginal": "#侯明昊文俊辉和声适配度拉满# #文俊辉侯明昊我已经习惯了超绝叙事感# 爆灯歌手 @文俊辉 和 @侯明昊 合唱的《我已经习惯了》舞台送达！黑白造型相映，双人声线相融，细腻演绎与默契和声交织出层次丰富的情感共鸣，“我已经习惯了”背后或许并非真的释然，正如文俊辉所言：它更像是一种自我安慰，人生必定是有自己的遗憾在的。 #音乐缘计划# 纯享：文俊辉&侯明昊《我已经习惯了》双声交织诉说情感纠缠",
+      "titleEnglish": "The harmony between Hou Minghao and Wen Junhui is perfectly matched. Wen Junhui and Hou Minghao's \"I'm Used to It\" delivers an exceptional narrative feel. The performance of \"I'm Used to It\" by the outstanding singers @Wen Junhui and @Hou Minghao is here! The black and white outfits complement each other, and the two voices blend together. The nuanced performance and harmonious vocals intertwine to create a richly layered emotional resonance. Perhaps what lies behind \"I've Already Gotten Used to It\" is not...",
+      "excerptEnglish": "Hou Minghao and Junhui's harmonies are perfectly matched. Junhui and Hou Minghao's performance of \"I've Gotten Used to It\" delivers an exceptional narrative feel. The stage performance of \"I've Gotten Used to It\" by the \"light-up\" singers @Junhui and @Hou Minghao is here! The black and white outfits complement each other, and the two voices blend together. The nuanced performance and harmonious vocals intertwine to create a richly layered emotional resonance. Perhaps there isn't true relief behind \"I've Already Gotten Used to It.\" As Junhui Wen said, it's more like a form of self-consolation; life is bound to have its own regrets. Music Destiny Project – Pure Enjoyment: Junhui Wen & Minghao Hou's \"I've Gotten Used to It\" – A duet where intertwined voices express emotional entanglement."
+    },
+    {
+      "id": "b4a81418069b4f61cf7b",
+      "platform": "Weibo",
+      "source": "Weibo @爱奇艺",
+      "title": "#音乐缘计划# 第三季EP09上线， @薛之谦 @容祖儿 @卡布叻_周深 @摩登兄弟刘宇宁 @黄子弘凡_Lars @侯明昊 @文俊辉 @王铮亮 @王栎鑫 @希林娜依高 全员集结，听选大厅欢乐场面不断，嘉宾与音乐人交流诚意满满，音乐灵感在彼…",
+      "excerpt": "#音乐缘计划# 第三季EP09上线， @薛之谦 @容祖儿 @卡布叻_周深 @摩登兄弟刘宇宁 @黄子弘凡_Lars @侯明昊 @文俊辉 @王铮亮 @王栎鑫 @希林娜依高 全员集结，听选大厅欢乐场面不断，嘉宾与音乐人交流诚意满满，音乐灵感在彼此的分享与碰撞中持续生长。更多精彩尽在 #音乐缘计划3# 第9期上： 第9期上：脑筋急转弯黄子弘凡秒答 容祖儿给唱片打探“敌情” 第9期下： 第9期下：侯明昊苦情歌极致心痛 希林娜依高人鱼造型美翻 第9期中： 第9期中：周深组乐队唱出想要的人生！王栎鑫粤语伤感度拉满",
+      "images": [
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/4b58f369d22ab204dafcced9.jpg"
+      ],
+      "videos": [
+        {
+          "id": "e5129a3d5181de6d53484bc0",
+          "kind": "video",
+          "remote": "https://cache.m.iqiyi.com/tmts/6942444603679500/6666afe5ca2c7fb1f2c6a05ab75da21c/?type=m3u8&qdv=1&t=1798806801005&src=02029022240000000000&vf=138c0478c1414d09b7184bc14bee17e9",
+          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/4b58f369d22ab204dafcced9.jpg",
+          "duration": 0.0
+        }
+      ],
+      "category": "Music",
+      "sourceCategory": "Verified Brand",
+      "date": "2027-01-01T20:33:40+08:00",
+      "dateExact": true,
+      "dateSource": "detail",
+      "url": "https://m.weibo.cn/status/5382648290872902",
+      "official": false,
+      "verified": true,
+      "sourceUid": "1731986465",
+      "collectionMethod": "Weibo API",
+      "titleOriginal": "#音乐缘计划# 第三季EP09上线， @薛之谦 @容祖儿 @卡布叻_周深 @摩登兄弟刘宇宁 @黄子弘凡_Lars @侯明昊 @文俊辉 @王铮亮 @王栎鑫 @希林娜依高 全员集结，听选大厅欢乐场面不断，嘉宾与音乐人交流诚意满满，音乐灵感在彼…",
+      "excerptOriginal": "#音乐缘计划# 第三季EP09上线， @薛之谦 @容祖儿 @卡布叻_周深 @摩登兄弟刘宇宁 @黄子弘凡_Lars @侯明昊 @文俊辉 @王铮亮 @王栎鑫 @希林娜依高 全员集结，听选大厅欢乐场面不断，嘉宾与音乐人交流诚意满满，音乐灵感在彼此的分享与碰撞中持续生长。更多精彩尽在 #音乐缘计划3# 第9期上： 第9期上：脑筋急转弯黄子弘凡秒答 容祖儿给唱片打探“敌情” 第9期下： 第9期下：侯明昊苦情歌极致心痛 希林娜依高人鱼造型美翻 第9期中： 第9期中：周深组乐队唱出想要的人生！王栎鑫粤语伤感度拉满",
+      "titleEnglish": "Episode 9 of Season 3 of the Music Connection Project is now available. @Joker Xue @Joey Yung @Kabula_Zhou Shen @Modern Brothers Liu Yuning @Huang Zihongfan_Lars @Hou Minghao @Wen Junhui @Wang Zhengliang @Wang Lixin @Shila Amzah are all here. The selection hall is filled with joy, and the guests and musicians are engaging in heartfelt conversations. Musical inspiration is all around...",
+      "excerptEnglish": "Season 3, Episode 9 of \"The Music Connection\" is now available. @Jolene Xue @Joey Yung @Kabula_Chow Deep @Modern Brothers Liu Yuning @Huang Zihongfan_Lars @Hou Minghao @Wen Junhui @Wang Zhengliang @Wang Yexin @Xilin Nayga are all here. The selection hall is filled with joy, and the guests and musicians engage in heartfelt exchanges. Musical inspiration continues to flourish through mutual sharing and interaction. More exciting content can be found in Episode 9 of Music Connection Season 3: Episode 9, Part 1: Huang Zihongfan answers brain teasers in seconds. Joey Yung gathers \"intelligence\" for her album. Episode 9, Part 2: Episode 9, Part 2: Hou Minghao's heartbreak song is incredibly moving. Xilin Nayga's mermaid look is stunning. Episode 9, Part 3: Episode 9, Part 3: Zhou Shen forms a band and sings about the life he desires! Wang Luoxin's Cantonese performance is incredibly moving."
+    },
+    {
+      "id": "467ed340fa240cb1048d",
+      "platform": "Weibo",
+      "source": "Weibo @侯明昊",
+      "title": "#音乐缘计划# 有些情绪不需要答案，《悬》着的过程也有它的意义。",
+      "excerpt": "#音乐缘计划# 有些情绪不需要答案，《悬》着的过程也有它的意义。",
+      "images": [],
+      "videos": [],
+      "category": "Music",
+      "sourceCategory": "Official",
+      "date": "2027-01-01T20:33:14+08:00",
+      "dateExact": true,
+      "dateSource": "detail",
+      "url": "https://m.weibo.cn/status/5382648180508158",
+      "official": true,
+      "verified": true,
+      "sourceUid": "1831550987",
+      "collectionMethod": "Weibo API",
+      "titleOriginal": "#音乐缘计划# 有些情绪不需要答案，《悬》着的过程也有它的意义。",
+      "excerptOriginal": "#音乐缘计划# 有些情绪不需要答案，《悬》着的过程也有它的意义。",
+      "titleEnglish": "Music Connection Project Some emotions don't need answers, and the process of being \"in suspense\" also has its meaning.",
+      "excerptEnglish": "Music Connection Project Some emotions don't need answers, and the process of being \"in suspense\" also has its meaning."
+    },
+    {
+      "id": "8318c71de20c2c37c862",
+      "platform": "Weibo",
+      "source": "Weibo @中国日报",
+      "title": "#成毅周深白鹿侯明昊跨晚舞台# 【转发收藏！ #新年歌单又更新了# 】 #央视跨年晚会精彩瞬间# @成毅 《赴星海》 @卡布叻_周深 《乡音万里》 @白鹿my @侯明昊 《我要找到你》 @TFBOYS-易烊千玺 《新年“新”愿》 @李云霄…",
+      "excerpt": "#成毅周深白鹿侯明昊跨晚舞台# 【转发收藏！ #新年歌单又更新了# 】 #央视跨年晚会精彩瞬间# @成毅 《赴星海》 @卡布叻_周深 《乡音万里》 @白鹿my @侯明昊 《我要找到你》 @TFBOYS-易烊千玺 《新年“新”愿》 @李云霄-lyx 《春涧》 @王凯沐 @刘萧旭-Mr @张张张翅 @演员陈添祥 《卡拉永远OK》（国语版） @王鹤棣_Dylan 《情非得已》 @小林是李昀锐 《小城谣》 @黄子弘凡_Lars AI歌手“大头针Official”《万物在唱歌》 @种地吧蒋敦豪 @种地吧鹭卓 @种地吧李昊 @种地吧赵一博 @种地吧卓沅 @种地吧赵小童 @种地吧何浩楠 @种地吧陈少熙 @种地吧王一珩 《向阳而声》 @毛晓彤 @…",
+      "images": [
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/af670b80f1f9bb2251d2198f.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/a481f456cf0281f9888c61a0.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/7be66402f43f7f797357d31b.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/679d246de367b8b37d7aa8ba.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/3fda34d02f1d377240682e99.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/eaa229a55e6dce40a1c1646b.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/43d0596aa49a4581b50a36dd.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/1e7a976b444b1ca686553aba.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/c292cb19379380cde7752a10.jpg"
+      ],
+      "videos": [
+        {
+          "id": "2c2f73f149a42d468d051cc2",
+          "kind": "live",
+          "remote": "https://f.video.weibocdn.com/o0/CFgj5s91lx08DBhE5dzy01041203cZxE0E020.mp4?label=mp4_720p&template=1280x720.25.0&ori=0&ps=1CwnkDw1GXwCQx&Expires=1798813750&ssig=sUVYPlzPWR&KID=unistore,video",
+          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/af670b80f1f9bb2251d2198f.jpg"
+        },
+        {
+          "id": "57328baa86ed12eb151962b3",
+          "kind": "live",
+          "remote": "https://f.video.weibocdn.com/o0/LaLphsrDlx08DBhFNYVW01041204MY1d0E020.mp4?label=mp4_720p&template=1286x720.25.0&ori=0&ps=1CwnkDw1GXwCQx&Expires=1798813750&ssig=muN0%2FR5s0v&KID=unistore,video",
+          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/a481f456cf0281f9888c61a0.jpg"
+        },
+        {
+          "id": "59dd2afcee836ad996612eac",
+          "kind": "live",
+          "remote": "https://f.video.weibocdn.com/o0/VgFHjJuHlx08DBhExkVy01041202Q1ok0E020.mp4?label=mp4_720p&template=1280x720.25.0&ori=0&ps=1CwnkDw1GXwCQx&Expires=1798813750&ssig=V%2B%2FYiL07Qh&KID=unistore,video",
+          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/7be66402f43f7f797357d31b.jpg"
+        },
+        {
+          "id": "a9e98d947834ddaf64dbb7eb",
+          "kind": "live",
+          "remote": "https://f.video.weibocdn.com/o0/j23W15E4lx08DBhD8kpy01041201YogW0E010.mp4?label=mp4_720p&template=1280x720.25.0&ori=0&ps=1CwnkDw1GXwCQx&Expires=1798813750&ssig=qP4dcIVmIf&KID=unistore,video",
+          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/679d246de367b8b37d7aa8ba.jpg"
+        },
+        {
+          "id": "cf1905f91d1a3a3c81d319c3",
+          "kind": "live",
+          "remote": "https://f.video.weibocdn.com/o0/j2Pn3qOzlx08DBhEABte01041202ReDD0E020.mp4?label=mp4_720p&template=1280x720.25.0&ori=0&ps=1CwnkDw1GXwCQx&Expires=1798813750&ssig=RBFqiv4DbB&KID=unistore,video",
+          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/3fda34d02f1d377240682e99.jpg"
+        },
+        {
+          "id": "930c26312d812199be120a29",
+          "kind": "live",
+          "remote": "https://f.video.weibocdn.com/o0/fHknyaR8lx08DBhGcyzK010412034IdZ0E020.mp4?label=mp4_720p&template=1280x720.25.0&ori=0&ps=1CwnkDw1GXwCQx&Expires=1798813750&ssig=lPcoJ%2BwiZ9&KID=unistore,video",
+          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/eaa229a55e6dce40a1c1646b.jpg"
+        },
+        {
+          "id": "5a49b187ee19dfb1d00b923c",
+          "kind": "live",
+          "remote": "https://f.video.weibocdn.com/o0/F5m77mualx08DBhEWiEw01041202ZUgS0E020.mp4?label=mp4_720p&template=1280x720.25.0&ori=0&ps=1CwnkDw1GXwCQx&Expires=1798813750&ssig=vEKb9JawFX&KID=unistore,video",
+          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/43d0596aa49a4581b50a36dd.jpg"
+        },
+        {
+          "id": "fafe5b96247c1d3ce8105a03",
+          "kind": "live",
+          "remote": "https://f.video.weibocdn.com/o0/lqr9Av7Ylx08DBhDNCbm01041201BX0d0E010.mp4?label=mp4_720p&template=1280x720.25.0&ori=0&ps=1CwnkDw1GXwCQx&Expires=1798813750&ssig=ysWJ0txIfG&KID=unistore,video",
+          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/1e7a976b444b1ca686553aba.jpg"
+        },
+        {
+          "id": "37f2a0e1beecd4703af6896a",
+          "kind": "live",
+          "remote": "https://f.video.weibocdn.com/o0/zA4cmBYwlx08DBhFSPOo010412034Q2w0E020.mp4?label=mp4_720p&template=1280x720.25.0&ori=0&ps=1CwnkDw1GXwCQx&Expires=1798813750&ssig=rK362D%2BCa5&KID=unistore,video",
+          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/c292cb19379380cde7752a10.jpg"
+        },
+        {
+          "id": "7f5fd0fedc22d02a9d512e27",
+          "kind": "video",
+          "remote": "https://f.video.weibocdn.com/o0/T0roZXVnlx08DBhDfTew01041201DwxF0E010.mp4?label=mp4_hd&template=852x480.25.0&ori=0&ps=1CwnkDw1GXwCQx&Expires=1798813750&ssig=%2Bf4kBSXFq%2B&KID=unistore,video",
+          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/f4828f017b9ba6a08e9d3847.jpg",
+          "duration": 169.785
+        }
+      ],
+      "category": "Official",
+      "sourceCategory": "Verified Brand",
+      "date": "2027-01-01T20:30:05+08:00",
+      "dateExact": true,
+      "dateSource": "detail",
+      "url": "https://m.weibo.cn/status/5382647389619195",
+      "official": false,
+      "verified": true,
+      "sourceUid": "1663072851",
+      "collectionMethod": "Weibo API",
+      "titleOriginal": "#成毅周深白鹿侯明昊跨晚舞台# 【转发收藏！ #新年歌单又更新了# 】 #央视跨年晚会精彩瞬间# @成毅 《赴星海》 @卡布叻_周深 《乡音万里》 @白鹿my @侯明昊 《我要找到你》 @TFBOYS-易烊千玺 《新年“新”愿》 @李云霄…",
+      "excerptOriginal": "#成毅周深白鹿侯明昊跨晚舞台# 【转发收藏！ #新年歌单又更新了# 】 #央视跨年晚会精彩瞬间# @成毅 《赴星海》 @卡布叻_周深 《乡音万里》 @白鹿my @侯明昊 《我要找到你》 @TFBOYS-易烊千玺 《新年“新”愿》 @李云霄-lyx 《春涧》 @王凯沐 @刘萧旭-Mr @张张张翅 @演员陈添祥 《卡拉永远OK》（国语版） @王鹤棣_Dylan 《情非得已》 @小林是李昀锐 《小城谣》 @黄子弘凡_Lars AI歌手“大头针Official”《万物在唱歌》 @种地吧蒋敦豪 @种地吧鹭卓 @种地吧李昊 @种地吧赵一博 @种地吧卓沅 @种地吧赵小童 @种地吧何浩楠 @种地吧陈少熙 @种地吧王一珩 《向阳而声》 @毛晓彤 @…"
+    },
+    {
+      "id": "715764444d2aa82f5aa7",
+      "platform": "X",
+      "source": "Hou Minghao X Updates",
+      "author": "@HMH_Record",
+      "title": "Hou Minghao Live Images | Crush Of Music Season 3 Episode 9 270101 | \"Hou Minghao Studio\" Weibo Update #HouMinghao #侯明昊 #후명호",
+      "excerpt": "Hou Minghao Live Images | Crush Of Music Season 3 Episode 9 270101 | \"Hou Minghao Studio\" Weibo Update #HouMinghao #侯明昊 #후명호",
+      "images": [],
+      "category": "X Update",
+      "date": "2027-01-01T20:23:01+08:00",
+      "url": "https://x.com/HMH_Record/status/2138974274241315125",
+      "official": false,
+      "verified": true,
+      "collectionMethod": "Automatic",
+      "videos": [],
+      "dateExact": false
+    },
+    {
+      "id": "d1d817d4ec6a621244e8",
+      "platform": "X",
+      "source": "Hou Minghao X Updates",
+      "author": "@HMH_Record",
+      "title": "Hou Minghao Focus | \"Suspended\" Crush of Music Season 3 Episode 9 270101 | \"Hou Minghao Studio\" Weibo Update #HouMinghao #侯明昊 #후명호",
+      "excerpt": "Hou Minghao Focus | \"Suspended\" Crush of Music Season 3 Episode 9 270101 | \"Hou Minghao Studio\" Weibo Update #HouMinghao #侯明昊 #후명호",
+      "images": [],
+      "category": "X Update",
+      "date": "2027-01-01T20:06:16+08:00",
+      "url": "https://x.com/HMH_Record/status/2138970057049043222",
+      "official": false,
+      "verified": true,
+      "collectionMethod": "Automatic",
+      "videos": [],
+      "dateExact": false
+    },
+    {
+      "id": "765cddfc8caf786c0169",
+      "platform": "X",
+      "source": "Hou Minghao X Updates",
+      "author": "@HouMinghaobase",
+      "title": "01.01.2027 | HMH Studio Update A new Minghao focus cam is here! Time for today’s little music moment with our boy. Go enjoy the performance and give…",
+      "excerpt": "01.01.2027 | HMH Studio Update A new Minghao focus cam is here! Time for today’s little music moment with our boy. Go enjoy the performance and give our singer some love! #HouMinghaoXWenJunhui #我已经习惯了 #HouMinghao #CrushOfMusic3",
+      "images": [],
+      "category": "X Update",
+      "date": "2027-01-01T19:42:22+08:00",
+      "url": "https://x.com/HouMinghaobase/status/2138964040823271915",
+      "official": false,
+      "verified": true,
+      "collectionMethod": "Automatic",
+      "videos": [],
+      "dateExact": false
+    },
+    {
+      "id": "c6a500e349ee9b3d31c2",
+      "platform": "X",
+      "source": "Hou Minghao X Updates",
+      "author": "@HMH_Record",
+      "title": "Hou Minghao Stage | \"Suspended\" Crush of Music Season 3 Episode 9 270101 | \"Crush of Music (音乐缘计划)\" Weibo Update #HouMinghao #侯明昊 #후명호 #HouMinghaoXWe…",
+      "excerpt": "Hou Minghao Stage | \"Suspended\" Crush of Music Season 3 Episode 9 270101 | \"Crush of Music (音乐缘计划)\" Weibo Update #HouMinghao #侯明昊 #후명호 #HouMinghaoXWenJunhui #我已经习惯了",
+      "images": [
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/a2eceb0ce0fed05daf8cd89e.jpg"
+      ],
+      "category": "X Update",
+      "date": "2027-01-01T19:41:25+08:00",
+      "url": "https://x.com/HMH_Record/status/2138963805296369872",
+      "official": false,
+      "verified": true,
+      "collectionMethod": "Automatic",
+      "videos": [],
+      "dateExact": false
+    },
+    {
+      "id": "8cf454a2ce7c5b9f2a23",
+      "platform": "Weibo",
+      "source": "Weibo @侯明昊工作室",
+      "title": "🎤 #音乐缘计划# 𝗥𝗘𝗖𝗢𝗥𝗗｜ @侯明昊 直拍掉落，一起开启今日份的音乐时刻。 侯明昊工作室的微博视频",
+      "excerpt": "侯明昊 🎤 #音乐缘计划# 𝗥𝗘𝗖𝗢𝗥𝗗｜ @侯明昊 直拍掉落，一起开启今日份的音乐时刻。 侯明昊工作室的微博视频",
+      "images": [
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/538ce505d84a10bfbf5e4c14.jpg"
+      ],
+      "videos": [
+        {
+          "id": "6ca1408191cd148b5592ba91",
+          "kind": "video",
+          "remote": "https://f.video.weibocdn.com/o0/aI61Hw3glx08DBim3fLi01041200Aov90E010.mp4?label=mp4_hd&template=540x960.24.0&ori=0&ps=1Cx9YB1mmR49jS&Expires=1798813358&ssig=XRI54AUe%2FX&KID=unistore,video",
+          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/538ce505d84a10bfbf5e4c14.jpg",
+          "duration": 207.888
+        }
+      ],
+      "category": "Music",
+      "sourceCategory": "Official",
+      "date": "2027-01-01T19:38:40+08:00",
+      "dateExact": true,
+      "dateSource": "detail",
+      "url": "https://m.weibo.cn/status/5382634449930188",
+      "official": true,
+      "verified": true,
+      "sourceUid": "5763552342",
+      "collectionMethod": "Weibo API"
+    },
+    {
+      "id": "9b5beaec0660d7a43ce2",
+      "platform": "X",
+      "source": "Hou Minghao X Updates",
+      "author": "@HouMinghaobase",
+      "title": "Post by @HouMinghaobase",
+      "excerpt": "",
+      "images": [],
+      "category": "X Update",
+      "date": "2027-01-01T19:37:46+08:00",
+      "url": "https://x.com/HouMinghaobase/status/2138962887213498467",
+      "official": false,
+      "verified": true,
+      "collectionMethod": "Automatic",
+      "videos": [],
+      "dateExact": false
+    },
+    {
+      "id": "898ec6fcb9987f96ab54",
+      "platform": "X",
+      "source": "Hou Minghao X Updates",
+      "author": "@HouMinghaobase",
+      "title": "2027.01.01 | Hou Minghao × Wen Junhui — 《我已经习惯了》 (Crush of Music S3) Light-up singer Wen Junhui and Hou Minghao duet stage for 《我已经习惯了》 has arrived!…",
+      "excerpt": "2027.01.01 | Hou Minghao × Wen Junhui — 《我已经习惯了》 (Crush of Music S3) Light-up singer Wen Junhui and Hou Minghao duet stage for 《我已经习惯了》 has arrived! Black-and-white styling mirrors each other, their two vocals blend seamlessly, and delicate delivery with tight",
+      "images": [],
+      "category": "X Update",
+      "date": "2027-01-01T19:34:48+08:00",
+      "url": "https://x.com/HouMinghaobase/status/2138962140350607810",
+      "official": false,
+      "verified": true,
+      "collectionMethod": "Automatic",
+      "videos": [],
+      "dateExact": false
+    },
+    {
+      "id": "687b8704da17a7fa0b33",
+      "platform": "Weibo",
+      "source": "Weibo @侯明昊工作室",
+      "title": "🎤 #音乐缘计划# 𝗥𝗘𝗖𝗢𝗥𝗗｜ @侯明昊 掉落一些会动的～",
+      "excerpt": "侯明昊 🎤 #音乐缘计划# 𝗥𝗘𝗖𝗢𝗥𝗗｜ @侯明昊 掉落一些会动的～",
+      "images": [
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/0bb48c4d0dab807b7e06e938.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/3759b300fdb3c3cb6dfe6ab9.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/1e71aafc28c9ac7d23e14391.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/ede8434e7fe508ad0a1f36b4.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/82ed5610749a2485e0f1e6b4.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/a68c387bbcd31778c4568272.jpg"
+      ],
+      "videos": [
+        {
+          "id": "cb0f8d7e43938574dd557de8",
+          "kind": "live",
+          "remote": "https://video.weibo.com/media/play?livephoto=https%3A%2F%2Flivephoto.us.sinaimg.cn%2F002Dfu4wgx08DBhNEmAT0f0f0100fcAX0k01.mov",
+          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/0bb48c4d0dab807b7e06e938.jpg"
+        }
+      ],
+      "category": "Music",
+      "sourceCategory": "Official",
+      "date": "2027-01-01T19:31:32+08:00",
+      "dateExact": true,
+      "dateSource": "detail",
+      "url": "https://m.weibo.cn/status/5382632654768749",
+      "official": true,
+      "verified": true,
+      "sourceUid": "5763552342",
+      "collectionMethod": "Weibo API"
+    },
+    {
+      "id": "babfd7f774a36f43b672",
+      "platform": "X",
+      "source": "Hou Minghao X Updates",
+      "author": "@HouMinghaobase",
+      "title": "[Stage] 2027.01.01 | Hou Minghao — 《悬》 (Suspended) (Crush of Music S3) Hou Minghao’s (Suspended) stage has arrived! Delicate and deeply moving vocals…",
+      "excerpt": "[Stage] 2027.01.01 | Hou Minghao — 《悬》 (Suspended) (Crush of Music S3) Hou Minghao’s (Suspended) stage has arrived! Delicate and deeply moving vocals capturing the subtle emotions of romance—singing the tangled feelings of an unresolved intimacy, swinging back and forth",
+      "images": [],
+      "category": "X Update",
+      "date": "2027-01-01T19:30:50+08:00",
+      "url": "https://x.com/HouMinghaobase/status/2138961139757097005",
+      "official": false,
+      "verified": true,
+      "collectionMethod": "Automatic",
+      "videos": [],
+      "dateExact": false
+    },
+    {
+      "id": "74757d435e357fe96189",
+      "platform": "X",
+      "source": "Hou Minghao X Updates",
+      "author": "@HMH_Record",
+      "title": "Hou Minghao and Wen Junhui's Stage Crush of Music Season 3 Episode 9 Hou Minghao x Wen Junhui on CRUSH OF MUSIC 270101 | \"Crush of Music (音乐缘计划)\" Wei…",
+      "excerpt": "Hou Minghao and Wen Junhui's Stage Crush of Music Season 3 Episode 9 Hou Minghao x Wen Junhui on CRUSH OF MUSIC 270101 | \"Crush of Music (音乐缘计划)\" Weibo Update #HouMinghao #侯明昊 #후명호 #HouMinghaoXWenJunhui #我已经习惯了",
+      "images": [],
+      "category": "X Update",
+      "date": "2027-01-01T19:29:55+08:00",
+      "url": "https://x.com/HMH_Record/status/2138960909246874093",
+      "official": false,
+      "verified": true,
+      "collectionMethod": "Automatic",
+      "videos": [],
+      "dateExact": false
+    },
+    {
+      "id": "c3f26fdd210a671e374a",
+      "platform": "X",
+      "source": "Hou Minghao X Updates",
+      "author": "@JunPOPbase",
+      "title": "\"As Wen Junhui said 'it's more like a form of self-comfort; life is bound to have its regrets.'\" HOU MINGHAO x WEN JUNHUI ON CRUSH OF MUSIC #HouMingh…",
+      "excerpt": "\"As Wen Junhui said 'it's more like a form of self-comfort; life is bound to have its regrets.'\" HOU MINGHAO x WEN JUNHUI ON CRUSH OF MUSIC #HouMinghaoxWenJunhui #我已经习惯了 #JUN #文俊辉",
+      "images": [
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/c37421eb591e4d22667e0d7e.jpg"
+      ],
+      "category": "X Update",
+      "date": "2027-01-01T19:28:47+08:00",
+      "url": "https://x.com/JunPOPbase/status/2138960625498050709",
+      "official": false,
+      "verified": true,
+      "collectionMethod": "Automatic",
+      "videos": [],
+      "dateExact": false
+    },
+    {
+      "id": "ff7b345bba9f24f6e0af",
+      "platform": "X",
+      "source": "Hou Minghao X Updates",
+      "author": "@kbgmedia",
+      "title": "Hou Minghao & #JUN from #SEVENTEEN performed ''I've Gotten Used To It'' at Crush Of Music",
+      "excerpt": "Hou Minghao & #JUN from #SEVENTEEN performed ''I've Gotten Used To It'' at Crush Of Music",
+      "images": [],
+      "category": "X Update",
+      "date": "2027-01-01T19:18:36+08:00",
+      "url": "https://x.com/kbgmedia/status/2138958063172456469",
+      "official": false,
+      "verified": true,
+      "collectionMethod": "Automatic",
+      "videos": [],
+      "dateExact": false
+    },
+    {
+      "id": "7646f3e8577215c7c540",
+      "platform": "X",
+      "source": "Hou Minghao X Updates",
+      "author": "@boygrouppopbase",
+      "title": "Hou Minghao & #JUN from #SEVENTEEN performed ''I've Gotten Used To It'' at Crush Of Music",
+      "excerpt": "Hou Minghao & #JUN from #SEVENTEEN performed ''I've Gotten Used To It'' at Crush Of Music",
+      "images": [],
+      "category": "X Update",
+      "date": "2027-01-01T19:18:01+08:00",
+      "url": "https://x.com/boygrouppopbase/status/2138957916040466539",
+      "official": false,
+      "verified": true,
+      "collectionMethod": "Automatic",
+      "videos": [],
+      "dateExact": false
+    },
+    {
+      "id": "da149f4599f28ae89720",
+      "platform": "X",
+      "source": "Hou Minghao X Updates",
+      "author": "@moontomeetyou",
+      "title": "JUN x Hou Minghao - “I’ve gotten used to it (我已经习惯了)” collab stage HOU MINGHAO x WEN JUNHUI ON CRUSH OF MUSIC #HouMinghaoxWenJunhui #我已经习惯了 #JUN #文俊辉",
+      "excerpt": "JUN x Hou Minghao - “I’ve gotten used to it (我已经习惯了)” collab stage HOU MINGHAO x WEN JUNHUI ON CRUSH OF MUSIC #HouMinghaoxWenJunhui #我已经习惯了 #JUN #文俊辉",
+      "images": [],
+      "category": "X Update",
+      "date": "2027-01-01T19:10:44+08:00",
+      "url": "https://x.com/moontomeetyou/status/2138956083943350438",
+      "official": false,
+      "verified": true,
+      "collectionMethod": "Automatic",
+      "videos": [],
+      "dateExact": false
+    },
+    {
+      "id": "e0eb25234b97b4f34a97",
+      "platform": "X",
+      "source": "Hou Minghao X Updates",
+      "author": "@HouMinghaobase",
+      "title": "01.01.2027 | Jiangsu TV NYE Rehearsal That cat beanie… and Minghao being so effortlessly cat-coded! Too cute, I can’t! #HouMinghao #侯明昊 #Kiwis #Jiang…",
+      "excerpt": "01.01.2027 | Jiangsu TV NYE Rehearsal That cat beanie… and Minghao being so effortlessly cat-coded! Too cute, I can’t! #HouMinghao #侯明昊 #Kiwis #JiangsuTVNYE #27NYEwithHouMinghao",
+      "images": [],
+      "category": "X Update",
+      "date": "2027-01-01T19:05:26+08:00",
+      "url": "https://x.com/HouMinghaobase/status/2138954746438603040",
+      "official": false,
+      "verified": true,
+      "collectionMethod": "Automatic",
+      "videos": [],
+      "dateExact": false
+    },
+    {
+      "id": "344dd79fdbab016f889c",
+      "platform": "X",
+      "source": "Hou Minghao X Updates",
+      "author": "@JunPOPbase",
+      "title": "Drop the tags to celebrate the joint stage of our boys on Crush of music!! HOU MINGHAO x WEN JUNHUI ON CRUSH OF MUSIC #HouMinghaoxWenJunhui #我已经习惯了 #…",
+      "excerpt": "Drop the tags to celebrate the joint stage of our boys on Crush of music!! HOU MINGHAO x WEN JUNHUI ON CRUSH OF MUSIC #HouMinghaoxWenJunhui #我已经习惯了 #JUN #文俊辉",
+      "images": [
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/48a88ded8d27e5346a7bc5d4.jpg"
+      ],
+      "category": "X Update",
+      "date": "2027-01-01T19:00:45+08:00",
+      "url": "https://x.com/JunPOPbase/status/2138953569562996834",
+      "official": false,
+      "verified": true,
+      "collectionMethod": "Automatic",
+      "videos": [],
+      "dateExact": false
+    },
+    {
+      "id": "ff8a41c94e1ed07b35fe",
+      "platform": "X",
+      "source": "Hou Minghao X Updates",
+      "author": "@WorldwideCarats",
+      "title": "[TRENDS] What better way to welcome the new year than with another exciting stage from #JUN! Starting 2027 on a high note, Junhui and Hou Minghao are…",
+      "excerpt": "[TRENDS] What better way to welcome the new year than with another exciting stage from #JUN! Starting 2027 on a high note, Junhui and Hou Minghao are coming together once again for a special collaboration on Crush of Music. It's our first chance to see JUN performing on stage",
+      "images": [
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/c17c27e401bcb7330ba43b51.jpg"
+      ],
+      "category": "X Update",
+      "date": "2027-01-01T19:00:06+08:00",
+      "url": "https://x.com/WorldwideCarats/status/2138953404101873810",
+      "official": false,
+      "verified": true,
+      "collectionMethod": "Automatic",
+      "videos": [],
+      "dateExact": false
+    },
     {
       "id": "9317692430856f51bcb3",
       "platform": "X",
@@ -927,11 +1718,12 @@
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/f72bd61a892ffdc91628964f.jpg",
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/f25a37ee0d4ebe780be8ec33.jpg",
         "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/8dbca55ba965c74837d90553.jpg",
-        "https://pbs.twimg.com/media/Ha8LRswaAAAx3Zh?format=jpg&name=large",
-        "https://pbs.twimg.com/media/Ha8LRsua4AECaeL?format=jpg&name=large",
-        "https://pbs.twimg.com/media/Ha8LRsrasAEYkvi?format=jpg&name=large",
-        "https://pbs.twimg.com/media/Ha8LRsuagAAWQpJ?format=jpg&name=large",
-        "https://pbs.twimg.com/media/Ha8LRs2aoAA366e?format=jpg&name=large"
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/5031f645be5f970199ad5b12.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/b05b39e1ad58c4cf75584338.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/e214eeb410f03abc39d6a2a5.jpg",
+        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/fc27af671d7bebe93d057486.jpg",
+        "https://pbs.twimg.com/media/Ha8LRs2aoAA366e?format=jpg&name=large",
+        "https://pbs.twimg.com/media/Ha8LRsubMAAFY61?format=jpg&name=large"
       ],
       "category": "X Update",
       "date": "2027-01-01T18:09:50+08:00",
@@ -12295,709 +13087,6 @@
       "collectionMethod": "Automatic",
       "videos": [],
       "dateExact": false
-    },
-    {
-      "id": "22e71a1d690c28137b6c",
-      "platform": "Weibo",
-      "source": "Weibo @麦穗视频",
-      "title": "【投票：投票：近期开机/官宣/拍摄中的新剧，你最期待的是?】 (以实际官宣为准)《不只是结婚而已》 @小林是李昀锐 @李一桐Happy 《朝玉阶》 @白鹿my @陈哲远- 《不见英雄花不开》 @成毅 《轨迹》 @王丽坤 @赵柯淳 《苏喆传…",
-      "excerpt": "【投票：投票：近期开机/官宣/拍摄中的新剧，你最期待的是?】 (以实际官宣为准)《不只是结婚而已》 @小林是李昀锐 @李一桐Happy 《朝玉阶》 @白鹿my @陈哲远- 《不见英雄花不开》 @成毅 《轨迹》 @王丽坤 @赵柯淳 《苏喆传》 @曾舜晞 @刘些宁 《观鹤纪》 @侯明昊 @卢昱晓 《亲吻的敌人》 网页链接",
-      "images": [],
-      "videos": [],
-      "category": "Official",
-      "sourceCategory": "Verified Brand",
-      "date": "2026-12-26T19:03:30+08:00",
-      "dateExact": true,
-      "dateSource": "detail",
-      "url": "https://m.weibo.cn/status/5380451272755947",
-      "official": false,
-      "verified": true,
-      "sourceUid": "5449334139",
-      "collectionMethod": "Weibo API",
-      "titleOriginal": "【投票：投票：近期开机/官宣/拍摄中的新剧，你最期待的是?】 (以实际官宣为准)《不只是结婚而已》 @小林是李昀锐 @李一桐Happy 《朝玉阶》 @白鹿my @陈哲远- 《不见英雄花不开》 @成毅 《轨迹》 @王丽坤 @赵柯淳 《苏喆传…",
-      "excerptOriginal": "【投票：投票：近期开机/官宣/拍摄中的新剧，你最期待的是?】 (以实际官宣为准)《不只是结婚而已》 @小林是李昀锐 @李一桐Happy 《朝玉阶》 @白鹿my @陈哲远- 《不见英雄花不开》 @成毅 《轨迹》 @王丽坤 @赵柯淳 《苏喆传》 @曾舜晞 @刘些宁 《观鹤纪》 @侯明昊 @卢昱晓 《亲吻的敌人》 网页链接",
-      "titleEnglish": "[Poll: Poll: Which of the new dramas that have recently started filming/been officially announced/are currently in production are you most looking forward to?] (Subject to actual official announcement) \"It's Not Just About Marriage\" @Xiaolin is Li Yunrui @Li Yitong Happy \"Chaoyu Jie\" @Bai Lu my @Chen Zheyuan- \"The Flowers Won't Bloom Without the Hero\" @Cheng Yi \"Trajectory\" @Wang Li Kun @Zhao Kechun \"The Biography of Su Zhe...",
-      "excerptEnglish": "[Vote: Vote: Which of the new dramas that have recently started filming/been officially announced/are currently in production are you most looking forward to?] (Subject to actual official announcements) \"It's Not Just About Marriage\" @Xiaolin is Li Yunrui @Li Yitong Happy \"Chao Yujie\" @Bai Lu my @Chen Zheyuan- \"The Flowers Won't Bloom Without the Hero\" @Cheng Yi \"Trajectory\" @Wang Liqun @Zhao Kechun \"The Biography of Su Zhe\" @Zeng Shunxi @Liu Xiening \"The Chronicles of Crane Watching\" @Hou Minghao @Lu Yuxiao \"Kissing the Enemy\" Web link"
-    },
-    {
-      "id": "52fd744272fd73dffb23",
-      "platform": "Weibo",
-      "source": "Weibo @掌上温岭",
-      "title": "白鹿 【 #白鹿演我周六上班# #白鹿上演踉跄闪身步# 】 @白鹿my 周六上班状态belike！戴着兔耳朵帽，敷着面膜，上演一个酿跄闪身步。活脱脱一个没睡醒迷糊状态，还不忘出来跟大家打招呼，好可爱！工作时认真专注，此前与侯明昊录制央视跨…",
-      "excerpt": "白鹿 【 #白鹿演我周六上班# #白鹿上演踉跄闪身步# 】 @白鹿my 周六上班状态belike！戴着兔耳朵帽，敷着面膜，上演一个酿跄闪身步。活脱脱一个没睡醒迷糊状态，还不忘出来跟大家打招呼，好可爱！工作时认真专注，此前与侯明昊录制央视跨晚，全开麦演唱，美貌与实力并存。期待舞台！ 中国蓝新闻的微博视频",
-      "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/70f555aad0283bd1252a2b5b.jpg"
-      ],
-      "videos": [
-        {
-          "id": "dfd843a60fe6c02053577afb",
-          "kind": "video",
-          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/70f555aad0283bd1252a2b5b.jpg",
-          "duration": 6.57,
-          "url": "https://cdn.jsdelivr.net/gh/reikableu/hou-minghao-updates@main/media/dfd843a60fe6c02053577afb.mp4"
-        }
-      ],
-      "category": "Video",
-      "sourceCategory": "Verified Brand",
-      "date": "2026-12-26T18:40:42+08:00",
-      "dateExact": true,
-      "dateSource": "detail",
-      "url": "https://m.weibo.cn/status/5380445535734113",
-      "official": false,
-      "verified": true,
-      "sourceUid": "1497418417",
-      "collectionMethod": "Weibo API",
-      "titleOriginal": "白鹿 【 #白鹿演我周六上班# #白鹿上演踉跄闪身步# 】 @白鹿my 周六上班状态belike！戴着兔耳朵帽，敷着面膜，上演一个酿跄闪身步。活脱脱一个没睡醒迷糊状态，还不忘出来跟大家打招呼，好可爱！工作时认真专注，此前与侯明昊录制央视跨…",
-      "excerptOriginal": "白鹿 【 #白鹿演我周六上班# #白鹿上演踉跄闪身步# 】 @白鹿my 周六上班状态belike！戴着兔耳朵帽，敷着面膜，上演一个酿跄闪身步。活脱脱一个没睡醒迷糊状态，还不忘出来跟大家打招呼，好可爱！工作时认真专注，此前与侯明昊录制央视跨晚，全开麦演唱，美貌与实力并存。期待舞台！ 中国蓝新闻的微博视频",
-      "titleEnglish": "Bai Lu [Bai Lu acts out my Saturday at work. Bai Lu performs a staggering, dodging step] @Bai Lu my Saturday at work be like! Wearing a bunny ear hat and a face mask, she performs a staggering dodge step. She's clearly still half-asleep and groggy, but she still remembers to come out and say hi to everyone. How cute! She is diligent and focused when working. Previously, she recorded the CCTV New Year's Gala with Hou Minghao...",
-      "excerptEnglish": "Bai Lu [Bai Lu acts out my Saturday at work. Bai Lu performs a staggering, dodging step] @Bai Lu my Saturday at work be like! Wearing a bunny-eared hat and a face mask, she performs a staggering dodge step. She's clearly still half-asleep and groggy, but she still remembers to come out and say hello to everyone. How cute! She is diligent and focused when working. Previously, she recorded CCTV's New Year's Eve Gala with Hou Minghao, performing live with the microphone on. She is both beautiful and talented. Looking forward to the performance! Weibo video from China Blue News"
-    },
-    {
-      "id": "95d409e35a127a156262",
-      "platform": "Weibo",
-      "source": "Weibo @爱奇艺",
-      "title": "#音乐缘计划# @薛之谦 @容祖儿 @卡布叻_周深 @摩登兄弟刘宇宁 @黄子弘凡_Lars @侯明昊 @文俊辉 @王铮亮 @王栎鑫 @希林娜依高 全员为何见面先“抡锤”？抢歌现场，有人诚意拉满，有人全力爆灯，曲目最终归属静待揭晓 下周五晚…",
-      "excerpt": "#音乐缘计划# @薛之谦 @容祖儿 @卡布叻_周深 @摩登兄弟刘宇宁 @黄子弘凡_Lars @侯明昊 @文俊辉 @王铮亮 @王栎鑫 @希林娜依高 全员为何见面先“抡锤”？抢歌现场，有人诚意拉满，有人全力爆灯，曲目最终归属静待揭晓 下周五晚 @爱奇艺 更多全新原创旋律即将唱响~ #小奇今日推荐# 音乐缘计划的微博视频",
-      "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/af74d2620f4f6fc28da855cd.jpg"
-      ],
-      "videos": [
-        {
-          "id": "2f02635a80189bec84554a12",
-          "kind": "video",
-          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/af74d2620f4f6fc28da855cd.jpg",
-          "duration": 47.229,
-          "url": "https://cdn.jsdelivr.net/gh/reikableu/hou-minghao-updates@main/media/2f02635a80189bec84554a12.mp4"
-        }
-      ],
-      "category": "Music",
-      "sourceCategory": "Verified Brand",
-      "date": "2026-12-26T18:28:00+08:00",
-      "dateExact": true,
-      "dateSource": "detail",
-      "url": "https://m.weibo.cn/status/5380442338886824",
-      "official": false,
-      "verified": true,
-      "sourceUid": "1731986465",
-      "collectionMethod": "Weibo API",
-      "titleOriginal": "#音乐缘计划# @薛之谦 @容祖儿 @卡布叻_周深 @摩登兄弟刘宇宁 @黄子弘凡_Lars @侯明昊 @文俊辉 @王铮亮 @王栎鑫 @希林娜依高 全员为何见面先“抡锤”？抢歌现场，有人诚意拉满，有人全力爆灯，曲目最终归属静待揭晓 下周五晚…",
-      "excerptOriginal": "#音乐缘计划# @薛之谦 @容祖儿 @卡布叻_周深 @摩登兄弟刘宇宁 @黄子弘凡_Lars @侯明昊 @文俊辉 @王铮亮 @王栎鑫 @希林娜依高 全员为何见面先“抡锤”？抢歌现场，有人诚意拉满，有人全力爆灯，曲目最终归属静待揭晓 下周五晚 @爱奇艺 更多全新原创旋律即将唱响~ #小奇今日推荐# 音乐缘计划的微博视频",
-      "titleEnglish": "Music Destiny Project @Joker Xue @Joey Yung @Kabula_Chou Shen @Modern Brothers Liu Yuning @Huang Zihongfan_Lars @Hou Minghao @Junhui Wen @Wang Zhengliang @Wang Lixin @Xilin Nayga Why do all the members \"swing hammers\" when they first meet? At the song selection event, some showed their utmost sincerity, while others went all out to light up the stage. The final choice of songs will be revealed next Friday night...",
-      "excerptEnglish": "Music Connection Project @Joker Xue @Joey Yung @Kabula_Chou Shen @Modern Brothers Liu Yuning @Huang Zihongfan_Lars @Hou Minghao @Junhui Wen @Wang Zhengliang @Wang Yuxin @Xilin Nayga Why do all the members \"swing hammers\" when they meet? At the song selection event, some showed their utmost sincerity, while others went all out to light up the stage. The final choice of songs remains to be revealed. Next Friday night, on @iQIYI, more brand-new original tunes will be performed~ Today's recommendation from Xiaoqi: Weibo video of the \"Music Connection\" project."
-    },
-    {
-      "id": "edf897e74142a8921642",
-      "platform": "Weibo",
-      "source": "Weibo @北京青年报",
-      "title": "【 #跨年晚会你最期待谁# ？】跨年晚会阵容持续更新中！ @田曦薇 @曾沛慈 @卡布叻_周深 @侯明昊 @摩登兄弟刘宇宁 @MIC檀健次JC-T @刘宇Yu_ @任嘉伦Allen @张凌赫z 你打算蹲蹲谁的舞台？ #一起迎接2027# （…",
-      "excerpt": "【 #跨年晚会你最期待谁# ？】跨年晚会阵容持续更新中！ @田曦薇 @曾沛慈 @卡布叻_周深 @侯明昊 @摩登兄弟刘宇宁 @MIC檀健次JC-T @刘宇Yu_ @任嘉伦Allen @张凌赫z 你打算蹲蹲谁的舞台？ #一起迎接2027# （中新文娱）",
-      "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/9b1b79d0afbd451af38c1ade.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/e10a18c177650b6bc49cc37b.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/fb1f574188c0b80689588824.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/eb62e5a7642f4d5db759295c.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/b533b3dcf1ad5959f83ea9e9.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/07cc81dc2d28ed52eb1cb4cc.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/e5e274f849ae994e2f6f8667.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/f2cf1c737b9dac3d3f9c72c5.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/5f489b8b5e093697ff9532c6.jpg"
-      ],
-      "videos": [],
-      "category": "Official",
-      "sourceCategory": "Verified Brand",
-      "date": "2026-12-26T18:00:43+08:00",
-      "dateExact": true,
-      "dateSource": "detail",
-      "url": "https://m.weibo.cn/status/5380435472286316",
-      "official": false,
-      "verified": true,
-      "sourceUid": "1749990115",
-      "collectionMethod": "Weibo API",
-      "titleOriginal": "【 #跨年晚会你最期待谁# ？】跨年晚会阵容持续更新中！ @田曦薇 @曾沛慈 @卡布叻_周深 @侯明昊 @摩登兄弟刘宇宁 @MIC檀健次JC-T @刘宇Yu_ @任嘉伦Allen @张凌赫z 你打算蹲蹲谁的舞台？ #一起迎接2027# （…",
-      "excerptOriginal": "【 #跨年晚会你最期待谁# ？】跨年晚会阵容持续更新中！ @田曦薇 @曾沛慈 @卡布叻_周深 @侯明昊 @摩登兄弟刘宇宁 @MIC檀健次JC-T @刘宇Yu_ @任嘉伦Allen @张凌赫z 你打算蹲蹲谁的舞台？ #一起迎接2027# （中新文娱）",
-      "titleEnglish": "[Who are you most looking forward to seeing at the New Year's Eve Gala?] The New Year's Eve Gala lineup is constantly being updated! @Tianxiwei @Tseng Pei-Tzu @Kabula_Zhou Shen @Hou Minghao @Modern Brothers Liu Yuning @MIC Tan Jianci JC-T @Liu YuYu_ @Ren Jialun Allen @Zhang Linghe Z Whose performance are you looking forward to? Let's welcome 2027 together (...",
-      "excerptEnglish": "[Who are you most looking forward to seeing at the New Year's Eve Gala?] The lineup for the New Year's Eve Gala is constantly being updated! @Tianxiwei @Tseng Pei-Tzu @Kabula_Zhou Shen @Hou Minghao @Modern Brothers Liu Yuning @MIC Tan Jianci JC-T @Liu YuYu_ @Ren Jialun Allen @Zhang Linghe Z Whose performance are you looking forward to? Let's welcome 2027 together (China News Entertainment)"
-    },
-    {
-      "id": "31451aac4d693cecf2af",
-      "platform": "X",
-      "source": "Hou Minghao X Updates",
-      "author": "@HMH_Record",
-      "title": "Shi Hui Make Up Vlog | Hou Minghao 'Belongs To Us' Concert Tour 261225 | \"侍慧 (Shi Hui)\" Weibo Update #HouMinghao #후명호 #侯明昊 #HouMinghaoBelongsToUs2026",
-      "excerpt": "Shi Hui Make Up Vlog | Hou Minghao 'Belongs To Us' Concert Tour 261225 | \"侍慧 (Shi Hui)\" Weibo Update #HouMinghao #후명호 #侯明昊 #HouMinghaoBelongsToUs2026",
-      "images": [],
-      "category": "X Update",
-      "date": "2026-12-26T17:23:21+08:00",
-      "url": "https://x.com/HMH_Record/status/2136754732383310158",
-      "official": false,
-      "verified": true,
-      "collectionMethod": "Automatic",
-      "videos": [],
-      "dateExact": false
-    },
-    {
-      "id": "ecd06ec19c6aabc8852e",
-      "platform": "X",
-      "source": "Hou Minghao X Updates",
-      "author": "@HMH_Record",
-      "title": "Shi Hui Make Up Vlog | Hou Minghao 'Belongs To Us' Beijing Stop 261205 | \"侍慧 (Shi Hui)\" Weibo Update #HouMinghao #후명호 #侯明昊 #HouMinghaoBelongsToUs2026",
-      "excerpt": "Shi Hui Make Up Vlog | Hou Minghao 'Belongs To Us' Beijing Stop 261205 | \"侍慧 (Shi Hui)\" Weibo Update #HouMinghao #후명호 #侯明昊 #HouMinghaoBelongsToUs2026",
-      "images": [],
-      "category": "X Update",
-      "date": "2026-12-26T17:14:28+08:00",
-      "url": "https://x.com/HMH_Record/status/2136752493753401803",
-      "official": false,
-      "verified": true,
-      "collectionMethod": "Automatic",
-      "videos": [],
-      "dateExact": false
-    },
-    {
-      "id": "d13955b809da4290af96",
-      "platform": "X",
-      "source": "Hou Minghao X Updates",
-      "author": "@HouMinghaobase",
-      "title": "Calling him Hou Hou is just so cute",
-      "excerpt": "Calling him Hou Hou is just so cute",
-      "images": [],
-      "category": "X Update",
-      "date": "2026-12-26T16:12:20+08:00",
-      "url": "https://x.com/HouMinghaobase/status/2136736860584173693",
-      "official": false,
-      "verified": true,
-      "collectionMethod": "Automatic",
-      "videos": [],
-      "dateExact": false
-    },
-    {
-      "id": "4a4967850b5a8ddf1b9f",
-      "platform": "Weibo",
-      "source": "Weibo @江苏卫视",
-      "title": "#音乐缘计划# 第三季EP09预告来袭， @薛之谦 @容祖儿 @卡布叻_周深 @摩登兄弟刘宇宁 @黄子弘凡_Lars @侯明昊 @文俊辉 @王铮亮 @王栎鑫 @希林娜依高 全员为何见面先“抡锤”？抢歌现场，有人诚意拉满，有人全力爆灯，曲目…",
-      "excerpt": "#音乐缘计划# 第三季EP09预告来袭， @薛之谦 @容祖儿 @卡布叻_周深 @摩登兄弟刘宇宁 @黄子弘凡_Lars @侯明昊 @文俊辉 @王铮亮 @王栎鑫 @希林娜依高 全员为何见面先“抡锤”？抢歌现场，有人诚意拉满，有人全力爆灯，曲目最终归属静待揭晓，全新原创旋律即将唱响。更多精彩，下周五晚20:00锁定爱奇艺、ai荔枝，21:00江苏卫视！ #音乐缘计划3# 音乐缘计划的微博视频",
-      "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/af74d2620f4f6fc28da855cd.jpg"
-      ],
-      "videos": [
-        {
-          "id": "2f02635a80189bec84554a12",
-          "kind": "video",
-          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/af74d2620f4f6fc28da855cd.jpg",
-          "duration": 47.229,
-          "url": "https://cdn.jsdelivr.net/gh/reikableu/hou-minghao-updates@main/media/2f02635a80189bec84554a12.mp4"
-        }
-      ],
-      "category": "Music",
-      "sourceCategory": "Verified Brand",
-      "date": "2026-12-26T16:05:01+08:00",
-      "dateExact": true,
-      "dateSource": "detail",
-      "url": "https://m.weibo.cn/status/5380406356480033",
-      "official": false,
-      "verified": true,
-      "sourceUid": "1575527140",
-      "collectionMethod": "Weibo API",
-      "titleOriginal": "#音乐缘计划# 第三季EP09预告来袭， @薛之谦 @容祖儿 @卡布叻_周深 @摩登兄弟刘宇宁 @黄子弘凡_Lars @侯明昊 @文俊辉 @王铮亮 @王栎鑫 @希林娜依高 全员为何见面先“抡锤”？抢歌现场，有人诚意拉满，有人全力爆灯，曲目…",
-      "excerptOriginal": "#音乐缘计划# 第三季EP09预告来袭， @薛之谦 @容祖儿 @卡布叻_周深 @摩登兄弟刘宇宁 @黄子弘凡_Lars @侯明昊 @文俊辉 @王铮亮 @王栎鑫 @希林娜依高 全员为何见面先“抡锤”？抢歌现场，有人诚意拉满，有人全力爆灯，曲目最终归属静待揭晓，全新原创旋律即将唱响。更多精彩，下周五晚20:00锁定爱奇艺、ai荔枝，21:00江苏卫视！ #音乐缘计划3# 音乐缘计划的微博视频",
-      "titleEnglish": "The trailer for Episode 9 of Season 3 of \"Music Connection\" is here. @Joker Xue @Joey Yung @Kabula_Chow Shen @Modern Brothers Liu Yuning @Huang Zihongfan_Lars @Hou Minghao @Junhui Wen @Wang Zhenliang @Wang Lixin @Hilinginaiga Why do all the members \"swing hammers\" when they first meet? At the song selection, some are full of sincerity, while others are going all out to light up the stage. The songs...",
-      "excerptEnglish": "The trailer for Episode 9 of Season 3 of \"Music Connection\" is here. @Joker Xue @Joey Yung @Chou Shen @Liu Yuning @Lars @Hou Minghao @Junhui Wen @Wang Zhenliang @Wang Lixin @Xilin Nayga Why do all the contestants \"swing hammers\" when they first meet? During the song selection, some contestants showed their utmost sincerity, while others went all out to impress. The final allocation of the songs remains to be revealed, and a brand-new original melody is about to be performed. For more exciting content, tune in to iQiyi and aiLIZHI next Friday at 8:00 PM, and Jiangsu TV at 9:00 PM! The Music Connection Project 3 The Music Connection Project's Weibo video"
-    },
-    {
-      "id": "cc579880925a04cd71f3",
-      "platform": "X",
-      "source": "Hou Minghao X Updates",
-      "author": "@HouMinghaobase",
-      "title": "Miss you",
-      "excerpt": "Miss you",
-      "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/89320466c2c4d9421aea0344.jpg"
-      ],
-      "category": "X Update",
-      "date": "2026-12-26T16:02:36+08:00",
-      "url": "https://x.com/HouMinghaobase/status/2136734409210708096",
-      "official": false,
-      "verified": true,
-      "collectionMethod": "Automatic",
-      "videos": [],
-      "dateExact": false
-    },
-    {
-      "id": "9cf19235b65cb03e80c5",
-      "platform": "Weibo",
-      "source": "Weibo @半岛晨报",
-      "title": "江苏卫视跨年又官宣一批新阵容，目前已知阵容中，你期待谁的舞台？ 李宇春、王俊凯、周深、刘宇宁、侯明昊、黄子弘凡、徐明浩、薛之谦、魏晨、单依纯、张碧晨、喻言等。 李宇春 王俊凯 周深 #刘宇宁# #侯明昊# #黄子弘凡# 徐明浩 薛之谦 魏…",
-      "excerpt": "江苏卫视跨年又官宣一批新阵容，目前已知阵容中，你期待谁的舞台？ 李宇春、王俊凯、周深、刘宇宁、侯明昊、黄子弘凡、徐明浩、薛之谦、魏晨、单依纯、张碧晨、喻言等。 李宇春 王俊凯 周深 #刘宇宁# #侯明昊# #黄子弘凡# 徐明浩 薛之谦 魏晨 单依纯 张碧晨 喻言 网页链接",
-      "images": [],
-      "videos": [],
-      "category": "Official",
-      "sourceCategory": "Verified Brand",
-      "date": "2026-12-26T15:30:16+08:00",
-      "dateExact": true,
-      "dateSource": "detail",
-      "url": "https://m.weibo.cn/status/5380397611091192",
-      "official": false,
-      "verified": true,
-      "sourceUid": "1043320390",
-      "collectionMethod": "Weibo API",
-      "titleOriginal": "江苏卫视跨年又官宣一批新阵容，目前已知阵容中，你期待谁的舞台？ 李宇春、王俊凯、周深、刘宇宁、侯明昊、黄子弘凡、徐明浩、薛之谦、魏晨、单依纯、张碧晨、喻言等。 李宇春 王俊凯 周深 #刘宇宁# #侯明昊# #黄子弘凡# 徐明浩 薛之谦 魏…",
-      "excerptOriginal": "江苏卫视跨年又官宣一批新阵容，目前已知阵容中，你期待谁的舞台？ 李宇春、王俊凯、周深、刘宇宁、侯明昊、黄子弘凡、徐明浩、薛之谦、魏晨、单依纯、张碧晨、喻言等。 李宇春 王俊凯 周深 #刘宇宁# #侯明昊# #黄子弘凡# 徐明浩 薛之谦 魏晨 单依纯 张碧晨 喻言 网页链接",
-      "titleEnglish": "Jiangsu TV has officially announced another new lineup for its New Year's Eve gala. Among the currently known lineup, whose performance are you looking forward to? Li Yuchun, Wang Junkai, Zhou Shen, Liu Yuning, Hou Minghao, Huang Zihongfan, Xu Minghao, Xue Zhiqian, Wei Chen, Dan Yichun, Zhang Bichen, Yu Yan, and others. Li Yuchun, Wang Junkai, Zhou Shen, Liu Yuning, Hou Minghao, Huang Zihongfan, Xu Minghao, Xue Zhiqian, Wei...",
-      "excerptEnglish": "Jiangsu TV has officially announced another new lineup for its New Year's Eve Gala. Among the currently known lineup, whose performance are you looking forward to? Li Yuchun, Wang Junkai, Zhou Shen, Liu Yuning, Hou Minghao, Huang Zihongfan, Xu Minghao, Xue Zhiqian, Wei Chen, Dan Yichun, Zhang Bichen, Yu Yan, and others. Li Yuchun, Wang Junkai, Zhou Shen, Liu Yuning, Hou Minghao, Huang Zihongfan, Xu Minghao, Xue Zhiqian, Wei Chen, Dan Yichun, Zhang Bichen, Yu Yan. Web link"
-    },
-    {
-      "id": "5369df2fde4c83e6c8d6",
-      "platform": "X",
-      "source": "Hou Minghao X Updates",
-      "author": "@iQIYI_japan",
-      "title": "12月31日までクリスマスセール中 三人集結、運命を打ち破れ！ 『#碧血蝉（原題）』お楽しみに APP: https:// s.iq.com/iQIYISNSJP 予約: https:// jp.iqy.one/Immortalis #iQIYI #immortalis #iQIYIOrigina…",
-      "excerpt": "12月31日までクリスマスセール中 三人集結、運命を打ち破れ！ 『#碧血蝉（原題）』お楽しみに APP: https:// s.iq.com/iQIYISNSJP 予約: https:// jp.iqy.one/Immortalis #iQIYI #immortalis #iQIYIOriginal #碧血蝉 #Immortalis #张文昕 #侯明昊 #徐振轩（按姓氏笔画排序） #ZhangWenxin #HouMinghao",
-      "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/a0d4d04a5ebf691b646dcddb.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/97376b7d02715557df97ab73.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/9dfa06611e7030d1e7d92cfc.jpg"
-      ],
-      "category": "X Update",
-      "date": "2026-12-26T14:00:00+08:00",
-      "url": "https://x.com/iQIYI_japan/status/2136703556376002585",
-      "official": false,
-      "verified": true,
-      "collectionMethod": "Automatic",
-      "videos": [],
-      "dateExact": false
-    },
-    {
-      "id": "b798e3ab22be9ee9e94f",
-      "platform": "X",
-      "source": "Hou Minghao X Updates",
-      "author": "@marshoum",
-      "title": "No but the skin is so good… I bet Lee Da would love doing this person’s makeup. Seriously, their face is glowing………",
-      "excerpt": "No but the skin is so good… I bet Lee Da would love doing this person’s makeup. Seriously, their face is glowing………",
-      "images": [],
-      "category": "X Update",
-      "date": "2026-12-26T13:57:55+08:00",
-      "url": "https://x.com/marshoum/status/2136703032842993666",
-      "official": false,
-      "verified": true,
-      "collectionMethod": "Automatic",
-      "videos": [],
-      "dateExact": false
-    },
-    {
-      "id": "530501cd28dc263fa7fe",
-      "platform": "Weibo",
-      "source": "Weibo @安徽视讯",
-      "title": "【 #侯明昊慢半拍安静又戳心# ❤️ #侯明昊嗓音里的细腻故事感# 】 @侯明昊 在《音乐缘计划3》中演唱《慢半拍》。（编辑：斥候） #侯明昊# 咬字松弛、尾音收得轻稳，动态克制里藏着细腻后劲，听完才发现，最动人的遗憾，往往是最安静的那一…",
-      "excerpt": "【 #侯明昊慢半拍安静又戳心# ❤️ #侯明昊嗓音里的细腻故事感# 】 @侯明昊 在《音乐缘计划3》中演唱《慢半拍》。（编辑：斥候） #侯明昊# 咬字松弛、尾音收得轻稳，动态克制里藏着细腻后劲，听完才发现，最动人的遗憾，往往是最安静的那一种。 侯明昊 荔枝新闻的微博视频",
-      "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/771ef2e8de38e7fca63902da.jpg"
-      ],
-      "videos": [
-        {
-          "id": "ab3ae32d6f7544313805c082",
-          "kind": "video",
-          "poster": "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/771ef2e8de38e7fca63902da.jpg",
-          "duration": 29.366,
-          "url": "https://cdn.jsdelivr.net/gh/reikableu/hou-minghao-updates@main/media/ab3ae32d6f7544313805c082.mp4"
-        }
-      ],
-      "category": "Music",
-      "sourceCategory": "Verified Brand",
-      "date": "2026-12-26T13:41:55+08:00",
-      "dateExact": true,
-      "dateSource": "detail",
-      "url": "https://m.weibo.cn/status/5380370344444584",
-      "official": false,
-      "verified": true,
-      "sourceUid": "2535760180",
-      "collectionMethod": "Weibo API",
-      "titleOriginal": "【 #侯明昊慢半拍安静又戳心# ❤️ #侯明昊嗓音里的细腻故事感# 】 @侯明昊 在《音乐缘计划3》中演唱《慢半拍》。（编辑：斥候） #侯明昊# 咬字松弛、尾音收得轻稳，动态克制里藏着细腻后劲，听完才发现，最动人的遗憾，往往是最安静的那一…",
-      "excerptOriginal": "【 #侯明昊慢半拍安静又戳心# ❤️ #侯明昊嗓音里的细腻故事感# 】 @侯明昊 在《音乐缘计划3》中演唱《慢半拍》。（编辑：斥候） #侯明昊# 咬字松弛、尾音收得轻稳，动态克制里藏着细腻后劲，听完才发现，最动人的遗憾，往往是最安静的那一种。 侯明昊 荔枝新闻的微博视频",
-      "titleEnglish": "[Hou Minghao's \"A Beat Behind\" is quiet and heartbreaking ❤️ The subtle storytelling in Hou Minghao's voice] @Hou Minghao performs \"A Beat Behind\" on \"Music Connection Project 3\". (Editor: Scout) Hou Minghao's articulation is relaxed, and his final notes are delivered with a light and steady touch. Within his restrained dynamics lies a subtle lingering power. Only after listening to the end do you realize that the most poignant regrets are often the quietest ones...",
-      "excerptEnglish": "[Hou Minghao's \"A Beat Behind\" is quiet and heartbreaking ❤️ The subtle storytelling in Hou Minghao's voice] @Hou Minghao performs \"A Beat Behind\" on \"Music Connection Project 3\". (Editor: Scout) Hou Minghao's articulation is relaxed, and his final notes are delivered with a gentle and steady touch. Within his restrained dynamics lies a subtle lingering power. Only after listening to the end do you realize that the most poignant regrets are often the quietest ones. Hou Minghao Weibo video from Lizhi News"
-    },
-    {
-      "id": "13cc80c083cb76821803",
-      "platform": "X",
-      "source": "Hou Minghao X Updates",
-      "author": "@kk_iiioo",
-      "title": "It hurts to say you're a fucking adorable monster ....",
-      "excerpt": "It hurts to say you're a fucking adorable monster ....",
-      "images": [],
-      "category": "X Update",
-      "date": "2026-12-26T13:11:43+08:00",
-      "url": "https://x.com/kk_iiioo/status/2136691405347291625",
-      "official": false,
-      "verified": true,
-      "collectionMethod": "Automatic",
-      "videos": [],
-      "dateExact": false
-    },
-    {
-      "id": "6136885eaf76f7abbd36",
-      "platform": "X",
-      "source": "Hou Minghao X Updates",
-      "author": "@HouMinghaobase",
-      "title": ":3",
-      "excerpt": ":3",
-      "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/391b91768db5cb048fadc47d.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/9639b2978dd48b41beafae1e.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/89780faafb3e01c2140b54d5.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/7aeae82c92ed14cb64c98190.jpg"
-      ],
-      "category": "X Update",
-      "date": "2026-12-26T13:11:02+08:00",
-      "url": "https://x.com/HouMinghaobase/status/2136691231765991700",
-      "official": false,
-      "verified": true,
-      "collectionMethod": "Automatic",
-      "videos": [],
-      "dateExact": false
-    },
-    {
-      "id": "49b1fc04a1db109f47e2",
-      "platform": "X",
-      "source": "Hou Minghao X Updates",
-      "author": "@HouMinghaobase",
-      "title": "HAHA, he's not just getting a makeover, he's having a little singing practice at the same time!",
-      "excerpt": "HAHA, he's not just getting a makeover, he's having a little singing practice at the same time!",
-      "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/78caad19f4b2c6d41a231f00.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/7ecdbc2021091eed82bd18e6.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/e1501a5f4b94f6e1227a15ab.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/4c9f766dc90a27eefdfdecc1.jpg"
-      ],
-      "category": "X Update",
-      "date": "2026-12-26T13:03:25+08:00",
-      "url": "https://x.com/HouMinghaobase/status/2136689316051267637",
-      "official": false,
-      "verified": true,
-      "collectionMethod": "Automatic",
-      "videos": [],
-      "dateExact": false
-    },
-    {
-      "id": "bb3a309483cbd5649d3f",
-      "platform": "X",
-      "source": "Hou Minghao X Updates",
-      "author": "@HouMinghaobase",
-      "title": "THE LITTLE HAIR CLIPS!!! #HouMinghao #侯明昊",
-      "excerpt": "THE LITTLE HAIR CLIPS!!! #HouMinghao #侯明昊",
-      "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/4fd4744c4b494f1cfa4a4ee0.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/a81581ab126bdb0826d873bd.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/bb3b6b8f7147c44a85da6d96.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/5b6bd9ff049ee1920d75d430.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/443019140a279d02b820992a.jpg"
-      ],
-      "category": "X Update",
-      "date": "2026-12-26T13:02:13+08:00",
-      "url": "https://x.com/HouMinghaobase/status/2136689016611410226",
-      "official": false,
-      "verified": true,
-      "collectionMethod": "Automatic",
-      "videos": [],
-      "dateExact": false
-    },
-    {
-      "id": "0f750cf275c4f99f378f",
-      "platform": "X",
-      "source": "Hou Minghao X Updates",
-      "author": "@HouMinghaobase",
-      "title": "I’m cute, sorry!",
-      "excerpt": "I’m cute, sorry!",
-      "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/bcea2f3bc97928018ab458ea.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/c79ee51dfaa3789feb5e06db.jpg"
-      ],
-      "category": "X Update",
-      "date": "2026-12-26T13:01:06+08:00",
-      "url": "https://x.com/HouMinghaobase/status/2136688734737453550",
-      "official": false,
-      "verified": true,
-      "collectionMethod": "Automatic",
-      "videos": [],
-      "dateExact": false
-    },
-    {
-      "id": "89907a6702cf19ed6a9e",
-      "platform": "X",
-      "source": "Hou Minghao X Updates",
-      "author": "@HouMinghaobase",
-      "title": "HELP The first picture is giving us a little wild-haired blonde kitten #HouMinghao #侯明昊",
-      "excerpt": "HELP The first picture is giving us a little wild-haired blonde kitten #HouMinghao #侯明昊",
-      "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/069a3d3264532b9b9c63e655.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/c68e46077c0f5c4e0c9171f8.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/f994c005d27350cc02a66ac8.jpg"
-      ],
-      "category": "X Update",
-      "date": "2026-12-26T12:59:07+08:00",
-      "url": "https://x.com/HouMinghaobase/status/2136688234042376300",
-      "official": false,
-      "verified": true,
-      "collectionMethod": "Automatic",
-      "videos": [],
-      "dateExact": false
-    },
-    {
-      "id": "e3de8aac6f82f9e76afc",
-      "platform": "X",
-      "source": "Hou Minghao X Updates",
-      "author": "@HouMinghaobase",
-      "title": "FROM FLUFFY LITTLE BLONDE KITTEN TO A FRESHLY GROOMED BLACK CAT #HouMinghao",
-      "excerpt": "FROM FLUFFY LITTLE BLONDE KITTEN TO A FRESHLY GROOMED BLACK CAT #HouMinghao",
-      "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/dd58463d57395aa14023d821.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/f89871deb990ac8b315ba70b.jpg"
-      ],
-      "category": "X Update",
-      "date": "2026-12-26T12:57:12+08:00",
-      "url": "https://x.com/HouMinghaobase/status/2136687753215791198",
-      "official": false,
-      "verified": true,
-      "collectionMethod": "Automatic",
-      "videos": [],
-      "dateExact": false
-    },
-    {
-      "id": "3f87daddc8baaf4b9990",
-      "platform": "X",
-      "source": "Hou Minghao X Updates",
-      "author": "@1sing2__",
-      "title": "Alright, now it's time to update the WeChat emojis.",
-      "excerpt": "Alright, now it's time to update the WeChat emojis.",
-      "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/362bbde29170ee57bcb8c563.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/a69dabc62104d9841915e95a.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/c7062df854dc69dfd082d11a.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/66d51205c05c11fe712c2e8b.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/031e24a0384dbf8b6f4d8841.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/104adea5fe7f71b1a45d77b4.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/72e12b89e364a2dd288b392c.jpg"
-      ],
-      "category": "X Update",
-      "date": "2026-12-26T12:48:25+08:00",
-      "url": "https://x.com/1sing2__/status/2136685541840318666",
-      "official": false,
-      "verified": true,
-      "collectionMethod": "Automatic",
-      "videos": [],
-      "dateExact": false
-    },
-    {
-      "id": "ae2997b83b83118fea8b",
-      "platform": "Weibo",
-      "source": "Weibo @狐厂大拷问",
-      "title": "#2026年度最热门演唱会# 🦊的2026年终投票来啦！ 今年谁的演唱会舞台让你印象深刻，哪一场是你心目中的2026最热门、最喜爱的演唱会？ 肖战「出口·我们」巡回演唱会 王俊凯「当·潮汐漫溢」巡回演唱会 王源2026宇宙超级无敌大大狂欢…",
-      "excerpt": "#2026年度最热门演唱会# 🦊的2026年终投票来啦！ 今年谁的演唱会舞台让你印象深刻，哪一场是你心目中的2026最热门、最喜爱的演唱会？ 肖战「出口·我们」巡回演唱会 王俊凯「当·潮汐漫溢」巡回演唱会 王源2026宇宙超级无敌大大狂欢巡回演唱会 周深2026「深深的」巡回演唱会 周杰伦「嘉年华Ⅱ」世界巡回演唱会 薛之谦「万兽之王」巡回演唱会 汪苏泷「明日世界」世界巡回演唱会 蔡徐坤「THE DEADMAN」亚洲巡回演唱会 时代少年团「加冠礼」演唱会 侯明昊「属于我们的…」巡回演唱会 赵露思「Stay Romantic」演唱会 虞书欣「U&S心迹」巡回演唱会 网页链接",
-      "images": [],
-      "videos": [],
-      "category": "Event",
-      "sourceCategory": "Verified Brand",
-      "date": "2026-12-26T12:45:02+08:00",
-      "dateExact": true,
-      "dateSource": "detail",
-      "url": "https://m.weibo.cn/status/5380356028239869",
-      "official": false,
-      "verified": true,
-      "sourceUid": "6525010965",
-      "collectionMethod": "Weibo API",
-      "titleOriginal": "#2026年度最热门演唱会# 🦊的2026年终投票来啦！ 今年谁的演唱会舞台让你印象深刻，哪一场是你心目中的2026最热门、最喜爱的演唱会？ 肖战「出口·我们」巡回演唱会 王俊凯「当·潮汐漫溢」巡回演唱会 王源2026宇宙超级无敌大大狂欢…",
-      "excerptOriginal": "#2026年度最热门演唱会# 🦊的2026年终投票来啦！ 今年谁的演唱会舞台让你印象深刻，哪一场是你心目中的2026最热门、最喜爱的演唱会？ 肖战「出口·我们」巡回演唱会 王俊凯「当·潮汐漫溢」巡回演唱会 王源2026宇宙超级无敌大大狂欢巡回演唱会 周深2026「深深的」巡回演唱会 周杰伦「嘉年华Ⅱ」世界巡回演唱会 薛之谦「万兽之王」巡回演唱会 汪苏泷「明日世界」世界巡回演唱会 蔡徐坤「THE DEADMAN」亚洲巡回演唱会 时代少年团「加冠礼」演唱会 侯明昊「属于我们的…」巡回演唱会 赵露思「Stay Romantic」演唱会 虞书欣「U&S心迹」巡回演唱会 网页链接",
-      "titleEnglish": "The 2026 year-end poll for the most popular concert of 2026 🦊 is here! Whose concert stage left a lasting impression on you this year, and which concert do you consider the most popular and your favorite of 2026? Xiao Zhan's \"Exit • Us\" Concert Tour, Wang Junkai's \"When • The Tide Rises\" Concert Tour, Wang Yuan's 2026 Universe Super Duper Grand Celebration...",
-      "excerptEnglish": "The 2026 year-end poll for the most popular concert of 2026 🦊 is here! Whose concert stage left a lasting impression on you this year, and which concert do you consider the most popular and your favorite of 2026? Xiao Zhan \"Exit·We\" Tour Wang Junkai \"When·The Tide Rises\" Tour Wang Yuan 2026 Universe Super Invincible Grand Carnival Tour Zhou Shen 2026 \"Deeply\" Tour Jay Chou \"Carnival II\" World Tour Xue Zhiqian \"King of Beasts\" Tour Wang Suolong \"Tomorrow's World\" World Tour Cai Xukun \"THE DEADMAN\" Asia Tour TNT \"Coronation Ceremony\" Concert Hou Minghao \"Belongs to Us...\" Tour Zhao Lusi \"Stay Romantic\" Concert Yu Shuxin \"U&S Heartfelt\" Tour Web Link"
-    },
-    {
-      "id": "1d9730e3cb69edc45ef4",
-      "platform": "X",
-      "source": "Hou Minghao X Updates",
-      "author": "@HMH_Record",
-      "title": "\"D-don't go...\" 261225 | \"Hou Minghao Concert Tour 'Belongs to Us'\" Xiaohongshu Update #HouMinghao #侯明昊 #후명호 #HouMinghaoBelongsToUs2026",
-      "excerpt": "\"D-don't go...\" 261225 | \"Hou Minghao Concert Tour 'Belongs to Us'\" Xiaohongshu Update #HouMinghao #侯明昊 #후명호 #HouMinghaoBelongsToUs2026",
-      "images": [],
-      "category": "X Update",
-      "date": "2026-12-26T12:39:47+08:00",
-      "url": "https://x.com/HMH_Record/status/2136683368289108083",
-      "official": false,
-      "verified": true,
-      "collectionMethod": "Automatic",
-      "videos": [],
-      "dateExact": false
-    },
-    {
-      "id": "d3923f078b24cbabf262",
-      "platform": "Weibo",
-      "source": "Weibo @娱情Lab",
-      "title": "#侯明昊西装完全是daddy级别# 丨 #侯明昊完全西装暴徒# @侯明昊 西装大片来喽 笔挺黑西装搭配领带，氛围感强势拿捏，沉稳又有张力 西装造型气场拉满，魅力值直接超标",
-      "excerpt": "#侯明昊西装完全是daddy级别# 丨 #侯明昊完全西装暴徒# @侯明昊 西装大片来喽 笔挺黑西装搭配领带，氛围感强势拿捏，沉稳又有张力 西装造型气场拉满，魅力值直接超标",
-      "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/e86a7925fcf2aba65b457fae.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/502265055d63ea733dc4b174.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/bf6d60f6bac07b1b36dfc09b.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/a590417eeb8e41214265acc5.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/40008fd53323563ca03471f6.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/3c053700df80c59b67ced21f.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/7fa658b9df1cef69d36bedde.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/47945d1ebfd6357cbac17eab.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/8599368da0b5249c69a744a9.jpg"
-      ],
-      "videos": [],
-      "category": "Photos",
-      "sourceCategory": "Verified Brand",
-      "date": "2026-12-26T12:30:52+08:00",
-      "dateExact": true,
-      "dateSource": "detail",
-      "url": "https://m.weibo.cn/status/5380352463339793",
-      "official": false,
-      "verified": true,
-      "sourceUid": "6579479488",
-      "collectionMethod": "Weibo API",
-      "titleOriginal": "#侯明昊西装完全是daddy级别# 丨 #侯明昊完全西装暴徒# @侯明昊 西装大片来喽 笔挺黑西装搭配领带，氛围感强势拿捏，沉稳又有张力 西装造型气场拉满，魅力值直接超标",
-      "excerptOriginal": "#侯明昊西装完全是daddy级别# 丨 #侯明昊完全西装暴徒# @侯明昊 西装大片来喽 笔挺黑西装搭配领带，氛围感强势拿捏，沉稳又有张力 西装造型气场拉满，魅力值直接超标",
-      "titleEnglish": "Hou Minghao's suit is totally daddy-level 丨 Hou Minghao is a total suit thug @Hou Minghao Here comes the suit photoshoot. A sharp black suit paired with a tie, perfectly capturing the vibe, both composed and full of tension. The suit look exudes a strong aura, with charm levels off the charts.",
-      "excerptEnglish": "Hou Minghao's suit is totally daddy-level 丨 Hou Minghao is a total suit-wearing heartthrob @Hou Minghao Here comes the suit photoshoot. A sharp black suit paired with a tie, perfectly capturing the vibe. Calm yet full of energy. The suit look exudes a strong aura, and his charm is off the charts."
-    },
-    {
-      "id": "237202490871fba5c70e",
-      "platform": "X",
-      "source": "Hou Minghao X Updates",
-      "author": "@HMH_Record",
-      "title": "Pan Yida Make Up Vlog | IQIYI Scream Night 2026 261226 | \"Makeup Artist Pan Yida\" Xiaohongshu Update #HouMinghao #후명호 #侯明昊",
-      "excerpt": "Pan Yida Make Up Vlog | IQIYI Scream Night 2026 261226 | \"Makeup Artist Pan Yida\" Xiaohongshu Update #HouMinghao #후명호 #侯明昊",
-      "images": [],
-      "category": "X Update",
-      "date": "2026-12-26T12:29:16+08:00",
-      "url": "https://x.com/HMH_Record/status/2136680721322582127",
-      "official": false,
-      "verified": true,
-      "collectionMethod": "Automatic",
-      "videos": [],
-      "dateExact": false
-    },
-    {
-      "id": "a20dac42906dcc932c8a",
-      "platform": "X",
-      "source": "Hou Minghao X Updates",
-      "author": "@HouMinghaobase",
-      "title": "[EN/KR Subs] Crush of Music 3 EP.8 | Hou Minghao Cut Part 1 #侯明昊 #후명호 https:// youtu.be/eoiuxG_-9Ck?si =dTk6SfIaMG01T2Bl … via @YouTube",
-      "excerpt": "[EN/KR Subs] Crush of Music 3 EP.8 | Hou Minghao Cut Part 1 #侯明昊 #후명호 https:// youtu.be/eoiuxG_-9Ck?si =dTk6SfIaMG01T2Bl … via @YouTube",
-      "images": [],
-      "category": "X Update",
-      "date": "2026-12-26T12:24:25+08:00",
-      "url": "https://x.com/HouMinghaobase/status/2136679501639897304",
-      "official": false,
-      "verified": true,
-      "collectionMethod": "Automatic",
-      "videos": [],
-      "dateExact": false
-    },
-    {
-      "id": "16c990a735875db5a9c3",
-      "platform": "X",
-      "source": "Hou Minghao X Updates",
-      "author": "@HouMinghaobase",
-      "title": "26.12.2026 | iQIYI Scream Night BTS vlog from MUA Pan Yida A peek into Xiaohou’s Macau getting-ready vlog—literally the cutest cat sitting pretty in…",
-      "excerpt": "26.12.2026 | iQIYI Scream Night BTS vlog from MUA Pan Yida A peek into Xiaohou’s Macau getting-ready vlog—literally the cutest cat sitting pretty in the makeup chair. “Keeping the screams going for Hou Minghao!” #HouMinghao #侯明昊 #iQIYIScreamNight #Kiwis",
-      "images": [],
-      "category": "X Update",
-      "date": "2026-12-26T12:02:40+08:00",
-      "url": "https://x.com/HouMinghaobase/status/2136674029046227105",
-      "official": false,
-      "verified": true,
-      "collectionMethod": "Automatic",
-      "videos": [],
-      "dateExact": false
-    },
-    {
-      "id": "a94b359a97c3daa2e035",
-      "platform": "X",
-      "source": "Hou Minghao X Updates",
-      "author": "@HouMinghaobase",
-      "title": "“I’m cute, sorry!” Now let me scoop this kawaii cat up and shower him with kisses!! Chu chu chu~ #HouMinghao #侯明昊 #YangWujian",
-      "excerpt": "“I’m cute, sorry!” Now let me scoop this kawaii cat up and shower him with kisses!! Chu chu chu~ #HouMinghao #侯明昊 #YangWujian",
-      "images": [],
-      "category": "X Update",
-      "date": "2026-12-26T09:36:44+08:00",
-      "url": "https://x.com/HouMinghaobase/status/2136637302990672305",
-      "official": false,
-      "verified": true,
-      "collectionMethod": "Automatic",
-      "videos": [],
-      "dateExact": false
-    },
-    {
-      "id": "74c734273c217fee0d0d",
-      "platform": "X",
-      "source": "Hou Minghao X Updates",
-      "author": "@HouMinghaobase",
-      "title": "26.12.2026 | Streaming Party — Half a Beat Behind Since Xiaohou didn’t have a stage in yesterday’s Crush of Music 3 EP08, let’s channel our energy in…",
-      "excerpt": "26.12.2026 | Streaming Party — Half a Beat Behind Since Xiaohou didn’t have a stage in yesterday’s Crush of Music 3 EP08, let’s channel our energy into supporting last week’s beautiful performance of Half a Beat Behind! To avoid splitting views, we’re focusing on the",
-      "images": [],
-      "category": "X Update",
-      "date": "2026-12-26T08:36:06+08:00",
-      "url": "https://x.com/HouMinghaobase/status/2136622042711744593",
-      "official": false,
-      "verified": true,
-      "collectionMethod": "Automatic",
-      "videos": [],
-      "dateExact": false
-    },
-    {
-      "id": "5300de47b8dc170dd202",
-      "platform": "Weibo",
-      "source": "Weibo @半岛晨报",
-      "title": "目前网传的各平台1月排播剧集片单如下，有你期待的作品吗 张若昀、刘诗诗《千里江山图》 鞠婧祎、张云龙《来战》 赵露思、彭冠英《恋人》 檀健次、卢昱晓《何不同舟渡》 侯明昊、张文昕、徐振轩《碧血蝉》 陈哲远、张婧仪《梦花廷》 敖瑞鹏、沈羽洁…",
-      "excerpt": "目前网传的各平台1月排播剧集片单如下，有你期待的作品吗 张若昀、刘诗诗《千里江山图》 鞠婧祎、张云龙《来战》 赵露思、彭冠英《恋人》 檀健次、卢昱晓《何不同舟渡》 侯明昊、张文昕、徐振轩《碧血蝉》 陈哲远、张婧仪《梦花廷》 敖瑞鹏、沈羽洁《不二之臣》 曾舜晞、张康乐《奇换人生》 王阳、王骁《奉陪到底》 郭京飞、李乃文《势在必行》 网页链接",
-      "images": [],
-      "videos": [],
-      "category": "Official",
-      "sourceCategory": "Verified Brand",
-      "date": "2026-12-26T08:00:00+08:00",
-      "dateExact": true,
-      "dateSource": "detail",
-      "url": "https://m.weibo.cn/status/5380284297252134",
-      "official": false,
-      "verified": true,
-      "sourceUid": "1043320390",
-      "collectionMethod": "Weibo API",
-      "titleOriginal": "目前网传的各平台1月排播剧集片单如下，有你期待的作品吗 张若昀、刘诗诗《千里江山图》 鞠婧祎、张云龙《来战》 赵露思、彭冠英《恋人》 檀健次、卢昱晓《何不同舟渡》 侯明昊、张文昕、徐振轩《碧血蝉》 陈哲远、张婧仪《梦花廷》 敖瑞鹏、沈羽洁…",
-      "excerptOriginal": "目前网传的各平台1月排播剧集片单如下，有你期待的作品吗 张若昀、刘诗诗《千里江山图》 鞠婧祎、张云龙《来战》 赵露思、彭冠英《恋人》 檀健次、卢昱晓《何不同舟渡》 侯明昊、张文昕、徐振轩《碧血蝉》 陈哲远、张婧仪《梦花廷》 敖瑞鹏、沈羽洁《不二之臣》 曾舜晞、张康乐《奇换人生》 王阳、王骁《奉陪到底》 郭京飞、李乃文《势在必行》 网页链接",
-      "titleEnglish": "The following is the list of drama series scheduled for January on various platforms, as currently circulating online. Are there any you're looking forward to? Zhang Ruoyun and Liu Shishi in \"A Thousand and One Nights\" Ju Jingyi and Zhang Yunlong in \"Let's Fight\" Zhao Lusi and Peng Guanying in \"Lovers\" Tan Jianci and Lu Yuxiao in \"Why Not Cross the River Together?\" Hou Minghao, Zhang Wenxin, and Xu Zhenxuan in \"Blood and Cicadas\" Chen Zheyuan and Zhang Jingyi in \"Dream Flower Court\" Ao Ruipeng and Shen Yujie...",
-      "excerptEnglish": "Here is the list of drama series scheduled for January on various platforms. Are there any you're looking forward to? Zhang Ruoyun and Liu Shishi in \"A Thousand and One Nights\" Ju Jingyi and Zhang Yunlong in \"Let's Fight\" Zhao Lusi and Peng Guanying in \"Lovers\" Tan Jianci and Lu Yuxiao in \"Sailing Together\" Hou Minghao, Zhang Wenxin, and Xu Zhenxuan in \"Blood and Cicada\" Chen Zheyuan and Zhang Jingyi in \"Dream Flower Court\" Ao Ruipeng and Shen Yujie in \"The Unrivaled Minister\" Zeng Shunxi and Zhang Kangle in \"Switching Lives\" Wang Yang and Wang Xiao in \"Accompanying You to the End\" Guo Jingfei and Li Naiwen in \"It Must Be Done\" Web link"
-    },
-    {
-      "id": "27939a5ed935f5c45259",
-      "platform": "Weibo",
-      "source": "Weibo @东方卫视番茄台",
-      "title": "@侯明昊 身穿黑色西装搭配白色衬衫出镜，简约的黑白组合在特写镜头下呈现出冷冽利落的高智叛逆气质。",
-      "excerpt": "@侯明昊 身穿黑色西装搭配白色衬衫出镜，简约的黑白组合在特写镜头下呈现出冷冽利落的高智叛逆气质。",
-      "images": [
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/eed36797806d471fc47901b4.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/84737662c6ed03a52be812a8.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/fe93b0a8bc33055deeb9fa2f.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/c817571373dc11d9a571a857.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/1928957cb1c29960c130bd63.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/e50b788e20c80bb5c5e6fb97.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/6bd049674c2db2e8897cdd7d.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/e868199f744b364f834b3c6c.jpg",
-        "https://raw.githubusercontent.com/reikableu/hou-minghao-updates/main/media/46bddca4f722633ae88a39e9.jpg"
-      ],
-      "videos": [],
-      "category": "Official",
-      "sourceCategory": "Verified Brand",
-      "date": "2026-12-25T23:37:29+08:00",
-      "dateExact": true,
-      "dateSource": "detail",
-      "url": "https://m.weibo.cn/status/5380157835578217",
-      "official": false,
-      "verified": true,
-      "sourceUid": "1767910704",
-      "collectionMethod": "Weibo API",
-      "titleOriginal": "@侯明昊 身穿黑色西装搭配白色衬衫出镜，简约的黑白组合在特写镜头下呈现出冷冽利落的高智叛逆气质。",
-      "excerptOriginal": "@侯明昊 身穿黑色西装搭配白色衬衫出镜，简约的黑白组合在特写镜头下呈现出冷冽利落的高智叛逆气质。",
-      "titleEnglish": "@Hou Minghao appears in a black suit paired with a white shirt. The simple black-and-white combination, captured in close-up shots, exudes a cool, sharp, and intellectually rebellious aura.",
-      "excerptEnglish": "@Hou Minghao appears in a black suit paired with a white shirt. The simple black-and-white combination, captured in close-up shots, exudes a cool, sharp, and intellectually rebellious aura."
     }
   ]
 }
