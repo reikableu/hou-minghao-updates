@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T15:07:12.760188+08:00",
+  "updatedAt": "2027-01-02T18:40:54.443079+08:00",
   "windowHours": 24,
   "accounts": [
     {
@@ -450,6 +450,21 @@
       "firstSeen": "2026-11-17T12:52:24.699166+08:00",
       "lastSeen": "2026-11-16T15:49:11+08:00",
       "lastMentionPostId": "5365906857265797",
+      "discoveredBy": "侯明昊活动"
+    },
+    {
+      "uid": "2210168325",
+      "name": "央视文艺",
+      "classification": "Verified Brand",
+      "category": "Verified Brand",
+      "verified": true,
+      "verifiedType": "3",
+      "enabled": true,
+      "autoDiscovered": true,
+      "verificationDescription": "中央广播电视总台文艺节目中心官方微博",
+      "firstSeen": "2027-01-02T18:40:54.443079+08:00",
+      "lastSeen": "2027-01-02T15:30:01+08:00",
+      "lastMentionPostId": "5382934263237424",
       "discoveredBy": "侯明昊活动"
     },
     {
